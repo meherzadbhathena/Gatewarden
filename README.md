@@ -1,3 +1,20 @@
+## Royal Companions playtest
+
+[Download this branch](https://github.com/meherzadbhathena/Gatewarden/archive/refs/heads/prototype/royal-companions.zip), extract the whole folder and open **Companions.html** in a browser. You can also open **Gatewarden.html → Royal Court → Companions** to bring your defeated rivals into the playtest. The Desktop 4.1 download below is the original release.
+
+Start with the Warlord Queen after Crow Hill. Select a recruited queen and choose **Deploy**, or select a rival and choose **Challenge**. Victory recruits that rival. **Practice** lets you try all six queens at rank 1 against the same Crow Hill encounter without saving rewards.
+
+- Drag to move the King and aim his automatic bow. Tap an enemy to focus fire.
+- Hold the gate through three waves. Use the middle portrait at full charge to trigger your companion’s ultimate. The other two powers fire a barrage or shield the wall.
+- Keyboard controls use A/D or the arrow keys, 1/2/3 for the three powers and Esc to pause.
+- A victory grants 5 shards to the deployed queen. The simulated Court Pass doubles this to 10. Each 250 gold also yields 5 shards. At 10 and 30 shards she gains 10% and 20% total basic attack damage, respectively. The pass has no checkout, subscription or charges.
+
+This is a separate battle mode with one active companion, a fixed King and short encounters. It stores its own recruits, shards and pass setting in browser storage. The main campaign, Crown Trials and Endless Siege receive no changes to combat or saves. If a browser blocks local storage, progress lasts for the session. Use **How to play → Reset playtest** to start again.
+
+Run `node qa/companions.cjs --ranks` for the battle simulations and `node qa/companions-ui.cjs` for simulated input and save checks. The Court entry is covered by `node qa/desktop-court.cjs`.
+
+---
+
 ![Gatewarden • The Queen faces the Usurper across the throne room](docs/gatewarden.jpg)
 
 <h2 align="center">Make your rivals fund your army.</h2>

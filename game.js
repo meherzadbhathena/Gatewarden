@@ -2074,9 +2074,16 @@ class MenuScene extends Phaser.Scene {
         c.add(r.subText);
         if(r.pending){r.view?.setVisible(false);r.nameText.setAlpha(0);r.subText.setAlpha(0);}
       });
-      const throne=this.menuCard(300,buttonY,440,buttonsH,'Royal Throne','',null,()=>this.showThronePanel(),{small:true});
+      const throne=this.menuCard(190,buttonY,326,buttonsH,'Royal Throne','',null,()=>this.showThronePanel(),{small:true});
       throne.setDepth(0);c.add(throne);
-      const close=this.menuCard(780,buttonY,440,buttonsH,'Back','',null,()=>this.closeCourt(),{small:true});
+      const companions=this.menuCard(540,buttonY,338,buttonsH,'Companions','',null,()=>{
+        if(this.court!==c||this.thronePanel)return;
+        // Pass only defeated rivals to the offline playtest. Its progress stays separate.
+        const won=rivals.filter(r=>r.won).map(r=>r.id).join(',');
+        window.location.assign('Companions.html?from=court#'+won);
+      },{small:true,primary:true});
+      companions.setDepth(0);c.add(companions);
+      const close=this.menuCard(890,buttonY,326,buttonsH,'Back','',null,()=>this.closeCourt(),{small:true});
       close.setDepth(0);c.add(close);
       // Both the throne and Show all settle the same queue. Only mark an arrival
       // seen once it has appeared, so leaving during a fade never loses it.

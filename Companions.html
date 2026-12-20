@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gatewarden • Royal Companions</title>
+<style>
+:root{--gold:#f4ce89;--pale:#fff1d3;--muted:#c1bac3;--edge:#a78a604a;--ink:#161420;--green:#92e1ce;--accent:#ffc069;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:#0e0e18;color:var(--pale);font:15px/1.45 system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#110e1bde,#171327c7,#110e1bde),var(--room) 50% 33% / cover;opacity:.65}
+button{font:inherit;font-weight:620;color:inherit;cursor:pointer;touch-action:manipulation;background:none;border:none;position:relative;transition:filter .14s,background-color .14s}
+button:focus-visible{outline:3px solid #fff1a8;outline-offset:3px}button:hover{filter:brightness(1.15)}button:active{filter:brightness(.92)}button[disabled]{cursor:default;opacity:.55}
+img{user-select:none;-webkit-user-drag:none}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:500;line-height:1.1}
+[hidden]{display:none!important}
+#court{width:min(100% - 48px,990px);margin:0 auto;padding:0 0 26px}
+header,.row,.mast,.controls,.group,.pips{display:flex;align-items:center}header,.row,.mast{justify-content:space-between;gap:14px}
+header{height:78px;border-bottom:1px solid var(--edge)}.group{gap:12px}
+.brand{color:var(--gold);font:600 16px Georgia,serif;text-transform:uppercase;letter-spacing:3px;display:flex;align-items:center;gap:11px}
+svg{flex-shrink:0;vertical-align:middle}
+.eyebrow,.tag,.ribbon,.number{font-size:11px;font-weight:750;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold)}
+.small{font-size:13px;color:var(--muted)}.dim{color:var(--muted)}
+.outline,.soft,.primary{border-radius:7px;min-height:44px;padding:10px 17px;font-weight:650;font-size:14px}
+.outline{border:1px solid #ac8b5f80;color:var(--gold);background:#281e2399}
+.soft{border:1px solid #5a5266;color:#e5ddea;background:#272233}
+.primary{font:700 19px Georgia,serif;border:1px solid #ffdf99;background:linear-gradient(#ffdb91,#dda555);box-shadow:0 3px 0 #734727,0 5px 22px #ffab3021,inset 0 0 0 3px #42291124;color:#301e11;min-height:50px;display:flex;justify-content:center;gap:12px;align-items:center}
+.mast{margin:27px 0 18px;align-items:end}h1{font-size:clamp(35px,4vw,44px)}.mast .eyebrow{margin-bottom:5px}.mast .small{margin-bottom:4px}
+#roster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.member{min-width:0;width:100%;border:1px solid #75654785;border-radius:8px;background:linear-gradient(140deg,#2b273b,#14131e);padding:0;display:flex;align-items:center;text-align:left;gap:9px;height:70px;overflow:hidden}
+.member .head{height:100%;width:44%;max-width:63px;object-fit:cover;object-position:50% 3%;background:radial-gradient(circle at bottom,var(--tone),#110f1f)}
+.member strong{font:16px Georgia,serif;display:block}
+.member small{font-size:11px;color:#c0b6c7}.member.owned small{color:var(--green)}
+.member[aria-pressed=true]{border-color:var(--gold);background:linear-gradient(140deg,#492822,#35272a);box-shadow:0 0 0 1px #e4ba74,0 3px 18px #fead2820}
+.sheet{border:1px solid #b5905d99;display:grid;grid-template-columns:46% 54%;background:linear-gradient(125deg,#221c2b,#141522);border-radius:13px;overflow:hidden;box-shadow:0 20px 60px #0a08134d;position:relative}
+#art{position:relative;overflow:hidden;background:linear-gradient(90deg,#180f1b33,#110e2144),var(--room) center 35% /cover;min-height:480px;isolation:isolate}
+#art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0f0d18f5,transparent 24%),linear-gradient(90deg,transparent 85%,#1b1929);pointer-events:none}
+#art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 54%,var(--accent),transparent 67%);opacity:.25}
+#full{position:absolute;inset:1% 0 auto;width:100%;height:111%;object-fit:contain;object-position:50% top;filter:drop-shadow(0 2px 15px #100611)}
+.ribbon{color:#f8dcb0;position:absolute;left:0;bottom:19px;width:100%;z-index:2;text-align:center;letter-spacing:2px;text-shadow:0 2px 5px #111}
+#detail{align-self:center;padding:30px clamp(24px,3.5vw,42px) 33px 24px}.tag{letter-spacing:1.4px;font-size:11px;color:var(--accent)}
+#name{font-size:clamp(32px,3.7vw,44px);margin:7px 0 8px;letter-spacing:-1px}
+#level{display:flex;align-items:center;gap:10px;color:#ccc2cc;font-size:13px;min-height:22px}
+.pips{gap:5px;color:var(--gold)}.pips b{font-size:16px;letter-spacing:2px}.pips i{color:#8a7e8b;font-style:normal}
+#kit{display:grid;gap:15px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);padding:19px 0;margin:17px 0}
+.skill{display:grid;grid-template-columns:35px 1fr;align-items:start;gap:12px}
+.skill .sym{position:relative;color:var(--accent);display:grid;place-items:center;align-self:center;background:#0f0d1899;border:1px solid #ae8d5d78;border-radius:50%;width:35px;height:35px}
+.skill p{font-size:14px;color:#d1cbd5;line-height:1.4;margin-top:3px}.skill strong{font:600 17px Georgia,serif}.skill small{color:var(--accent);font-size:10px;text-transform:uppercase;letter-spacing:1.5px;margin-left:8px}
+#actions{display:grid;grid-template-columns:1fr auto;gap:12px;margin-top:13px}#stage{font-size:13px;color:#e4d6c6}
+.notes{display:flex;justify-content:space-between;gap:18px;margin:16px 0;color:#bcafbb;font-size:12px}
+#field{width:100%;height:auto;display:block;touch-action:none;cursor:crosshair}
+#battle{display:grid;place-items:center;min-height:100dvh;padding:4px 0}
+#board{width:min(100vw,calc((100dvh - 154px)*.8),505px);min-width:268px;background:#10101b;overflow:hidden;box-shadow:0 18px 74px #07070aaa;border:1px solid #b1956555;border-radius:12px}
+#board .row{gap:7px;padding:5px 10px 5px 14px;height:52px;background:linear-gradient(120deg,#282236,#141426);border-bottom:1px solid #bc965c80}
+#board .row strong{display:block;font:17px Georgia,serif}#board .row .tag{font-size:10px;letter-spacing:1px}
+#pause{width:42px;height:42px;font-size:17px}.bank{display:flex;align-items:center;gap:5px;font:16px Georgia,serif;color:var(--gold);margin-left:auto}
+.controls{height:84px;padding:2px 11px 9px;gap:8px}
+.controls button{flex:1;display:flex;align-items:center;gap:5px;justify-content:center;flex-direction:column;padding:0;height:61px;background:linear-gradient(#393045,#211e31);border:1px solid #9e8057;border-radius:7px;position:relative;line-height:1.2;isolation:isolate;color:var(--pale)}
+.controls strong{font-size:13px;font-family:Georgia,serif}.controls small{font-size:11px;color:var(--gold);font-weight:700}
+.controls #ult{height:72px;flex:1.18;overflow:hidden;border-color:var(--accent);background:#191522}
+#face{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:50% 12%;z-index:-2}
+#ult:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#120f1dfc 10%,#090615bf 41%,#10081640 90%);z-index:-1}
+#ult strong{padding-top:19px;text-shadow:0 1px 2px black}#ult small{color:var(--accent)}
+#ult.ready{border:2px solid var(--accent);box-shadow:0 0 13px #ffc36e59}#ult.ready small{color:#fff6ba}
+#ult i{display:block;height:3px;position:absolute;bottom:0;left:0;background:var(--accent)}
+#modal{position:fixed;inset:0;background:#090712ba;display:grid;place-items:center;z-index:4;padding:14px;backdrop-filter:blur(5px)}
+.dialog{width:min(432px,100%);border-radius:12px;background:linear-gradient(135deg,#2a2032,#181727);box-shadow:0 23px 95px #07050de0;border:1px solid #b29364;padding:25px 26px;max-height:91dvh;overflow:auto}
+.dialog h2{font-size:32px;margin:9px 0 12px}.dialog p{margin:10px 0;color:#d7ced8;font-size:14px}.dialog b{color:#ffe8ba}.dialog button{width:100%;margin-top:10px}
+.prize{background:#13111e;padding:10px 14px;margin:14px 0;border-left:2px solid var(--gold);color:var(--gold);font-size:14px}
+.stat{display:flex;gap:10px;margin:15px 0}.stat div{flex:1;color:var(--muted);font-size:12px;text-align:center}.stat b{font:25px Georgia;display:block}
+@media(max-width:960px){
+ #court{width:min(100% - 32px,770px)}.member{display:grid;grid-template-columns:1fr;grid-template-rows:70px auto;height:auto;padding-bottom:6px;text-align:center;gap:3px}.member .head{width:100%;max-width:none;object-position:50% 9%}.member strong{font-size:15px}.member small{display:none}#roster{gap:8px}#detail{padding:24px 20px 28px}.sheet{grid-template-columns:41% 59%}#full{height:100%;width:115%;left:-8%;object-fit:cover;object-position:center 0}#actions{gap:7px}.primary{font-size:17px}.mast{margin-top:17px}
+}
+@media(max-width:640px){
+ #court{width:min(100% - 24px,490px);padding:0 0 8px}header{height:58px}.brand{font-size:clamp(10px,3vw,12px);letter-spacing:1.5px;gap:4px}.brand svg{width:23px}
+ header .outline,header .soft{padding:6px 9px;font-size:12px;min-height:36px}header{gap:5px}header .group{gap:5px}header button{white-space:nowrap}
+ .mast{margin:16px 0 12px;gap:6px}.mast .eyebrow{font-size:9px;letter-spacing:1.2px;margin-bottom:4px}h1{font-size:31px}.mast .small{font-size:11px}
+ #roster{gap:5px;margin-bottom:13px}.member{display:block;padding:0;aspect-ratio:.8;position:relative;border-radius:5px}
+ .member .head{display:block;object-position:50% 0}.member span{position:absolute;bottom:0;display:block;width:100%;line-height:1;background:#100d17ba;padding:4px 0}
+ .member strong{font:600 clamp(8px,2.3vw,11px) system-ui}.member.owned strong{color:var(--green)}
+ .sheet{display:block}.sheet #art{position:absolute;height:161px;min-height:0;left:0;right:0;top:0;background-position:50% 25%;isolation:auto}
+ #full{left:0;width:46%;height:160%;object-fit:contain;object-position:center top;inset-block-start:3px}
+ #art:after{background:linear-gradient(0deg,#1f1b2a 1%,transparent 35%),linear-gradient(90deg,transparent 20%,#221b2b33 33%,#201929ef 54%,#1b1825)}.ribbon{display:none}
+ #detail{position:relative;padding:0 15px 18px}.identity{display:flex;flex-direction:column;justify-content:center;min-height:149px;padding:6px 0 0 44%}
+ .tag{font-size:10px}#name{font-size:clamp(25px,7vw,34px);line-height:1.03;margin:8px 0;letter-spacing:-.4px}#level{flex-wrap:wrap;column-gap:6px;row-gap:0;font-size:11px}
+ #kit{gap:12px;margin:6px 0 12px;padding:13px 0}.skill{gap:9px;grid-template-columns:31px 1fr}.skill .sym{width:31px;height:31px}.skill strong{font-size:16px}.skill p{font-size:13px;line-height:1.35;margin-top:0}
+ #stage{font-size:12px}#actions{margin-top:10px}.notes{display:block;text-align:center;font-size:11px;margin:11px 0}.notes span{display:block}
+ #board{border-radius:0;border:0}.controls strong{font-size:12px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ #board{width:auto;display:grid;grid-template:50px calc(100dvh - 64px)/calc((100dvh - 64px)*.8) 138px}
+ #board .row{grid-column:1 / 3}.controls{flex-direction:column;height:auto;padding:9px}.controls button{width:100%}
+}
+</style>
+</head>
+<body>
+<main id="court">
+<header><div class="brand"><svg viewBox="0 0 32 28" width="32" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7 10 14 16 3 22 14 29 7 26 21H6Z M6 25H26"/><path d="M16 11 19 16 16 19 13 16Z" fill="currentColor" stroke="none"/></svg>Gatewarden</div>
+<div class="group"><button class="soft" id="help">How to play</button><button id="pass" class="outline">Court Pass</button></div></header>
+<div class="mast"><div><div class="eyebrow">Companion playtest</div><h1>Royal Court</h1></div><div id="count" class="small"></div></div>
+<nav id="roster" aria-label="Choose a queen"></nav>
+<section class="sheet"><div id="art"><img src="" id="full" alt=""><div class="ribbon" id="origin"></div></div>
+<div id="detail"><div class="identity"><div class="tag" id="role"></div><h2 id="name"></h2><div id="level"></div></div><div id="kit"></div>
+<div id="stage"></div><div id="actions"><button id="enter" class="primary">Deploy</button><button id="practice" class="soft">Practice</button></div></div>
+</section>
+<div class="notes"><span>Practice with any queen. Defeat each rival to recruit her.</span><span id="storage">Offline prototype · No real purchases</span></div>
+</main>
+<section id="battle" hidden><div id="board">
+<div class="row"><div><div class="tag" id="wave"></div><strong id="location"></strong></div><div class="bank"><img id="coins" width="23" height="23" alt="Gold"><span id="money">0</span></div><button id="pause" aria-label="Pause battle">Ⅱ</button></div>
+<canvas id="field" width="800" height="1000" aria-label="Battlefield. Drag to move the king. Tap an enemy to focus fire."></canvas>
+<div class="controls"><button id="volley"><strong>Royal Barrage</strong><small></small></button><button id="ult"><img id="face" alt=""><strong></strong><small></small><i></i></button><button id="repair"><strong>Castle Shield</strong><small></small></button></div>
+</div></section>
+<div id="modal" hidden><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="heading"><div id="kicker" class="eyebrow"></div><h2 id="heading"></h2><div id="copy"></div><div id="choices"></div></section></div>
+<script>
+'use strict';
+const media={
+  "p-boss": "assets/portraits/en_boss_1.webp",
+  "p-vampire": "assets/portraits/en_vampire_1.webp",
+  "p-pirate": "assets/portraits/en_pirate_1.webp",
+  "p-empress": "assets/portraits/en_empress_1.webp",
+  "p-usurper": "assets/portraits/en_usurper_1.webp",
+  "p-succubus": "assets/portraits/en_succubus_1.webp",
+  "royal-battlement": "assets/environment/royal-battlement.webp",
+  "room": "assets/screens/court/throne-room.webp",
+  "grunt": "compact/sprites/en_grunt_1_anim.webp.webp",
+  "runner": "compact/sprites/en_runner_1_anim.webp.webp",
+  "king-base1-directional": "compact/sprites/king-base1-directional.webp.webp",
+  "royal_guard": "compact/sprites/royal_guard.webp.webp",
+  "archer": "compact/sprites/en_archer_1_anim.webp.webp",
+  "boss": "compact/sprites/en_boss_1_warlord.webp.webp",
+  "vampire": "compact/sprites/en_vampire_1_anim.webp.webp",
+  "pirate": "compact/sprites/en_pirate_1_anim.webp.webp",
+  "empress": "compact/sprites/en_empress_1_anim.webp.webp",
+  "usurper": "compact/sprites/en_usurper_1_anim24.webp.webp",
+  "succubus": "compact/sprites/en_succubus_1_anim24.webp.webp",
+  "map0": "assets/environment/battlefields/crow-hill.webp",
+  "map1": "assets/environment/battlefields/broken-bridge.webp",
+  "map2": "assets/environment/battlefields/raven-gate.webp",
+  "map3": "assets/environment/battlefields/usurpers-camp.webp",
+  "map4": "assets/environment/battlefields/stolen-throne.webp",
+  "map5": "assets/environment/battlefields/moonlit-ruins.webp",
+  "gold": "assets/icons/ic_coin.png"
+};
+</script>
+<script src="companions/companions.js"></script>
+<script src="companions/sim.js"></script>
+<script src="companions/draw.js"></script>
+<script src="companions/app.js"></script>
+</body></html>

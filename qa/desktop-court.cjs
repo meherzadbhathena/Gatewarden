@@ -124,6 +124,17 @@ for(const [throne,pct] of [30,36,42,48].entries()){
 }
 assert.match(open({won:3,throne:2,seen:['boss']}).tribute(),/\+21%/);
 assert.match(open({won:0}).tribute(),/\+5% gold per captive.*Crown Trials/);
+// A visit to the companion playtest must neither grant locked bosses nor mutate campaign progress.
+for(const won of [0,2,6]){
+  const f=open({won,reduced:true}),visits=[];
+  ctx.window.location={assign:url=>visits.push(url)};
+  const before=JSON.stringify(T.Save.data),writes=f.writes.length;
+  if(won===2)f.control('Companions').activate();
+  else f.press('Companions');
+  assert.deepEqual(visits,['Companions.html?from=court#'+ids.slice(0,won).join(',')]);
+  assert.equal(JSON.stringify(T.Save.data),before);
+  assert.equal(f.writes.length,writes);
+}
 for(const [ruler,look,key,missing] of [
   ['queen','outfit','gw-court:qi-purple',['gw-court:room']],
   ['king','outfit','gw-court:qt-k-base3',['gw-court:room']],
