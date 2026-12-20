@@ -1,0 +1,17 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+profile compact { gl: 0, compact: true, full: false, hd: false, smooth: false }
+queue anim:sprites/en_boss_1_warlord.webp
+queue anim:sprites/en_boss_1_fall.webp
+queue gw-wear:anim:sprites/en_boss_1_warlord.webp
+queue gw-wear:anim:sprites/en_boss_1_fall.webp
+queue anim:sprites/en_boss_3_warlord.webp
+queue anim:sprites/en_boss_3_fall.webp
+queue gw-wear:anim:sprites/en_boss_3_warlord.webp
+queue gw-wear:anim:sprites/en_boss_3_fall.webp
+start Crow Hill 2 1080 1920 1360 1
+1 sprites/en_boss_1_warlord.webp sprites/en_boss_1_fall.webp 190 925 false null true
+tier 1 walk 6,7,8,9,10,11,0,1,2,3,4,5 hit 57,58,59,60,61 fall 0,1,2,3,4,5,6,7,8,9,10,11 ticks 228 stop 1015.8840304612079 clean
+2 sprites/en_boss_2_warlord.webp sprites/en_boss_2_fall.webp 190 925 false null true
+tier 2 walk 6,7,8,9,10,11,0,1,2,3,4,5 hit 57,58,59,60,61 fall 0,1,2,3,4,5,6,7,8,9,10,11 ticks 228 stop 1013.4506250319743 clean
+3 sprites/en_boss_3_warlord.webp sprites/en_boss_3_fall.webp 190 925 false null true
+tier 3 walk 6,7,8,9,10,11,0,1,2,3,4,5 hit 57,58,59,60,61 fall 0,1,2,3,4,5,6,7,8,9,10,11 ticks 228 stop 1009.9943232764508 clean

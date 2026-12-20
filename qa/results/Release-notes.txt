@@ -1,0 +1,60 @@
+GATEWARDEN    /    ROYAL CREST UPDATE    /    16 DECEMBER 2026
+
+All 20 automated groups passed. See Regression.log and the 33 entries in
+the repair tracker at the root of the Full edition. See ../README.txt for
+the procedures and ../replay for the balance scripts.
+
+CAMPAIGN
+
+Before the update, a repeating swipe earned three stars in 334 of 340
+stage attempts. In the new build, it earned 290 of 340. The same policy
+still cleared every stage. It earned 84 of 300 available Royal Crests.
+This is intentional. Access to the next stage still depends on winning.
+Extra rewards recognize the player's defence of the marked lanes.
+
+At a logical height of 1,920, four fresh Queen campaigns per policy gave
+
+Policy                       Wins       Three stars       Crests
+One-second repeating drag    68/68         58/68           17/60
+Guided aim and powers        68/68         67/68           58/60
+Guided plus counters         68/68         68/68           60/60
+
+Only Stages 3 through 17 offer Crests. These are scripted runs using an
+upgrade plan and automatic purchases. The four seed sequences repeat
+across strategies. Guided play uses direct targeting, so these results
+cannot tell us how many first-time players will win or enjoy the game.
+
+The no-permanent-upgrade sample covered five late stages, four seeds and
+three upgrade plans. Bow, Garrison and Siege each won all 20 attempts
+while reacting to marks, countering bosses and using the Market.
+
+CROWN TRIAL
+
+The fixed-seed Queen cases won 144/144 through Stage 16. Stage 17 still
+defeats the baseline strategy. Across both rulers, three builds and three
+screen heights, deliberately evading the drain won 18/18. Shopping alone
+won 12/18. Using both won 18/18. Every response policy produced matching
+outcomes across screen heights. Trial scores do not change campaign stars.
+
+The 761-row evidence set includes the Queen baseline in both Trial series.
+It counts executed scenarios. It should never be read as unique people.
+
+DISPLAY, STORAGE AND SOUND
+
+Synthetic Phaser Canvas runs used a simulated DOM, including phone insets.
+The Stage 17 lesson and game were exercised on short and tall screens.
+The first tall-screen test sampled the practice meter at 0.70 of 0.75
+seconds under load. A repeat waited for the visible completion condition,
+then verified the post, gold preview and Focus Fire. Real device frame
+timing remains an open check.
+
+Estimates for registered textures at preload include a single decoded
+surface per texture. Estimated peaks for compact, desktop 4096 and
+desktop 8192 in MiB were 258, 408 and 710. Lab initial estimates were
+138, 201 and 208. Later loads and device buffers are additional.
+
+Before a public launch test on physical phones and tablets, including
+backgrounding, orientation, application interruptions, storage denial,
+multi-tab local saves, browser WebGL, audio resumption, sustained memory
+and battery use. Recruit new players for the first encounter and returning
+players for a comparison of pacing, clarity and voluntary replay.

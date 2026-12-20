@@ -1,0 +1,459 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+frame 1 7 Menu 0 173 undefined 0 undefined 5
+frame 2 27 Menu 0 173 undefined 0 undefined 5
+frame 3 40 Menu 1 183 undefined 1 undefined 5
+frame 4 57 Menu 1 183 undefined 1 undefined 5
+frame 5 68 Map 1 189 undefined 2 undefined 5
+frame 6 82 Map 1 189 undefined 2 undefined 5
+frame 7 90 Game 1 221 null 2 1 5
+frame 8 101 Game 1 221 null 3 1 5
+frame 9 110 Game 1 221 cards 4 1 5
+frame 10 117 Game 1 221 null 5 1 5
+frame 11 125 Game 1 221 null 6 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', true ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus'
+]
+frame 12 133 Game 1 221 null 6 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', true ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus'
+]
+ACTUAL post [ [ 540, null ], [ 270, 125 ] ]
+ACTUAL selected Resume patrol at 125 · 1 of 6 · F to select null
+frame 13 140 Game 1 221 null 7 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+ACTUAL after confirm No eligible target. [ [ 616.6666666666674, null ] ]
+ACTUAL focus false 160 true
+frame 14 147 Game 1 221 null 8 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+ACTUAL focus later false 188.33333333333314 true
+frame 15 155 Game 1 221 null 9 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+ACTUAL focus later false 219.4999999999996 true
+frame 16 162 Game 1 221 null 10 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+ACTUAL focus later false 247.83333333333275 true
+frame 17 169 Game 1 221 null 11 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+ACTUAL focus later false 276.1666666666663 true
+frame 18 177 Game 1 221 null 12 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:healing',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide'
+]
+frame 19 184 Game 1 221 null 13 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide',
+  '',
+  'endless:bounty'
+]
+ACTUAL break false 6.6833333333333345 [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:guide',
+  '',
+  'endless:bounty'
+]
+frame 20 191 Game 1 221 market 14 1 5
+rail true 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'market:close',
+  'market:tab:troops',
+  'market:tab:defences',
+  'market:tab:supplies',
+  'market:archer',
+  'market:guard'
+]
+ACTUAL archer bought 1 870
+frame 21 198 Game 1 221 market 15 1 5
+rail true 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'market:close',
+  'market:tab:troops',
+  'market:tab:defences',
+  'market:tab:supplies',
+  'market:archer',
+  'market:guard'
+]
+frame 22 207 Game 1 221 null 16 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  '',
+  'endless:bounty',
+  'battle:guide'
+]
+frame 23 221 Game 1 221 null 17 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  '',
+  'endless:bounty',
+  'battle:guide'
+]
+frame 24 236 Game 1 221 null 18 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  '',
+  'endless:bounty',
+  'battle:guide'
+]
+frame 25 250 Game 1 221 null 19 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market ●', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  '',
+  'endless:bounty',
+  'battle:guide'
+]
+ACTUAL break after false 5.516666666666672 [ [ 100, true ] ] [
+  'Pause battle',
+  'Upgrade ready',
+  'Market ●',
+  'Focus Fire',
+  'Guard Post',
+  'Next wave',
+  'Bounty off · +30% boss HP / +50% boss gold',
+  'Upgrade guide. Equipped Reinforcements 1, Royal Guard 1, Call Archer 1'
+]
+ACTUAL direct arrange true

@@ -1,0 +1,35 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+menu 371 660 text 39 smallest [
+  [ 'HOLD THE GATE. SAVE THE REALM.', 7.91 ],
+  [ 'Permanent upgrades', 7.91 ],
+  [ 'Fortify your walls', 7.91 ]
+] clashes []
+court 371 660 text 17 smallest [
+  [ 'Crow Hill', 8.94 ],
+  [ 'Broken Bridge', 8.94 ],
+  [ 'Raven Gate', 8.94 ]
+] clashes []
+map 371 660 text 49 smallest [
+  [ '3 waves · CLEARED', 7.91 ],
+  [ '3 waves · CLEARED', 7.91 ],
+  [ '4 waves · CLEARED', 7.91 ]
+] clashes []
+picker 371 660 text 14 smallest [
+  [ 'CAMPAIGN', 6.88 ],
+  [ 'STAGE 5  ·  BOSS ENCOUNTER', 9.28 ],
+  [ 'Fixed waves · No permanent boosts · Separate stars', 9.63 ]
+] clashes []
+wardrobe 371 660 text 31 smallest [ [ 'EQUIPPED', 7.91 ], [ 'LOCKED', 7.91 ], [ 'LOCKED', 7.91 ] ] clashes []
+armory 371 660 text 40 smallest [
+  [
+    '+1 Fortune seek per battle 35% Legendary if both types open',
+    6.34
+  ],
+  [ 'GOLD', 7.22 ],
+  [ 'GOLD', 7.22 ]
+] clashes []
+castle 371 660 text 26 smallest [
+  [ 'FORTIFICATION 1', 8.25 ],
+  [ 'FORTIFICATION 2', 8.25 ],
+  [ 'FORTIFICATION 3', 8.25 ]
+] clashes []

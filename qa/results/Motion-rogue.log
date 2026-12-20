@@ -1,0 +1,13 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+start 1686.459194 0.05 1080 1920 anim:sprites/hero_queen_tier1_directional.webp 48 1360 1
+walk 1382 1180 136.3545293204952 sprites/en_runner_1_anim.webp
+{"i":0,"state":"walk","x":701.3421013019065,"y":1182.2725754886749,"key":"anim:sprites/en_runner_1_anim.webp","f":3,"sw":249,"sh":256}
+{"i":88,"state":"climb","x":690.8119277381969,"y":1382,"key":"anim:sprites/en_runner_1_climb.webp","f":0,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":98,"state":"climb","x":690.8119277381969,"y":1382,"key":"anim:sprites/en_runner_1_climb.webp","f":1,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":107,"state":"climb","x":690.8119277381969,"y":1382,"key":"anim:sprites/en_runner_1_climb.webp","f":2,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":117,"state":"climb","x":690.8119277381969,"y":1382,"key":"anim:sprites/en_runner_1_climb.webp","f":3,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":126,"state":"climb","x":690.8119277381969,"y":1384.9250461878119,"key":"anim:sprites/en_runner_1_climb.webp","f":4,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":135,"state":"climb","x":690.8119277381969,"y":1410.9926467879568,"key":"anim:sprites/en_runner_1_climb.webp","f":5,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":145,"state":"climb","x":690.8119277381969,"y":1445.9963586709148,"key":"anim:sprites/en_runner_1_climb.webp","f":6,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":154,"state":"climb","x":690.8119277381969,"y":1456,"key":"anim:sprites/en_runner_1_climb.webp","f":7,"sw":210.96296296296296,"sh":271.4074074074074}
+{"i":164,"state":"infiltrate","x":690.8119277381969,"y":1456,"key":"anim:sprites/en_runner_1_wall.webp","f":8,"sw":210,"sh":275}

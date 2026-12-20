@@ -1,0 +1,117 @@
+{
+ "text": [
+  {
+   "text": "STAGE 5  ·  BOSS ENCOUNTER",
+   "css": 9.28,
+   "x": 106,
+   "y": 577.5,
+   "w": 444,
+   "h": 33
+  },
+  {
+   "text": "Crow Hill",
+   "css": 19.59,
+   "x": 106,
+   "y": 605,
+   "w": 287,
+   "h": 68
+  },
+  {
+   "text": "4 waves  ·  3/3 stars",
+   "css": 12.03,
+   "x": 381.5,
+   "y": 702.5,
+   "w": 317,
+   "h": 41
+  },
+  {
+   "text": "Hold amber lanes · 1 intercept for a Crest",
+   "css": 9.97,
+   "x": 229.5,
+   "y": 751.5,
+   "w": 621,
+   "h": 35
+  },
+  {
+   "text": "READY TO DEFEND",
+   "css": 9.97,
+   "x": 106,
+   "y": 789.5,
+   "w": 312,
+   "h": 35
+  },
+  {
+   "text": "Wave 1",
+   "css": 13.75,
+   "x": 173,
+   "y": 871,
+   "w": 146,
+   "h": 48
+  },
+  {
+   "text": "CAMPAIGN",
+   "css": 6.88,
+   "x": 184.5,
+   "y": 922,
+   "w": 123,
+   "h": 24
+  },
+  {
+   "text": "Crown Trial   ·   0/3",
+   "css": 13.75,
+   "x": 344.5,
+   "y": 1004,
+   "w": 391,
+   "h": 48
+  },
+  {
+   "text": "Trial powers · Royal Barrage and Healing Light",
+   "css": 10.31,
+   "x": 169.5,
+   "y": 1091,
+   "w": 741,
+   "h": 36
+  },
+  {
+   "text": "Fixed waves · No permanent boosts · Separate stars",
+   "css": 9.63,
+   "x": 204.5,
+   "y": 1127,
+   "w": 671,
+   "h": 34
+  },
+  {
+   "text": "Ruler and wall both at 70% for 3 stars · 35% for 2",
+   "css": 9.97,
+   "x": 209.5,
+   "y": 1163.5,
+   "w": 661,
+   "h": 35
+  },
+  {
+   "text": "Battle objectives",
+   "css": 11.69,
+   "x": 167.5,
+   "y": 1263,
+   "w": 295,
+   "h": 40
+  },
+  {
+   "text": "Royal powers",
+   "css": 11.69,
+   "x": 645,
+   "y": 1263,
+   "w": 240,
+   "h": 40
+  },
+  {
+   "text": "Back to campaign",
+   "css": 12.03,
+   "x": 377,
+   "y": 1389,
+   "w": 326,
+   "h": 42
+  }
+ ],
+ "clashes": []
+}

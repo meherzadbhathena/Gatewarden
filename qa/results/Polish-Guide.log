@@ -1,0 +1,18 @@
+visible [
+  'Field Medic · Rank 2',
+  'Royal Physician · Rank 3',
+  'Iron Will · Rank 1',
+  'Executioner · Active',
+  'Fire Arrows · Rank 3',
+  'Rapid Fire · Rank 4',
+  'Multishot · Rank 1'
+]
+all [
+  "The Queen's Bow",
+  'Defenders',
+  'Castle & Crown',
+  'Legendary',
+  'Armory',
+  'Market'
+]
+resume ok

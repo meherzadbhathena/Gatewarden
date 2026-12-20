@@ -1,0 +1,12 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+stages 14
+save crowweb390s14-map 1080 2337
+save crowweb390s14-trial 1080 2337
+stage The Pleasure Gardens false 1360 0
+save crowweb390s14-upgrade 1080 2337
+queued { id: 'power', from: 1 } 1
+save crowweb390s14-pause 1080 2337
+After cancel null false
+save crowweb390s14-mark 1080 2337
+save crowweb390s14-done 1080 2337
+Crest 1 0 null 271.5577342335672 field zoom 1.278

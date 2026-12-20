@@ -1,0 +1,13 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+start 1782.216353 0.03333333333333333 1080 1920 anim:sprites/queen-tier3-directional.webp 48 1360 1
+0 0.05 220 1456 idle 96 undefined 0 null
+17 0.3333 234.7 1456 turn 7 undefined 0 null
+26 0.4833 337 1455.4 walk-right 40 undefined 0 null
+81 1.4 840 1455.4 settle 126 undefined 0 null
+85 1.4667 840 1455.7 turn-to-fire 14 undefined 0 null
+98 1.6833 840 1456 idle 20 undefined 0 null
+164 2.7833 825.3 1455.8 turn 17 undefined 0 null
+173 2.9333 723 1455.1 walk-left 57 undefined 0 null
+228 3.85 220 1455.5 settle 71 undefined 0 null
+232 3.9167 220 1455.8 turn-to-fire 24 undefined 0 null
+245 4.1333 220 1456 idle 20 undefined 0 null

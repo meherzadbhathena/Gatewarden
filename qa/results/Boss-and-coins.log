@@ -1,0 +1,21 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+stages 5
+save crowweb320s5-map 1080 1917
+save crowweb320s5-trial 1080 1917
+stage Crow Hill true 1360 0
+plan [["brute",0.5],["runner",0.8],["runner",2.6],["runner",2.9],["grunt",3.2],["grunt",4.7],["archer",5],["archer",5.4],["runner",6.8],["runner",7.1],["grunt",7.5],["boss",7.5],["runner",8.9],["runner",9.3],["grunt",9.6],["runner",11],["runner",11.4],["grunt",11.7],["runner",13.2],["grunt",13.5],["seductress",15.3],["grunt",15.6],["grunt",15.9],["grunt",17.4],["seductress",17.7],["grunt",18],["grunt",19.5],["grunt",19.8]]
+dropped [
+  [ 935.4858421566923, 620, 1 ],
+  [ 315, 620, 3 ],
+  [ 160.96953960259881, 620, 3 ]
+]
+hit [
+  [ 935.4858421566923, 620, [] ],
+  [ 315, 620, [] ],
+  [ 160.96953960259881, 620, [] ]
+]
+target 935.4858421566923 620 []
+save crowweb320s5-before 1080 1917
+save crowweb320s5-during 1080 1917
+preview true 2.2499999999999165 0.9666666666666746
+save crowweb320s5-after 1080 1917

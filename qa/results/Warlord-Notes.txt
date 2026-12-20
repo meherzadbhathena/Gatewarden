@@ -1,0 +1,24 @@
+GATEWARDEN    /    ROYAL CREST    /    WARLORD QUEEN
+
+A21 supersedes the Warlord section in the earlier Polish comparison.
+The old comparison movie and the Polish-*.log files document the previous
+release. The fall now ends with the Queen on one knee, bowed over the axe.
+The three original outfit-specific warlord pages provide all the artwork.
+The renderer uses the continuation of her hit reaction for the body,
+the matching face and hair poses for the bow and the original painted
+limbs, greaves, cape, crown, belt and axe for the individual moving parts.
+These are articulated poses, baked into separate sprites. The same pose
+transforms apply to the original wear layers.
+
+The twelve updated asset files are the landing and wear atlases for all
+three tiers in the full and compact profiles. Each contains twelve frames
+in a 4 by 3 grid. Body cells measure 640 by 568 and 320 by 284 respectively.
+The pivot sits at 320,478 in game units. Wear uses half-size cells.
+Battle code, all other game art and the save system are unchanged.
+
+For the visual check, use Stage 5 or the animation lab. Stage 5 uses tier
+2. The preview also shows tiers 1 and 3 on the same field for comparison.
+The crouch and landing start after the original five reaction poses.
+The existing 1.12 second release time and 320 millisecond hold still apply.
+Testing used simulated inputs and the Phaser Canvas renderer. These checks
+do not measure performance on a physical phone or a WebGL device.

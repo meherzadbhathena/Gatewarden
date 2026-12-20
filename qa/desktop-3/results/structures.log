@@ -1,0 +1,8 @@
+Spike hold {"tower":false,"first":{"tick":2,"x":430,"y":653,"holdRemaining":1.383,"siege":false},"last":{"tick":84,"x":414,"y":658,"holdRemaining":0.017,"siege":false},"maxSideways":16}
+Spike hold {"tower":true,"first":{"tick":2,"x":430,"y":653,"holdRemaining":1.383,"siege":false},"last":{"tick":84,"x":187,"y":658,"holdRemaining":0.017,"siege":true},"maxSideways":243}
+Object attack {"kind":"grunt","mode":"barricade","n":120,"damage":12,"frames":[7,8,9,10],"walk":120,"state":"walk"}
+Object attack {"kind":"grunt","mode":"tower","n":120,"damage":30,"frames":[7,13],"walk":110,"state":"walk"}
+Object attack {"kind":"runner","mode":"barricade","n":120,"damage":12,"frames":[6,7,8,9],"walk":120,"state":"walk"}
+Object attack {"kind":"runner","mode":"tower","n":120,"damage":30,"frames":[6,21],"walk":110,"state":"walk"}
+Object attack {"kind":"brute","mode":"barricade","n":120,"damage":32,"frames":[108],"walk":120,"state":"walk"}
+Object attack {"kind":"brute","mode":"tower","n":120,"damage":48,"frames":[109,36,37,38,39,40,41,42,43],"walk":78,"state":"walk"}

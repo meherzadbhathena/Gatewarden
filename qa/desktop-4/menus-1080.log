@@ -1,0 +1,15 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+{"W":1920,"H":1080,"name":"menu","n":39,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"court","n":17,"min":20.02,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"throne","n":19,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"map","n":51,"min":20,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"picker","n":14,"min":19.69,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"map4","n":38,"min":19.69,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"picker17","n":14,"min":19.69,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"wardrobe","n":31,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"armory","n":40,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"castle","n":26,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"armory-late","n":40,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"castle-late","n":26,"min":20.25,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"new-map","n":53,"min":20,"small":[],"outside":[],"clashes":[]}
+{"W":1920,"H":1080,"name":"picker1","n":11,"min":19.69,"small":[],"outside":[],"clashes":[]}

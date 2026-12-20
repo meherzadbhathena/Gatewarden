@@ -1,0 +1,20 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+stages 17
+save crowsolo390s17-map 1080 2337
+save crowsolo390s17-map2 1080 2337
+save crowsolo390s17-trial 1080 2337
+stage The Moonlit Ruins true 1360 163.3846153846154
+save crowsolo390s17-touch-success 1080 2337
+drill {
+  x: 900,
+  age: 0.75,
+  success: true,
+  owner: null,
+  closed: false,
+  startPointer: 540,
+  startX: 540
+}
+post 805
+coin true
+save crowsolo390s17-coin-post 1080 2337
+focus true

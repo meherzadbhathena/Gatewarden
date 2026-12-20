@@ -1,0 +1,55 @@
+{
+  dx: -230,
+  dy: 0,
+  button: 0,
+  practiceX: 275.5,
+  battleX: 275.5,
+  practiceSuccess: true,
+  outcome: 'interrupted',
+  heroHPcost: 0,
+  wallHPcost: 0
+}
+{
+  dx: -230,
+  dy: 310,
+  button: 0,
+  practiceX: 275.5,
+  battleX: 540,
+  practiceSuccess: true,
+  outcome: 'released',
+  heroHPcost: 8,
+  wallHPcost: 63
+}
+{
+  dx: 230,
+  dy: 310,
+  button: 0,
+  practiceX: 804.5,
+  battleX: 540,
+  practiceSuccess: true,
+  outcome: 'released',
+  heroHPcost: 8,
+  wallHPcost: 63
+}
+{
+  dx: -230,
+  dy: 0,
+  button: 1,
+  practiceX: 275.5,
+  battleX: 540,
+  practiceSuccess: true,
+  outcome: 'released',
+  heroHPcost: 8,
+  wallHPcost: 63
+}
+{
+  dx: -230,
+  dy: 0,
+  button: 2,
+  practiceX: 275.5,
+  battleX: 540,
+  practiceSuccess: true,
+  outcome: 'released',
+  heroHPcost: 8,
+  wallHPcost: 63
+}

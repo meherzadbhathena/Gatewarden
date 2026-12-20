@@ -1,0 +1,8 @@
+Window width,Window height,Card layouts,"Minimum projected text, CSS px","Narrowest action clearance, canvas units",Overflows
+320,568,32,14.81,34,0
+390,844,32,14.81,34,0
+1024,660,32,14.78,34,0
+1280,720,32,15.0,34,0
+1440,900,32,17.34,34,0
+1920,1080,32,20.81,34,0
+2560,1440,32,27.75,34,0

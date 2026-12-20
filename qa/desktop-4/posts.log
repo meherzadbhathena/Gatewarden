@@ -1,0 +1,9 @@
+{"delay":0,"x":275,"before":[{"x":540,"post":null},{"x":270,"post":125}],"after":[{"x":540,"post":275},{"x":270,"post":125}]}
+{"delay":0,"x":450,"before":[{"x":540,"post":null},{"x":270,"post":125}],"after":[{"x":540,"post":450},{"x":270,"post":125}]}
+{"delay":0,"x":955,"before":[{"x":540,"post":null},{"x":270,"post":125}],"after":[{"x":540,"post":955},{"x":270,"post":125}]}
+{"delay":24,"x":275,"before":[{"x":724,"post":null},{"x":125,"post":125}],"after":[{"x":724,"post":275},{"x":125,"post":125}]}
+{"delay":24,"x":450,"before":[{"x":724,"post":null},{"x":125,"post":125}],"after":[{"x":724,"post":450},{"x":125,"post":125}]}
+{"delay":24,"x":955,"before":[{"x":724,"post":null},{"x":125,"post":125}],"after":[{"x":724,"post":955},{"x":125,"post":125}]}
+{"delay":60,"x":275,"before":[{"x":913,"post":null},{"x":125,"post":125}],"after":[{"x":913,"post":275},{"x":125,"post":125}]}
+{"delay":60,"x":450,"before":[{"x":913,"post":null},{"x":125,"post":125}],"after":[{"x":913,"post":450},{"x":125,"post":125}]}
+{"delay":60,"x":955,"before":[{"x":913,"post":null},{"x":125,"post":125}],"after":[{"x":913,"post":955},{"x":125,"post":125}]}

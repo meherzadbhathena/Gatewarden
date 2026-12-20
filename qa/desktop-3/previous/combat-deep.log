@@ -1,0 +1,8 @@
+Coin trip {"y":1080,"crossed":2,"overlaps":27,"closest":10.8,"damage":6}
+Coin trip {"y":1250,"crossed":2,"overlaps":27,"closest":5.5,"damage":0}
+Coin trip {"y":1300,"crossed":2,"overlaps":24,"closest":3.6,"damage":0}
+Tower shot {"x":187,"actorX":184,"arrowX":178,"gap":6,"shieldLost":14}
+Tower shot {"x":455,"actorX":215,"arrowX":446,"gap":231,"shieldLost":14}
+Empress {"frost":false,"shots":[],"seconds":3.217,"outcome":"released"}
+Empress {"frost":true,"shots":[{"secondsLeft":0.35,"frozen":false,"hint":"Thaw ally · hold blue lane · 1s"},{"secondsLeft":0.017,"frozen":false,"hint":"Thaw ally · hold blue lane · 1s"}],"seconds":3.95,"outcome":"released"}
+Empress after loss {"remainingArchers":0,"lost":1,"secondsLeft":1.75,"hint":"Thaw ally · hold blue lane · 2s"}

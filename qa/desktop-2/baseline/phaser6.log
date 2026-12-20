@@ -1,0 +1,397 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+frame 1 4 Boot 1 171 undefined 0 undefined 5
+frame 2 13 Menu 0 173 undefined 0 undefined 5
+frame 3 25 Menu 0 173 undefined 0 undefined 5
+frame 4 34 Menu 1 183 undefined 1 undefined 5
+frame 5 45 Menu 1 183 undefined 1 undefined 5
+frame 6 55 Map 1 189 undefined 2 undefined 5
+frame 7 63 Map 1 189 undefined 2 undefined 5
+frame 8 71 Game 1 221 null 2 1 5
+frame 9 77 Game 1 221 null 3 1 5
+frame 10 83 Game 1 221 cards 4 1 5
+frame 11 89 Game 1 221 null 5 1 5
+frame 12 96 Game 1 221 null 6 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', true ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus'
+]
+frame 13 101 Game 1 221 null 6 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', true ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus'
+]
+frame 14 107 Game 1 221 null 6 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', true ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus'
+]
+frame 15 114 Game 1 221 null 7 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 7 false null false undefined undefined
+keyupstream 8 ONE 4144.924005 undefined null true
+keyupstream 8 ONE 4144.924005 undefined null false
+keyupstream 8 DOWN 4148.143225 undefined null false
+same frame mark false undefined
+frame 16 122 Game 1 221 null 8 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 8 false null false undefined undefined
+keyupstream 9 ONE 4370.842672 undefined null true
+frame 17 129 Game 1 221 null 9 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 9 false null true undefined undefined
+frame 18 135 Game 1 221 null 10 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 10 false null true undefined undefined
+keyupstream 11 DOWN 4870.150048 undefined null true
+separate mark true 189.96418621352925
+frame 19 140 Game 1 221 null 11 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 11 false null true undefined undefined
+keyupstream 12 ONE 5104.001952 undefined null false
+frame 20 145 Game 1 221 null 12 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 12 false null false undefined undefined
+keyupstream 13 ESC 5327.064095 undefined null false
+keyupstream 13 ESC 5327.064095 undefined null false
+keyupstream 13 D 5339.871489 undefined null false
+same frame pause false null
+frame 21 148 Game 1 221 null 13 1 5
+rail false 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'battle:pause',
+  'battle:upgrade',
+  'battle:market',
+  'battle:command:focus',
+  'battle:command:post',
+  'battle:mark',
+  'battle:castleShield'
+]
+STATE 13 true null false undefined undefined
+keyupstream 14 ESC 5541.773906 undefined null false
+frame 22 153 Game 1 221 pause 14 1 5
+rail true 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'pause:resume',
+  'pause:restart',
+  'pause:objectives',
+  'pause:guide',
+  'pause:quit',
+  'pause:sound',
+  'pause:music',
+  'pause:vibration',
+  'pause:effects'
+]
+STATE 14 true null false undefined undefined
+frame 23 159 Game 1 221 pause 15 1 5
+rail true 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'pause:resume',
+  'pause:restart',
+  'pause:objectives',
+  'pause:guide',
+  'pause:quit',
+  'pause:sound',
+  'pause:music',
+  'pause:vibration',
+  'pause:effects'
+]
+STATE 15 true null false undefined undefined
+separate pause true pause
+frame 24 165 Game 1 221 pause 16 1 5
+rail true 1021px [
+  [ undefined, undefined ],
+  [ 'Focus Fire', false ],
+  [ 'Guard Post', false ],
+  [ 'Assist', true ],
+  [ 'Upgrade ready', false ],
+  [ 'Market', false ],
+  [ 'Move', undefined ]
+]
+actual input 1 {
+  x: 466.875,
+  y: 0,
+  width: 506.25,
+  height: 900,
+  left: 466.875,
+  top: 0,
+  right: 973.125,
+  bottom: 900
+} [
+  'pause:resume',
+  'pause:restart',
+  'pause:objectives',
+  'pause:guide',
+  'pause:quit',
+  'pause:sound',
+  'pause:music',
+  'pause:vibration',
+  'pause:effects'
+]
+STATE 16 true null false undefined undefined

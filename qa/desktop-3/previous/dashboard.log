@@ -1,0 +1,7 @@
+Menu before storage update {"visible":["The Queen","Mastery rank 1 / 10","3 / 51 campaign stars","Miller's Ford  •  1/17 cleared"],"portrait":"pt_hero_queen_base1","coins":"40","role":"queen","selected":"queen","savedStars":{"0":3},"restarts":0}
+Menu on focus {"visible":["The Queen","Mastery rank 1 / 10","3 / 51 campaign stars","Miller's Ford  •  1/17 cleared"],"portrait":"pt_hero_queen_base1","coins":"200","role":"king","selected":"queen","savedStars":{"0":3,"1":3},"restarts":0}
+Menu after choosing Queen {"visible":["The Queen","Mastery rank 1 / 10","3 / 51 campaign stars","Miller's Ford  •  1/17 cleared"],"portrait":"pt_hero_queen_base1","coins":"200","role":"king","selected":"queen","savedStars":{"0":3,"1":3},"restarts":0}
+Ruler loaded by combat king
+Power picker open {"display":["barrage","healing"],"disk":["castleShield","frostStorm"]}
+Actual loadout after Done ["castleShield","frostStorm"]
+Artwork {"urls":116,"missing":[],"kingDefeat":null}

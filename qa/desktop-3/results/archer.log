@@ -1,0 +1,6 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+shot 61 [
+  'anim:sprites/ally_shoot_up_t3.png',
+  'anim:sprites/ally_run_t3.webp',
+  'anim:sprites/ally_defense_t3.webp'
+]

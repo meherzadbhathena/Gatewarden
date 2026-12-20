@@ -1,0 +1,20 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+stages 17
+save crowweb320s17-map 1080 1760
+save crowweb320s17-map2 1080 1760
+save crowweb320s17-trial 1080 1760
+stage The Moonlit Ruins true 1360 148.92307692307693
+save crowweb320s17-touch-success 1080 1760
+drill {
+  x: 900,
+  age: 0.75,
+  success: true,
+  owner: null,
+  closed: false,
+  startPointer: 540,
+  startX: 540
+}
+post 805
+coin true
+save crowweb320s17-coin-post 1080 1760
+focus true

@@ -1,0 +1,368 @@
+{
+  "hashes": {
+    "game.js": "e02ad93bb364060e36cdc40d03545e8af46fa68aaffaa8074ec15c354cb657a3",
+    "systems.js": "0622b08a6e9402af8e83181ba00fce29dc968a4b83a59f05f2e75cb56d6ace4b",
+    "phaser-platform.js": "e5187d95248ff3b76b35d807879c9985c8b2d2c6157c7aea1a6faae386a54ce2",
+    "compact/sprites/en_pirate_3_anim.webp.webp": "bb5a6b36f6985a39b08a5783eee8972eec9b950f581931e7575702fa9bcec67d",
+    "compact/sprites/en_icewitch_3_anim.webp.webp": "79834a388fe45ec8bcdecff6d99a1fb12369dc493bdb31aec00d55bb57cb4848",
+    "assets/sprites/cannonball.png": "19888cf58c830b3d3067fe261f7ee185f49ba5ce280123dccceaa014efe562d9",
+    "assets/sprites/projectiles/frost-shard.png": "86b3fb08a9f03ab5b7d3c1ecdc3370189be9fa4eb211ade266ca5418418451f2"
+  },
+  "renderer": "Phaser Canvas",
+  "width": 1080,
+  "height": 1920,
+  "graphics": "compact",
+  "stage": 10,
+  "fieldZoom": 1,
+  "bossScale": 1,
+  "assets": [
+    "sprites/en_pirate_3_anim.webp",
+    "sprites/en_icewitch_3_anim.webp"
+  ],
+  "flash": {
+    "pixelCount": 1319,
+    "x": 370.5511751326763,
+    "y": 514.2994692949204
+  },
+  "deltaY": 176,
+  "frames": [
+    {
+      "tick": 0,
+      "ms": 0,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 30,
+          "x": 310,
+          "y": 857.3333333333334,
+          "rotation": 0.0476666666666663,
+          "projectile": "gw-cannonball",
+          "px": 360,
+          "py": 690
+        },
+        {
+          "type": "icewitch",
+          "pose": 19,
+          "x": 780,
+          "y": 854.1333333333333,
+          "rotation": 0.026866666666666816,
+          "projectile": "gw-frost-shard",
+          "px": 780,
+          "py": 700
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "ms": 16.67,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 30,
+          "x": 310,
+          "y": 856.6666666666666,
+          "rotation": 0.043333333333333,
+          "projectile": "gw-cannonball",
+          "px": 359.0740740740741,
+          "py": 687.8453074462392
+        },
+        {
+          "type": "icewitch",
+          "pose": 19,
+          "x": 780,
+          "y": 853.4666666666667,
+          "rotation": 0.022533333333333516,
+          "projectile": "gw-frost-shard",
+          "px": 767.9470443442679,
+          "py": 710.6924349576968
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "ms": 33.33,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 30,
+          "x": 310,
+          "y": 856,
+          "rotation": 0.0389999999999997,
+          "projectile": "gw-cannonball",
+          "px": 358.14814814814815,
+          "py": 685.7417682533661
+        },
+        {
+          "type": "icewitch",
+          "pose": 19,
+          "x": 780,
+          "y": 852.8,
+          "rotation": 0.018200000000000216,
+          "projectile": "gw-frost-shard",
+          "px": 755.8940886885357,
+          "py": 721.3840174138438
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "ms": 50,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 30,
+          "x": 310,
+          "y": 855.3333333333334,
+          "rotation": 0.0346666666666664,
+          "projectile": "gw-cannonball",
+          "px": 357.22222222222223,
+          "py": 683.7403626954871
+        },
+        {
+          "type": "icewitch",
+          "pose": 19,
+          "x": 780,
+          "y": 852.1333333333333,
+          "rotation": 0.013866666666666916,
+          "projectile": "gw-frost-shard",
+          "px": 743.8411330328036,
+          "py": 732.0747000575874
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "ms": 66.67,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 30,
+          "x": 310,
+          "y": 854.6666666666666,
+          "rotation": 0.0303333333333331,
+          "projectile": "gw-cannonball",
+          "px": 356.2962962962963,
+          "py": 681.8917254588174
+        },
+        {
+          "type": "icewitch",
+          "pose": 20,
+          "x": 780,
+          "y": 851.4666666666667,
+          "rotation": 0.009533333333333616,
+          "projectile": "gw-frost-shard",
+          "px": 731.7881773770714,
+          "py": 742.764439940768
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "ms": 83.33,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 31,
+          "x": 310,
+          "y": 854,
+          "rotation": 0.0259999999999998,
+          "projectile": "gw-cannonball",
+          "px": 355.3703703703704,
+          "py": 680.2459743099313
+        },
+        {
+          "type": "icewitch",
+          "pose": 20,
+          "x": 780,
+          "y": 850.8,
+          "rotation": 0.0052000000000003155,
+          "projectile": "gw-frost-shard",
+          "px": 719.7352217213393,
+          "py": 753.4531984143692
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "ms": 100,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 31,
+          "x": 310,
+          "y": 853.3333333333334,
+          "rotation": 0.0216666666666665,
+          "projectile": "gw-cannonball",
+          "px": 354.44444444444446,
+          "py": 678.8525405131039
+        },
+        {
+          "type": "icewitch",
+          "pose": 20,
+          "x": 780,
+          "y": 850.1333333333333,
+          "rotation": 0.0008666666666670153,
+          "projectile": "gw-frost-shard",
+          "px": 707.6822660656071,
+          "py": 764.1409410747727
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "ms": 116.67,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 31,
+          "x": 310,
+          "y": 852.6666666666666,
+          "rotation": 0.0173333333333332,
+          "projectile": "gw-cannonball",
+          "px": 353.51851851851853,
+          "py": 677.76000157056
+        },
+        {
+          "type": "icewitch",
+          "pose": 20,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 695.629310409875,
+          "py": 774.8276377216952
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "ms": 133.33,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 31,
+          "x": 310,
+          "y": 852,
+          "rotation": 0.0129999999999999,
+          "projectile": "gw-cannonball",
+          "px": 352.5925925925926,
+          "py": 677.0159168515835
+        },
+        {
+          "type": "icewitch",
+          "pose": 21,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 683.5763547541428,
+          "py": 785.5132623280017
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "ms": 150,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 32,
+          "x": 310,
+          "y": 851.3333333333334,
+          "rotation": 0.0086666666666666,
+          "projectile": "gw-cannonball",
+          "px": 351.6666666666667,
+          "py": 676.6666666666666
+        },
+        {
+          "type": "icewitch",
+          "pose": 21,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 671.5233990984107,
+          "py": 796.1977930204514
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "ms": 166.67,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 32,
+          "x": 310,
+          "y": 850.6666666666666,
+          "rotation": 0.0043333333333333,
+          "projectile": "gw-cannonball",
+          "px": 350.74074074074076,
+          "py": 676.75729533122
+        },
+        {
+          "type": "icewitch",
+          "pose": 21,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 659.4704434426785,
+          "py": 806.8812120697115
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "ms": 183.33,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 32,
+          "x": 310,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-cannonball",
+          "px": 349.81481481481484,
+          "py": 677.3313587498682
+        },
+        {
+          "type": "icewitch",
+          "pose": 21,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 647.4174877869464,
+          "py": 817.5635058875522
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "ms": 200,
+      "rows": [
+        {
+          "type": "pirate",
+          "pose": 32,
+          "x": 310,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-cannonball",
+          "px": 348.8888888888889,
+          "py": 678.4307770370553
+        },
+        {
+          "type": "icewitch",
+          "pose": 22,
+          "x": 780,
+          "y": 850,
+          "rotation": 0,
+          "projectile": "gw-frost-shard",
+          "px": 635.3645321312142,
+          "py": 828.2446650289418
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+Pirate Queen. Cannonball at 360, 690 and flash centre at 370.6, 514.3. Vertical distance 176 px.
+Ice Witch. One live projectile per observed frame. Check cells 19 and 20 against cell 21 in projectiles.png.

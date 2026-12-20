@@ -1,0 +1,31 @@
+﻿ID,Previous finding,Change and verification,Test,Result
+D01,Pause can undo itself in a busy frame,A key event is handled once even when several keys arrive in one frame. The combined Esc sequence keeps Pause open.,qa/release-input.cjs,Passed
+D02,An unintended mouse click can spend gold,The Market requires a matching primary-button press and release. The 200-gold test stays at 200 for both other buttons. A primary purchase then leaves 180.,qa/release-input.cjs,Passed
+D03,Browser shortcuts can activate powers,"Browser, composition and text-entry events no longer trigger battle shortcuts or movement.",qa/release-input.cjs,Passed
+D04,Moving cancels Focus Fire and Guard Post,Holding a direction leaves Focus Fire and Guard Post armed until the player confirms or cancels.,qa/release-input.cjs,Passed
+D05,Repeating an edge click will not release a guard,Both edges compare the snapped post coordinates. A guard’s death cancels the pending release instead of moving a different guard.,qa/release-input.cjs,Passed
+D06,Mark still spends its cooldown behind buttons,Mark and Focus Fire skip covered targets when selecting and confirming. Existing Focus orders survive brief cover.,qa/release-input.cjs,Passed
+D07,Stage 17 practice rewards an unsafe tap,"Practice and battle use held movement and brake on release. Both now reject the short, unsafe Stage 17 tap.",qa/release-bosses.cjs,Passed
+D08,Two attackers can block each other at a tower,Two reachable siege positions allow simultaneous attacks. Additional attackers keep moving instead of locking the approach.,qa/release-combat.cjs,Passed
+D09,Upgrades rewrite shots already in flight,Ruler and ally arrows retain their launch effects. Catapults commit at the start of the throw. A previously committed rock still deals 72 in the Siege Master test.,qa/release-combat.cjs,Passed
+D10,Frost fails to slow tower and barricade attacks,Ordinary attacks on towers and barricades follow Frost Storm and Eternal Winter. Special timers retain their own rules.,qa/release-combat.cjs,Passed
+D11,A wall shot can bypass a posted guard,The Huntress checks for eligible wall targets at impact. A ruler who has already left cannot absorb a wall shot.,qa/release-combat.cjs,Passed
+D12,The axe sweep bypasses Shield Mastery,"Posted, non-attacking guards apply melee block to Warlord axe sweeps as well as daggers. Attacking guards take full damage.",qa/release-combat.cjs,Passed
+D13,The Succubus jumps backwards on landing,The Succubus releases her tower position at takeoff and checks for new contact after landing.,qa/release-bosses.cjs,Passed
+D14,The Usurper still says Charging at the gate,"At the wall, the Usurper’s health bar switches from Charging to Attacking.",qa/release-bosses.cjs,Passed
+D15,The Warlord’s phase hides her bounty,The Warlord’s health bar shows Bounty alongside the current phase and recovery state.,qa/release-bosses.cjs,Passed
+D16,Retry can report success and lose a discovery,Retry merges unsaved discoveries and preferences and verifies the saved data. The sighting survived a cold reload.,qa/release-saves.cjs,Passed
+D17,One damaged item ID can spoil a good backup,Unknown gear and invalid slots no longer replace a healthy backup. If both copies are damaged the player can review recovery before saving.,qa/release-saves.cjs,Passed
+D18,An old battle can pay a replacement profile,A persistent campaign identifier stops an old battle paying a replacement profile. The old session remains available for export.,qa/release-saves.cjs,Passed
+D19,A failed backup repair hides Retry,Retry remains available after another failed repair until both copies agree.,qa/release-saves.cjs,Passed
+D20,A delayed outfit purchase leaves phantom gold,"The active Armory tab updates after an outfit purchase finishes, even if the player changed tabs while waiting.",qa/release-menus.cjs,Passed
+D21,Equipment and the Court reject affordable purchases,Equipment and Court balances update on entry and when a shared save changes. Prices are rechecked during the transaction.,qa/release-menus.cjs,Passed
+D22,The map can hide an impossible objective,The map updates power warnings and applies delayed progress changes after dialogs close.,qa/release-menus.cjs,Passed
+D23,Six guide symbols are blank and one is wrong,The guide and Market share symbol mappings. All 52 rows produced visible symbols and all 14 Market entries matched.,qa/release-menus.cjs,Passed
+D24,Resizing leaves the open upgrade card undersized,"Resizing an open card preserves keyboard focus, selection and points. Sharp Tips now shows the same text sizes before and after reopening.",qa/release-layout.cjs,Passed
+D25,Small desktop windows shrink key instructions,"Market details use the space below the price, and the pause controls use four lines of shortcuts. Both tested at 13.75 CSS pixels in the 660-high window.",qa/release-layout.cjs,Passed
+D26,The defeat report revives a previous boss mistake,Defeat reports show a missed boss counter only from the wave in which the gate fell.,qa/release-bosses.cjs,Passed
+D27,Victory freezes enemies midway through fading,"Landed enemies now finish fading before results appear while combat, scores and rewards stay frozen.",qa/release-fades.cjs,Passed
+D28,The Rogue’s dagger disappears before it lands,The Rogue’s dropped dagger follows the hand to the existing landing position through the two missing frames.,qa/release-art.cjs,Passed
+D29,The Whip Mistress reverses twice in one fall,"Two new right-facing poses per tier keep the Whip Mistress’s head, hair and boots moving in the same direction.",qa/release-art.cjs,Passed
+D30,Lady Cupid’s bow jumps across her body,Lady Cupid’s hands release the bow. It rests on the same side of the body throughout the landing.,qa/release-art.cjs,Passed

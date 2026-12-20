@@ -1,0 +1,24 @@
+ROYAL CREST MOTION UPDATE    /    16 December 2026
+
+Read Motion-Regression.log for the current 27 checks. Other files with
+the Motion- prefix document the new build. Earlier logs, balance tables
+and release notes refer to the preceding Royal Crest build.
+
+The Canvas comparison uses isolated Stage 9 encounters and a Stage 2
+climb with simulated input. It was recorded in a local JS harness with
+the bundled Phaser engine, simulated DOM, 60 Hz steps and no audio.
+The before and after drag scenarios have identical horizontal positions
+and launch ticks. The older turn-only control was recaptured using that
+same version. The PNG and WebP data in all 735 portable image entries
+were compared against their corresponding files in the Full build.
+
+Sprite checks cover 336 populated action slots in each quality profile.
+They check non-empty art, safe cell edges, visible damage marks and
+substantial alpha outside the matching body. They do not assess style.
+The supplemental atlas files keep the original smitten keys. The first
+six cells contain the reaction. Queen cells 6–25 carry the two turns.
+Four outbound and four inbound running cells start at 26 for the Queen
+and 6 for the King. The action atlas cells use 400 × 340 with feet at 322.
+High-speed attack, command, manual and charm effects share the normal
+combat clock. An imminent volley can keep the ruler in a shooting pose
+while the spell or special remains visible through its separate effects.

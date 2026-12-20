@@ -1,0 +1,24 @@
+﻿Test set,Stage attempts,Wins,Three stars,No recorded wall or ruler damage,Royal Crests
+career-aim,68,68,67,62,58
+career-react,68,68,68,68,60
+gesture-24-1920,68,68,61,20,18
+gesture-30-1760,68,68,58,12,17
+gesture-30-1920,68,68,58,12,17
+gesture-30-2340,68,68,58,12,17
+gesture-36-1920,68,68,55,16,15
+nonmeta,60,60,60,41,60
+trials-bow,51,48,48,42,0
+trials-garrison,51,48,48,39,0
+trials-siege,51,48,48,36,0
+"Final Trial, base, 1760",6,0,0,0,0
+"Final Trial, base, 1920",6,0,0,0,0
+"Final Trial, base, 2340",6,0,0,0,0
+"Final Trial, counter, 1760",6,6,0,0,0
+"Final Trial, counter, 1920",6,6,0,0,0
+"Final Trial, counter, 2340",6,6,0,0,0
+"Final Trial, repair, 1760",6,4,1,0,0
+"Final Trial, repair, 1920",6,4,1,0,0
+"Final Trial, repair, 2340",6,4,1,0,0
+"Final Trial, both, 1760",6,6,6,0,0
+"Final Trial, both, 1920",6,6,6,0,0
+"Final Trial, both, 2340",6,6,6,0,0

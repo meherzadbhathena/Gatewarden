@@ -1,0 +1,28 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+start 4286.13693 0.05 1080 1920 anim:sprites/queen-tier3-directional.webp 48 1360 1
+runner walk 0/1/2/3/4/5/6/7/8/9/10/11
+runner attack 0/1/2/3/4/5/6/7/8/9/10/11
+grunt walk 0/1/2/3/4/5/6/7/8/9/10/11
+grunt attack 0/1/2/3/4/5/6/7/8/9/10/11
+archer walk 0/1/2/3/4/5/6/7/8/9/10/11
+archer attack 0/1/2/3/4/5/6/7/8/9/10/11
+dancer walk 0/1/2/3/4/5/6/7/8/9/10/11
+dancer attack 4/5/6/7/8/9/10/11
+enchantress walk 0/1/2/3/4/5/6/7/8/9/10/11
+enchantress attack 0/1/2/3/4/5/6/7/8/9/10/11
+temptress walk 0/1/2/3/4/5/6/7/8/9/10/11
+temptress attack 0/1/2/3/4/5/6/7/8/9/10/11
+icewitch walk 0/1/2/3/4/5/6/7/8/9/10/11
+icewitch attack 0/1/2/3/4/5/6/7/8/9/10/11
+cupid walk 0/1/2/3/4/5/6/7/8/9/10/11
+cupid attack 0/1/2/3/4/5/6/7/8/9/10/11
+burglar walk 0/1/2/3/4/5/6/7/8/9/10/11
+burglar attack 0/1/2/3/4/5/6/7/8/9/10/11
+fatale walk 0/1/2/3/4/5/6/7/8/9/10/11
+fatale attack 0/1/2/3/4/5/6/7/8/9/10/11
+whip walk 0/1/2/3/4/5/6/7/8/9/10/11
+whip attack 0/1/2/3/4/5/6/7/8/9/10/11
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+start 3309.961324 0.016666666666666666 1080 1920 anim:sprites/queen-tier2-directional.webp 48 1360 1
+boss walk 0/1/2/3/4/5/6/7/8/9/10/11
+boss attack 0/1/2/3/4/5/6/7/8/9/10/11

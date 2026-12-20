@@ -1,0 +1,342 @@
+
+Running save-tests
+{
+  "recovery": "8 invalid primary shapes, dual corruption live and cold, quarantine, recovery, competing campaign, latest revision",
+  "overlap": "8 lock orders and preference/refresh combinations preserve bow and 480 gold",
+  "offline": "read denial and write denial allow temporary victory, idempotent retry, equipment and durable recovery",
+  "loot": "old and fresh win Crown then Mantle, third win no duplicates, old receipts repaired once",
+  "portraits": "selection after all errors, wardrobe with 0, 4 and 5 portraits, reloading recovered keys"
+}
+
+Running regress-combat
+PASS GW-10/11. Both layer changes, windup, pause, delayed damage and post-clear.
+PASS GW-21. Fixed bolts, five tether sources and guard interception including recharge.
+PASS GW-22. Switch on immunity, resume on landing.
+PASS GW-23/24. Direct explosive effects and splash, frost amplification and expiry.
+PASS GW-03 30/60/120 Hz, 500ms stalls, 108 max-rate volleys in 30s
+PASS GW-03 30/60/120 Hz, 500ms stalls, identical mixed-battle shots, HP, positions and RNG
+PASS GW-03, 31 guard duels per refresh rate, 31 wins at each rate.
+PASS boss freeze recovery, cancelled tracking shot, rescue during lure.
+
+Running test-economy
+02 three opening restarts, combined tender, stale price and restart idempotence OK
+12 tier points persist through losses, market units confer no points
+25 next-rank text, Seer eligibility, odds endpoints and repeats OK
+26 Gold validity before spending and after market OK
+27 both orders 2520/2520
+28 stage 1 training bought 0 next 30 direct [ 25, 25, 25 ]
+28 stage 1 training bought 1 next 50 direct [ 25, 40, 45 ]
+28 stage 1 training bought 2 next 70 direct [ 25, 40, 55 ]
+28 stage 1 training bought 3 next 90 direct [ 25, 40, 55 ]
+28 stage 17 training bought 0 next 160 direct [ 135, 155, 155 ]
+28 stage 17 training bought 1 next 265 direct [ 135, 215, 260 ]
+28 stage 17 training bought 2 next 370 direct [ 135, 215, 295 ]
+28 stage 17 training bought 3 next 480 direct [ 135, 215, 295 ]
+30 all 17 stages support 3 goal routes; no reward on loss or non-participation
+31 distinct market damage sources and final blow OK
+
+Running test-economy-integrated
+Watch awarded only to full-wave survivors
+Burn source and one-time objective IDs OK
+Fresh boss loot equipped from report and re-open verified
+
+Running test-encounters
+Endless schedule, summoned assets, active and next-two-wave sheet selection passed for 120 waves
+New campaign threats are first, kept apart and within the rolled roster
+boss released 3.22
+boss interrupted 0.70
+vampire released 3.22
+vampire interrupted 0.03
+pirate released 3.22
+pirate interrupted 0.68
+empress released 3.22
+empress interrupted 0.60
+usurper released 3.22
+usurper interrupted 0.05
+succubus released 4.47
+succubus interrupted 1.60
+Endless crowd cap, withheld spawns, optional bounty HP and gold passed
+
+Running test-pauses
+boss → Hold both flags in turn → TEST STAGE
+vampire → Shoot the linked bat → TEST STAGE
+pirate → Cannon · hold gold lane → TEST STAGE
+empress → Nova · hold blue lane → TEST STAGE
+usurper → Stop orders · 3 ruler hits → TEST STAGE
+succubus → Drain · leave pink lane → TEST STAGE
+
+Running test-real
+Cleared stages only, fixed seed, neutral gear, separate record, no downgrade and normal perks restored
+Coin preview expires safely, second tap confirms, exactly one errand, automatic balance pays once
+Opening ward, archer boss bonus cap and siege bonus for grounded hit
+
+Running ux-key
+Tree 17
+Opened card buttons 2 [ 'Back', 'Learn' ] [ 'Back', 'Learn' ]
+Market [
+  'Close',
+  'Troops · 2',
+  'Defences · 4',
+  'Supplies · 2',
+  'Hire an Archer · 20 gold',
+  'Recruit a Royal Guard · 35 gold'
+]
+Trap [ 'Cancel', 'Place trap · arrows to aim' ]
+All UI events passed
+
+Running ux-newprobe
+Before touchcancel test 1000
+After touchcancel test 1000 0
+Armory invalid presses rejected. Legitimate purchase debited 40.
+Powers invalid presses rejected. One normal activation.
+
+Running ux-safe
+320 0 marker clearance 7.1 CSS px
+320 34 marker clearance 7.1 CSS px
+390 0 marker clearance 8.7 CSS px
+390 34 marker clearance 8.6 CSS px
+430 0 marker clearance 9.6 CSS px
+430 34 marker clearance 9.5 CSS px
+36 guard post and return gestures, vertical drift, secondary pointer, canceled drag, HUD priority and reduced-mode checks passed
+
+Running ux-onboarding
+PASS: first drag, cancelled drag, Skip, learn, archer deployment + refund, Save for later, return to battle, seen lesson. 68 tab layouts, 27 individual details.
+
+Running media-tests
+Art unavailable: anim:sprites/en_siren_1_song.webp
+{
+  touches: 0,
+  cap: 8192,
+  mobile: false,
+  base: 30.5,
+  stages: [
+    185.9, 192.3, 201.3,
+    225.9, 314.9, 232.8,
+    239.1, 314.2, 248.7,
+    324.7, 259.8,   331,
+    559.3, 308.5, 363.2,
+      413, 714.6
+  ],
+  peak: 727.7
+}
+Codex peak additional MiB 18.700000000000003
+Art unavailable: anim:sprites/en_siren_1_song.webp
+{
+  touches: 1,
+  cap: 8192,
+  mobile: true,
+  base: 30.5,
+  stages: [
+    103.8, 110.3, 119.3,
+    143.9, 176.9, 150.7,
+    157.1, 188.2, 166.7,
+    199.2, 177.7, 205.5,
+    223.6, 183.8, 195.9,
+    203.1,   251
+  ],
+  peak: 263.7
+}
+Codex peak additional MiB 18.700000000000003
+Art unavailable: anim:sprites/en_siren_1_song.webp
+{
+  touches: 1,
+  cap: 2048,
+  mobile: true,
+  base: 30.5,
+  stages: [
+    103.8, 110.3, 119.3,
+    143.9, 176.9, 150.7,
+    157.1, 188.2, 166.7,
+    199.2, 177.7, 205.5,
+    223.6, 183.8, 195.9,
+    203.1,   251
+  ],
+  peak: 263.7
+}
+Codex peak additional MiB 18.700000000000003
+Art unavailable: anim:sprites/en_siren_1_song.webp
+{
+  touches: 0,
+  cap: 4096,
+  mobile: false,
+  base: 30.5,
+  stages: [
+    178.5,   185,   194,
+    218.6, 307.5, 225.4,
+    231.8, 306.8, 241.3,
+    317.3, 252.4, 323.7,
+    385.3, 258.5, 270.6,
+    277.8, 412.7
+  ],
+  peak: 425.8
+}
+Codex peak additional MiB 18.700000000000003
+
+Running waves
+
+Running ra-campaign
+RA-14 move, interrupt, post, shield, pause, reset and missed mark at three rates
+RA-14 all 17 plans, boss separation and score thresholds
+RA-15 one-shot queue, no implicit spending on special offers or banked points
+RA-14/15 one-time reward, best time, earlier stars and replay state survive reload
+
+Running ra-coins
+RA-06 home snap, depth, resumed steering and balances on 4539 returns
+RA-06/11 controls, shots, second tap, cancel, reroute, recall and chilled return passed 30 Hz
+RA-06/11 controls, shots, second tap, cancel, reroute, recall and chilled return passed 60 Hz
+RA-06/11 controls, shots, second tap, cancel, reroute, recall and chilled return passed 120 Hz
+RA-12/13 300 drops with conserved value and safe hit regions
+
+Running ra-combat
+RA-19 · 25 reopens preserve countdown and healing
+RA-20 · the same payout after zero and 130 recurring summons
+RA-21 · baseline, Mark, ward, stacked and expiring modifiers at 30/60/120 Hz
+RA-22 · gear, guard mastery, Gold offers, capped spend and damage agree
+RA-23 · centre and edge contacts with six grounded bosses, including a charge
+RA-24 · no post-clear friendly fire and existing hostile flights settle first
+RA-25 · immunity checked on tower launch and impact, re-acquired on landing
+RA-26/27 · six boss wall causes, two drain sources, both rulers finish falling, reduced motion and frozen battle
+RA-28 · 264 reward orders across all Tax Office ranks, Court, Endless and Bounty
+
+Running ra-controls
+RA-07 93 interruption timings, 40 s covered, overlapping holds and explicit resume
+RA-09 independent owner and secondary exits, mixed changed touches, blur and interrupted press
+RA-10 immediate trap and barricade arrows after touch and keyboard entry, free cancellation
+RA-08 picture keeps focus both directions, blocks hidden purchase, restores opener and allows visible purchase
+
+Running ra-media
+Art unavailable: anim:sprites/en_succubus_3_anim.webp
+Art unavailable: anim:sprites/en_succubus_3_torn.webp
+Painted fallbacks, retry, 14 smitten clips and Lab cleanup passed { touch: 1, cap: 2048, preloadMiB: { entry: 272, lab: 142 } }
+Art unavailable: anim:sprites/en_succubus_3_anim.webp
+Art unavailable: anim:sprites/en_succubus_3_torn.webp
+Painted fallbacks, retry, 14 smitten clips and Lab cleanup passed { touch: 0, cap: 4096, preloadMiB: { entry: 434, lab: 217 } }
+Art unavailable: anim:sprites/en_succubus_3_anim24.webp
+Art unavailable: anim:sprites/en_succubus_3_torn24.webp
+Painted fallbacks, retry, 14 smitten clips and Lab cleanup passed { touch: 0, cap: 8192, preloadMiB: { entry: 736, lab: 224 } }
+Locked map silhouette, revealed medal and unavailable-mask fallback passed
+Silent interruption, failed resume, retry and preserved mute passed
+
+Running ra-saves
+RA-01 nested damage, sparse legacy, exact quarantine, ambiguous tie choices and cold relaunch passed
+RA-02 failed backup warning, delayed second-tab purchase and same-revision change preserved
+RA-03 queued repair race, explicit recovery and silent write failures passed
+RA-04 dismissal, persistent retry, victory, idempotent replay and cold reload passed at 869 gold
+RA-05 all five preference reversals survived restart
+
+Running ra-trials
+RA-16 tested both rulers, practice success, skip, no live time and no leaked keys
+RA-17 matching movement, shots, challenge and health on 4 layouts in campaign and Trial, including safe insets
+RA-18 separate bests across higher Trial win, lower Trial repeat and regular campaign replay
+
+Running motion-effects
+A05/A15/A16/A29 status cues, burn and hit feedback, effect pause, tower cleanup, defender retries passed
+
+Running motion-gallery
+A26 King cards, Queen detail paintings and live tree looks passed at waves 1, 8 and 16
+A28 Actual attackers, cleared projectiles, no absent foe and all pictured wall causes passed
+A32 Older records, fresh profiles, actual encounter order and deduplication passed
+A27/A32 Compact catalog passed. 69 variants, clip limits, timings and interrupted load.
+A27/A32 HD catalog passed. 69 variants, clip limits, timings and interrupted load.
+
+Running motion-interface
+Court safe areas, stationary arrival, cached miniature badges and Canvas readiness passed.
+
+Running motion-opponents
+36 tier-specific falls preserve the entry drawing and release the texture
+courtesan cleared on tick 50
+maiden cleared on tick 50
+wench cleared on tick 50
+usurper cleared on tick 65
+succubus cleared on tick 65
+Real hazards still block the wave, torn state keeps the same frame.
+
+Running motion-rulers
+Ruler animation tests passed { num: 280, walks: 14, shots: 14910 }
+
+Running motion-signals
+A04  Both rulers, all three directions, allied grip and invariant collision paths on three field projections
+A06  Flight pose matches every immunity tick with and without Frost, compact and HD
+A07  Aegis remains visible through Command. Timer expiry and charge remove it
+A13  Beam follows two moving endpoints at native sprite scale and cleans up on time
+A14  One mug at a time and unchanged release delay in eight throwing scenarios
+A34  Tower and defender shots keep the Huntress bolt at a consistent height
+
+Running motion-sprites
+Passed all 57 sprite scenarios: 15 cast cycles, 18 climbs, 18 escapes, 6 archer stance changes.
+
+Running finish-archer
+A17 passed 36 normal and interrupted changes of stance across both directions and three update rates.
+
+Running finish-cues
+A30 passed 4140 projected poses, 1800 ripped outlines, 145 minimum marker pixels.
+
+Running finish-falls
+144 full-frame falls across 36 tier/actor pairs, clean and worn, attack and walk. Wall clips, pause, stop, ownership and cue timing passed.
+Interrupted club swings and veil turns retained their phase in 66 cases.
+
+Running finish-icons
+44 distinct rendered symbols at 14 px and 30 px
+Guide includes overflow upgrades, one shared hit target and original fallback textures.
+
+Running finish-king
+King coin return passed 84 trips across seven looks, both directions, normal/chilled at 30/60/120 Hz
+
+Running finish-lanes
+A35 floor clearance and both fallback paths passed for 42 combinations. All other stage crops preserved.
+
+Running desktop-controls
+W01 W03 · Independent thumb, cancelled/outside taps, mouse during keyboard movement, latest order on both bows
+W02 W04 · Final guard cancellation and direct F or cycle-to-release at five positions
+W05 · Visible blur stops combat, clears held input and waits for manual resume across four panel states
+W06 · Both barricade edges agree across mouse, keyboard, speech and payment
+W07 W08 W09 · No hidden or vanished targets, no repeated casts in either slot, centered edge hints
+W10 · Aria position, occupant HP, selected state, announcement and deployment destination
+W49 · 27 short, long, diagonal, chilled and thawing trips agree to the displayed tenth
+
+Running desktop-menus
+W21 preflight links to the picker, refreshes the warning and counts one cast
+W26 training preserves an unrelated order, a regular level spends once and buying the same rank cancels it
+W27 W28 Trial bonuses, forced powers and campaign entry ranks
+W29 W30 two bow previews, actual burn and the Market before and after building a tower
+W31 new chapter receives focus without overriding ordinary browsing
+W32 W33 W34 both rulers, defender equipment, every slotted power, accessible Armory and gear actions
+W46 simulated Tab, Shift+Tab, Enter, Escape, Space, inert report controls and focus restoration
+
+Running desktop-saves
+W36 · Confirmed purchase survives a failed preference write and retry
+W37 · Early and normal Equipment dismissal show the same balance
+W38 · A second window changes damage and rate only in the next battle
+W39 · Cold discovery, first settled encounter and unrecorded legacy outfit
+W40 · Concurrent foes and outfits merge in both commit orders without invented tiers
+W48 · Armory updates, removal of listeners, reopening and under-lock price check
+
+Running desktop-combat
+W16 joining archers are safe and become eligible on the first active frame
+W17 shard and Nova, oil and Fire Arrows preserve the later expiry in both orders
+W18 targeting, collision, splash and Phoenix fire respect entry including the bat threshold
+W19 Phantom pierces on normal arrows while Blast stops after one explosion
+W20 tower damage and elements are fixed at launch
+W22 summons count for accuracy only and a later qualifying hit on the same arrow still counts
+W24 only crits interrupt on bare, partially shielded and fully shielded hits
+W25 Warlord label agrees with damage across all phases and rest windows
+W50 spike placement, strike, hold, retraction and reset stay synchronized across pauses
+
+Running desktop-late
+W11 · Left and right rehearsals follow each live movement, pause and safe return tick. An early return still costs 8 HP.
+W12 · The swoop clears the first barricade and the second stops the boss, in either purchase order.
+W13 · Three direct ruler arrows stop Orders with and without a shield. Two, ally hits and splash do not.
+W14 · A breach during either boss warning names Belle. Only a released attack displays a missed counter.
+W15 · Barrage passes beneath an airborne target. Ground, shield and mixed hits retain one set of impact effects.
+W23 · Patrol and travel to another post earn no intercept. Holding the amber post for 0.4 seconds earns one.
+
+Running desktop-court
+W44, W45, W47 passed. Checked full and Reduced reveals, skip, replay, throne access, tribute and missing Court layers.
+
+Running desktop-cards
+W35 224 upgrade card layouts. 14.8 CSS px minimum in fixture. Measured glyph widths.
+Desktop command keys respect modifiers, repeat, input elements, disabled controls and modals.
+
+Running desktop-art
+W41–W43 · 864 decoded pose and mark pairs. Repaired Rogue alpha, footing, marks and reviewed tier sheets verified. Warlord sheets unchanged.
+All 41 checks complete.

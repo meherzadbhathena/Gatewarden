@@ -1,0 +1,5 @@
+{"type":"vampire","frozen":false,"waiting":false,"warning":"Interrupted · strike now!","damage":100,"delayTicks":0,"outcome":"interrupted"}
+{"type":"vampire","frozen":true,"waiting":true,"warning":"Shoot the linked bat · 3s","damage":50,"delayTicks":22,"outcome":"interrupted"}
+{"type":"usurper","frozen":false,"waiting":false,"warning":"Interrupted · strike now!","damage":100,"delayTicks":0,"outcome":"interrupted"}
+{"type":"usurper","frozen":true,"waiting":true,"warning":"Orders · ruler hits 0/3 · 3s","damage":50,"delayTicks":22,"outcome":"interrupted"}
+{"ticks":193,"cell":2,"bossState":"walk","firstChallengeCellSequence":[41,42,43,44,45,46,47,3,4,5,6,7,8,9,10,11,0,1,2],"bloodDrain":[24,25,26,27,28,29,30,31,32,33,34,35],"bloodDrainCellsSeen":[],"heroLoss":6,"healing":143,"max":3176,"outcome":"released","cellSequenceAroundRelease":[0,1,1,1,1,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3,3,4,4,4,4,4,4,4,5,5]}

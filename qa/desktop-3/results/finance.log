@@ -1,0 +1,4 @@
+{"field":"owned","backupBefore":["base","leather"],"primaryBad":["base","leatheX"],"after":["base","leatheX"],"status":"Both save copies are up to date.","quarantine":false,"newBackup":["base","leatheX"],"afterBuy":200}
+{"field":"armory","backupBefore":{"dmg":4},"primaryBad":{"dmX":4},"after":{},"status":"Both save copies are up to date.","quarantine":false,"newBackup":{}}
+{"field":"throne","backupBefore":2,"primaryBad":4,"after":4,"status":"Both save copies are up to date.","quarantine":false,"newBackup":4}
+{"field":"legacy","backupBefore":{"claims":{"0":{"flawless":true}},"foes":{}},"primaryBad":{"claims":{"0":{"flawless":"yes"}},"foes":{}},"after":{"claims":{"0":{"flawless":"yes"}},"foes":{}},"status":"Both save copies are up to date.","quarantine":false,"newBackup":{"claims":{"0":{"flawless":"yes"}},"foes":{}}}

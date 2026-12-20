@@ -1,0 +1,60 @@
+GATEWARDEN    /    ROYAL CREST    /    ART POLISH
+
+The current test run is Polish-Regression.log. Files beginning with
+Motion- are the previous release's evidence. The CSV in the main folder
+retains all 35 findings. The video times below are for the separate
+side-by-side reel comparing this version with the Motion release.
+
+The Phaser comparison uses staged encounters with the actual game scripts,
+Canvas renderer and simulated phone dimensions. Gameplay captures use
+60 Hz steps and silent output. Slow-motion sections repeat captured
+frames. The last three comparisons use still images. They do not measure
+physical device performance.
+
+The fall pages contain 12 cells each. New painted keys are combined
+with timed contact, settling and recovery poses. Some reuse the same
+drawing at a different angle or scale. The Dancer opens with her existing
+spin. An interrupted action can skip cells already covered by the current
+pose. Both the previous procedural animation and the old Belle landing
+are retained as load-error fallbacks.
+
+The 36 fall pages use a four-column, three-row layout with matching
+half-size transparent damage layers. In the full set the regular cells
+are 352 by 320 with ground at y 266. The Warlord uses 640 by 568 with
+ground at y 478. Mobile body cells decode at 132 by 120 and 320 by 284
+respectively. World-space origins and scales remain constant. The
+portable edition embeds the compact art. Polish-Fall-art.log lists the
+cell counts, alpha boundary and ground checks for each profile.
+
+A12    /    King return run    /    00:00
+The four return poses now alternate which boot carries the weight. The seven outfits retain their matching upper body, bow and cape.
+84 normal and chilled trips across seven outfits at three update rates and two directions. Four phases per loop. Minor waist or cape seams are possible at high zoom.
+
+A17    /    Archer stance change    /    00:05
+New turn frames connect the rear and side stances. Matching curls, boot cuffs and tier-two stockings carry through the transition. Interrupted turns reverse in place.
+36 stance checks plus the 57 prior sprite cases. Both asset profiles were inspected. Some fine illustration details differ at high zoom.
+
+A19    /    Bandit Belle    /    00:11
+Each tier has a new forward fall. She keeps the bandana and cream sleeves and lands on her forearms. Late swing interruptions enter the crouch directly.
+Tested every attack cell and tier, including late follow-through. The previous forward landing remains available if the new page fails to load.
+
+A20    /    Ten villain falls    /    00:20
+Ten characters now have separate 12-cell pages for each costume tier, with matching wear. The Rogue rolls, Cupid lands on a wing and the Dancer turns into her veil. The Huntress keeps her crossbow.
+Every page ran from walk and attack states in the controller. The Rogue retains her existing wall and climbing reactions. Fabric and accessory details can differ at the handoff, particularly the Dancer’s pooled skirt and the Rogue’s sash.
+
+A21    /    Warlord Queen    /    00:16
+Recoil leads into a kneel and a full collapse under her cape. The attack impact is absent. Each tier has a separate fall sheet and damage layer.
+Three tiers with normal, worn, paused and stopped playback. The cape widens and some armour panels differ in the bowed poses.
+
+A30    /    Damage visibility    /    00:33
+The Courtesan and Usurper gain open notches in the fabric. The five opponents introduced in stages 13–17 also display a split crimson banner in the torn phase, even with Reduced effects on.
+4,140 projection cases, 1,800 cutout checks and 50 matched phone-size poses. Rendered differences measured without HP or scuff overlays.
+
+A31    /    Miniature upgrade icons    /    00:37
+44 object symbols across 32 battle upgrades, six Armory upgrades and six Market actions. Tap the equipped row or choose Upgrade guide from Pause to see names and effects.
+44 distinct drawings at 14 and 30 pixels. Tested seven equipped upgrades, the full guide, pause and resume. No external player recognition study.
+
+A35    /    Outer battlefield lanes    /    00:40
+Stages 14–16 now frame clear floor under both outer lanes. The fallback view uses the same crop. This shows less scenery at the edges.
+42 combinations plus nine matched captures at x 70 and x 1010 with unchanged actor positions. Other stage crops remain unchanged.
+

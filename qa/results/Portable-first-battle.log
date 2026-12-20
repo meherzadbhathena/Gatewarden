@@ -1,0 +1,49 @@
+     Phaser v3.90.0 (Canvas | No Audio)  https://phaser.io/v390
+scene Menu undefined
+3 360 640 4
+[ [ 'menu:the-king', 287, 1320 ], [ 'menu:the-queen', 793, 1320 ] ]
+cancelled ruler null
+ruler selected queen
+[
+  [ 'menu:king', 190, 518 ],
+  [ 'menu:queen', 423, 518 ],
+  [ 'menu:campaign', 540, 734 ],
+  [ 'menu:endless-siege', 540, 909 ],
+  [ 'menu:armory', 287, 1106 ],
+  [ 'menu:castle', 793, 1106 ],
+  [ 'menu:wardrobe', 287, 1226 ],
+  [ 'menu:equipment', 793, 1226 ],
+  [ 'menu:mastery', 287, 1346 ],
+  [ 'menu:codex', 793, 1346 ],
+  [ 'menu:royal-powers', 287, 1466 ],
+  [ 'menu:royal-court', 793, 1466 ],
+  [ 'menu:sound-effects', 207, 1703 ],
+  [ 'menu:music', 540, 1703 ],
+  [ 'menu:vibration', 873, 1703 ]
+]
+scene Map undefined
+[
+  [ 'nav:back', 93, 77 ],
+  [ 'stage:1', 291, 457 ],
+  [ 'stage:2', 789, 457 ],
+  [ 'stage:3', 291, 661 ],
+  [ 'stage:4', 789, 661 ],
+  [ 'stage:5', 291, 937 ],
+  [ 'stage:6', 789, 937 ],
+  [ 'stage:7', 291, 1141 ],
+  [ 'stage:8', 789, 1141 ],
+  [ 'stage:9', 291, 1417 ],
+  [ 'stage:10', 789, 1417 ],
+  [ 'stage:11', 291, 1621 ],
+  [ 'stage:12', 789, 1621 ],
+  [ 'map:page', 540, 1766 ]
+]
+scene Game null
+new lesson? true 540
+motion 850.5 false
+first choice true wave 1 kills 1
+detail true
+cancelled 1 undefined
+learn 0 1 false null
+pause true pause
+resumed false null

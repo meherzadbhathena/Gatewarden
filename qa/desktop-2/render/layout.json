@@ -1,0 +1,272 @@
+{
+  "widths": [],
+  "market": {
+    "w": 371.25,
+    "texts": [
+      [
+        13.06,
+        "BATTLE MARKET  ·  PAUSED"
+      ],
+      [
+        16.5,
+        "1000 gold · 0 supplies"
+      ],
+      [
+        13.06,
+        "Supplies go first and expire. Unspent gold is yours."
+      ],
+      [
+        14.44,
+        "Close"
+      ],
+      [
+        13.75,
+        "Troops · 2"
+      ],
+      [
+        13.75,
+        "Defences · 6"
+      ],
+      [
+        13.75,
+        "Supplies · 2"
+      ],
+      [
+        15.47,
+        "Build a Catapult"
+      ],
+      [
+        13.75,
+        "Hits clusters · no Fortune or branch point. Training costs 30."
+      ],
+      [
+        13.75,
+        "25 gold"
+      ],
+      [
+        15.47,
+        "Archer Tower (1/2)"
+      ],
+      [
+        13.75,
+        "Fires at the nearest foe. Enemies can destroy it."
+      ],
+      [
+        13.75,
+        "85 gold"
+      ],
+      [
+        15.47,
+        "Flaming Tower Arrows"
+      ],
+      [
+        13.75,
+        "Every tower arrow sets its target burning."
+      ],
+      [
+        13.75,
+        "60 gold"
+      ],
+      [
+        15.47,
+        "Frost Tower Arrows"
+      ],
+      [
+        13.75,
+        "Every tower arrow chills its target and slows it down."
+      ],
+      [
+        13.75,
+        "60 gold"
+      ],
+      [
+        15.47,
+        "Repair the Defences"
+      ],
+      [
+        13.75,
+        "Your towers and barricades are undamaged"
+      ],
+      [
+        13.75,
+        "20 gold"
+      ],
+      [
+        15.47,
+        "Spike Trap (0/4)"
+      ],
+      [
+        13.75,
+        "Tap the field to set it. Spikes wound foes and hold them in place."
+      ],
+      [
+        13.75,
+        "25 gold"
+      ],
+      [
+        15.47,
+        "Wooden Barricade (0/2)"
+      ],
+      [
+        13.75,
+        "Tap the field to build it. Foes must break through before they go on."
+      ],
+      [
+        13.75,
+        "35 gold"
+      ]
+    ]
+  },
+  "commands": [
+    {
+      "railVisible": true
+    },
+    {
+      "q": "focus"
+    },
+    {
+      "m": null
+    },
+    {
+      "railVisible": true
+    }
+  ],
+  "power": [
+    {
+      "case": "1920x1080",
+      "w": 607.5,
+      "details": [
+        {
+          "text": "Sharp Tips",
+          "css": 33.75
+        },
+        {
+          "text": "RANK 0 → 1 / 5",
+          "css": 20.81
+        },
+        {
+          "text": "Arrow damage bonus +25% before piercing.",
+          "css": 21.94
+        },
+        {
+          "text": "+ Eagle Eye → Executioner",
+          "css": 20.81
+        }
+      ]
+    },
+    {
+      "case": "1024x660 open card",
+      "w": 371.25,
+      "details": [
+        {
+          "text": "Sharp Tips",
+          "css": 20.63
+        },
+        {
+          "text": "RANK 0 → 1 / 5",
+          "css": 14.78
+        },
+        {
+          "text": "Arrow damage bonus +25% before piercing.",
+          "css": 16.16
+        },
+        {
+          "text": "+ Eagle Eye → Executioner",
+          "css": 14.78
+        }
+      ]
+    },
+    {
+      "case": "1024x660 reopened",
+      "w": 371.25,
+      "details": [
+        {
+          "text": "Sharp Tips",
+          "css": 20.63
+        },
+        {
+          "text": "RANK 0 → 1 / 5",
+          "css": 14.78
+        },
+        {
+          "text": "Arrow damage bonus +25% before piercing.",
+          "css": 16.16
+        },
+        {
+          "text": "+ Eagle Eye → Executioner",
+          "css": 14.78
+        }
+      ]
+    }
+  ],
+  "pause": [
+    [
+      13.41,
+      "BATTLE PAUSED"
+    ],
+    [
+      22.69,
+      "Meadow Road"
+    ],
+    [
+      13.75,
+      "Wave 1 / 3"
+    ],
+    [
+      15.47,
+      "Resume battle"
+    ],
+    [
+      15.47,
+      "Restart battle"
+    ],
+    [
+      14.09,
+      "Objectives"
+    ],
+    [
+      14.09,
+      "Upgrade guide"
+    ],
+    [
+      15.47,
+      "Return to campaign"
+    ],
+    [
+      13.75,
+      "A/D move    ·    1/2 powers    ·    ↑/↓ aim"
+    ],
+    [
+      13.75,
+      "G gold    ·    F select    ·    R recall"
+    ],
+    [
+      13.75,
+      "Q focus    ·    W post    ·    E assist"
+    ],
+    [
+      13.75,
+      "U upgrades    ·    M market    ·    Esc pause"
+    ],
+    [
+      13.06,
+      "AUDIO & FEEDBACK"
+    ],
+    [
+      13.41,
+      "SFX: On"
+    ],
+    [
+      13.41,
+      "Music: On"
+    ],
+    [
+      13.41,
+      "Buzz: On"
+    ],
+    [
+      13.41,
+      "Visual effects: Full"
+    ]
+  ]
+}

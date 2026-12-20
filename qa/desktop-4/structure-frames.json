@@ -1,0 +1,3482 @@
+[
+ {
+  "tick": 1,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 3,
+    "x": 188.34707325690596,
+    "y": 921.462,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 533.9744034388224,
+    "y": 920.86,
+    "active": true,
+    "health": 248.73
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 871.2638621020945,
+    "y": 922.58,
+    "active": true,
+    "health": 248.9
+   }
+  ]
+ },
+ {
+  "tick": 2,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 4,
+    "x": 188.24070235578526,
+    "y": 922.924,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 533.9271266980261,
+    "y": 921.72,
+    "active": true,
+    "health": 248.47
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 871.0161008232228,
+    "y": 925.1600000000001,
+    "active": true,
+    "health": 248.8
+   }
+  ]
+ },
+ {
+  "tick": 3,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 4,
+    "x": 188.10959300757807,
+    "y": 924.386,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 533.8613885949517,
+    "y": 922.58,
+    "active": true,
+    "health": 248.2
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 870.6963376566418,
+    "y": 927.7400000000001,
+    "active": true,
+    "health": 248.7
+   }
+  ]
+ },
+ {
+  "tick": 4,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 4,
+    "x": 187.95635941032964,
+    "y": 925.848,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 533.779837163486,
+    "y": 923.44,
+    "active": true,
+    "health": 247.93
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 870.3196761327974,
+    "y": 930.3200000000002,
+    "active": true,
+    "health": 248.6
+   }
+  ]
+ },
+ {
+  "tick": 5,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 4,
+    "x": 187.78405689896354,
+    "y": 927.31,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 533.6846534474165,
+    "y": 924.3000000000001,
+    "active": true,
+    "health": 247.67
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 869.9027849632149,
+    "y": 932.9000000000002,
+    "active": true,
+    "health": 248.5
+   }
+  ]
+ },
+ {
+  "tick": 6,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 5,
+    "x": 187.59612102475472,
+    "y": 928.7719999999999,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 533.5776364731317,
+    "y": 925.1600000000001,
+    "active": true,
+    "health": 247.4
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 869.653823702546,
+    "y": 934,
+    "active": true,
+    "health": 248.4
+   }
+  ]
+ },
+ {
+  "tick": 7,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 5,
+    "x": 187.39629905364342,
+    "y": 930.2339999999999,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 533.4602728131232,
+    "y": 926.0200000000001,
+    "active": true,
+    "health": 247.13
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 869.5213235533661,
+    "y": 934,
+    "active": true,
+    "health": 248.3
+   }
+  ]
+ },
+ {
+  "tick": 8,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 5,
+    "x": 187.1885752492493,
+    "y": 931.6959999999999,
+    "active": false,
+    "health": 249
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 533.3337935333537,
+    "y": 926.8800000000001,
+    "active": true,
+    "health": 246.87
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 869.3785252058171,
+    "y": 934,
+    "active": true,
+    "health": 248.2
+   }
+  ]
+ },
+ {
+  "tick": 9,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.9770914303734,
+    "y": 933.1579999999999,
+    "active": true,
+    "health": 248.75
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 533.1992208112644,
+    "y": 927.7400000000001,
+    "active": true,
+    "health": 246.6
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 869.2265833790738,
+    "y": 934,
+    "active": true,
+    "health": 248.1
+   }
+  ]
+ },
+ {
+  "tick": 10,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.7660643869964,
+    "y": 934.6199999999999,
+    "active": true,
+    "health": 248.5
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 533.0574060966737,
+    "y": 928.6000000000001,
+    "active": true,
+    "health": 246.33
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 869.0664609190725,
+    "y": 934,
+    "active": true,
+    "health": 248
+   }
+  ]
+ },
+ {
+  "tick": 11,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 248.25
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.9090613484442,
+    "y": 929.4600000000002,
+    "active": true,
+    "health": 246.07
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 868.8989640238262,
+    "y": 934,
+    "active": true,
+    "health": 247.9
+   }
+  ]
+ },
+ {
+  "tick": 12,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 248
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.7547846019296,
+    "y": 930.3200000000002,
+    "active": true,
+    "health": 245.8
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 868.7247710660336,
+    "y": 934,
+    "active": true,
+    "health": 247.8
+   }
+  ]
+ },
+ {
+  "tick": 13,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 247.75
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.5950808947276,
+    "y": 931.1800000000002,
+    "active": true,
+    "health": 245.53
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 868.5444561771258,
+    "y": 934,
+    "active": true,
+    "health": 247.7
+   }
+  ]
+ },
+ {
+  "tick": 14,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 247.5
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.4303793920038,
+    "y": 932.0400000000002,
+    "active": true,
+    "health": 245.27
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 868.3585085443552,
+    "y": 934,
+    "active": true,
+    "health": 247.6
+   }
+  ]
+ },
+ {
+  "tick": 15,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 247.25
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.2610474001624,
+    "y": 932.9000000000002,
+    "active": true,
+    "health": 245
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 868.1673481989909,
+    "y": 934,
+    "active": true,
+    "health": 247.5
+   }
+  ]
+ },
+ {
+  "tick": 16,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 247
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 532.0874018327892,
+    "y": 933.7600000000002,
+    "active": true,
+    "health": 244.73
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 867.9713389319388,
+    "y": 934,
+    "active": true,
+    "health": 247.4
+   }
+  ]
+ },
+ {
+  "tick": 17,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 246.75
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 531.9097185905725,
+    "y": 934,
+    "active": true,
+    "health": 244.47
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 867.7707988573023,
+    "y": 934,
+    "active": true,
+    "health": 247.3
+   }
+  ]
+ },
+ {
+  "tick": 18,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 246.5
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 531.7282402332181,
+    "y": 934,
+    "active": true,
+    "health": 244.2
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 867.5660090497416,
+    "y": 934,
+    "active": true,
+    "health": 247.2
+   }
+  ]
+ },
+ {
+  "tick": 19,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 246.25
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 531.5431822528559,
+    "y": 934,
+    "active": true,
+    "health": 243.93
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 867.3572206041268,
+    "y": 934,
+    "active": true,
+    "health": 247.1
+   }
+  ]
+ },
+ {
+  "tick": 20,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 246
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 531.3547382023373,
+    "y": 934,
+    "active": true,
+    "health": 243.67
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 867.1446604026963,
+    "y": 934,
+    "active": true,
+    "health": 247
+   }
+  ]
+ },
+ {
+  "tick": 21,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 245.75
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 531.1630838858924,
+    "y": 934,
+    "active": true,
+    "health": 243.4
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 866.9285358231915,
+    "y": 934,
+    "active": true,
+    "health": 246.9
+   }
+  ]
+ },
+ {
+  "tick": 22,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 245.5
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 530.9683807820109,
+    "y": 934,
+    "active": true,
+    "health": 243.13
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 866.7090385790966,
+    "y": 934,
+    "active": true,
+    "health": 246.8
+   }
+  ]
+ },
+ {
+  "tick": 23,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 245.25
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 530.7707788376258,
+    "y": 934,
+    "active": true,
+    "health": 242.87
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 866.4863478484807,
+    "y": 934,
+    "active": true,
+    "health": 246.7
+   }
+  ]
+ },
+ {
+  "tick": 24,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 245
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 530.5704187474702,
+    "y": 934,
+    "active": true,
+    "health": 242.6
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 866.2606328195934,
+    "y": 934,
+    "active": true,
+    "health": 246.6
+   }
+  ]
+ },
+ {
+  "tick": 25,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 244.75
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 530.36743381184,
+    "y": 934,
+    "active": true,
+    "health": 242.33
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 866.0320547581725,
+    "y": 934,
+    "active": true,
+    "health": 246.5
+   }
+  ]
+ },
+ {
+  "tick": 26,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 244.5
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 530.1619514491013,
+    "y": 934,
+    "active": true,
+    "health": 242.07
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 865.8007686824376,
+    "y": 934,
+    "active": true,
+    "health": 246.4
+   }
+  ]
+ },
+ {
+  "tick": 27,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 244.25
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 529.9540944254444,
+    "y": 934,
+    "active": true,
+    "health": 241.8
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 865.5669247162095,
+    "y": 934,
+    "active": true,
+    "health": 246.3
+   }
+  ]
+ },
+ {
+  "tick": 28,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 244
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 529.743981853063,
+    "y": 934,
+    "active": true,
+    "health": 241.53
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 865.3306691778762,
+    "y": 934,
+    "active": true,
+    "health": 246.2
+   }
+  ]
+ },
+ {
+  "tick": 29,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 243.75
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 529.5317299986627,
+    "y": 934,
+    "active": true,
+    "health": 241.27
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 865.092145452521,
+    "y": 934,
+    "active": true,
+    "health": 246.1
+   }
+  ]
+ },
+ {
+  "tick": 30,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 243.5
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 529.3174529366123,
+    "y": 934,
+    "active": true,
+    "health": 241
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 864.851494686008,
+    "y": 934,
+    "active": true,
+    "health": 246
+   }
+  ]
+ },
+ {
+  "tick": 31,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 243.25
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 529.1012630748345,
+    "y": 934,
+    "active": true,
+    "health": 240.73
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 864.6088563328472,
+    "y": 934,
+    "active": true,
+    "health": 245.9
+   }
+  ]
+ },
+ {
+  "tick": 32,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 243
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 528.883271576444,
+    "y": 934,
+    "active": true,
+    "health": 240.47
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 864.3643685839548,
+    "y": 934,
+    "active": true,
+    "health": 245.8
+   }
+  ]
+ },
+ {
+  "tick": 33,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 242.75
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 528.663588695975,
+    "y": 934,
+    "active": true,
+    "health": 240.2
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 864.1181686957558,
+    "y": 934,
+    "active": true,
+    "health": 245.7
+   }
+  ]
+ },
+ {
+  "tick": 34,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 242.5
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 528.4423240456285,
+    "y": 934,
+    "active": true,
+    "health": 239.93
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 863.8703932382491,
+    "y": 934,
+    "active": true,
+    "health": 245.6
+   }
+  ]
+ },
+ {
+  "tick": 35,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 242.25
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 528.2195868041764,
+    "y": 934,
+    "active": true,
+    "health": 239.67
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 863.6211782765306,
+    "y": 934,
+    "active": true,
+    "health": 245.5
+   }
+  ]
+ },
+ {
+  "tick": 36,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 242
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 527.9954858788744,
+    "y": 934,
+    "active": true,
+    "health": 239.4
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 863.3706594977072,
+    "y": 934,
+    "active": true,
+    "health": 245.4
+   }
+  ]
+ },
+ {
+  "tick": 37,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 241.75
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 527.7701300288624,
+    "y": 934,
+    "active": true,
+    "health": 239.13
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 863.1189722930363,
+    "y": 934,
+    "active": true,
+    "health": 245.3
+   }
+  ]
+ },
+ {
+  "tick": 38,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 241.5
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 527.5436279569975,
+    "y": 934,
+    "active": true,
+    "health": 238.87
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 862.8662518034166,
+    "y": 934,
+    "active": true,
+    "health": 245.2
+   }
+  ]
+ },
+ {
+  "tick": 39,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 241.25
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 527.316088375814,
+    "y": 934,
+    "active": true,
+    "health": 238.6
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 862.6126329349408,
+    "y": 934,
+    "active": true,
+    "health": 245.1
+   }
+  ]
+ },
+ {
+  "tick": 40,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 241
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 527.0876200522711,
+    "y": 934,
+    "active": true,
+    "health": 238.33
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 862.3582503500809,
+    "y": 934,
+    "active": true,
+    "health": 245
+   }
+  ]
+ },
+ {
+  "tick": 41,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 240.75
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 526.8583318351133,
+    "y": 934,
+    "active": true,
+    "health": 238.07
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 862.1032384391245,
+    "y": 934,
+    "active": true,
+    "health": 244.9
+   }
+  ]
+ },
+ {
+  "tick": 42,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 240.5
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 526.6283326679785,
+    "y": 934,
+    "active": true,
+    "health": 237.8
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 861.847731275716,
+    "y": 934,
+    "active": true,
+    "health": 244.8
+   }
+  ]
+ },
+ {
+  "tick": 43,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 240.25
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 526.3977315908221,
+    "y": 934,
+    "active": true,
+    "health": 237.53
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 861.5918625597126,
+    "y": 934,
+    "active": true,
+    "health": 244.7
+   }
+  ]
+ },
+ {
+  "tick": 44,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 240
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 526.1666377317681,
+    "y": 934,
+    "active": true,
+    "health": 237.27
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 861.3357655500547,
+    "y": 934,
+    "active": true,
+    "health": 244.6
+   }
+  ]
+ },
+ {
+  "tick": 45,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 239.75
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 525.9351602911173,
+    "y": 934,
+    "active": true,
+    "health": 237
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 861.0795729899102,
+    "y": 934,
+    "active": true,
+    "health": 244.5
+   }
+  ]
+ },
+ {
+  "tick": 46,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 239.5
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 525.7034085189342,
+    "y": 934,
+    "active": true,
+    "health": 236.73
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 860.823417026007,
+    "y": 934,
+    "active": true,
+    "health": 244.4
+   }
+  ]
+ },
+ {
+  "tick": 47,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 239.25
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 525.4714916873818,
+    "y": 934,
+    "active": true,
+    "health": 236.47
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 860.5674291237707,
+    "y": 934,
+    "active": true,
+    "health": 244.3
+   }
+  ]
+ },
+ {
+  "tick": 48,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 239
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 525.239519058764,
+    "y": 934,
+    "active": true,
+    "health": 236.2
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 860.3117399796433,
+    "y": 934,
+    "active": true,
+    "health": 244.2
+   }
+  ]
+ },
+ {
+  "tick": 49,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 238.75
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 525.0075998500675,
+    "y": 934,
+    "active": true,
+    "health": 235.93
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 860.056479431756,
+    "y": 934,
+    "active": true,
+    "health": 244.1
+   }
+  ]
+ },
+ {
+  "tick": 50,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 238.5
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 524.7758431946551,
+    "y": 934,
+    "active": true,
+    "health": 235.67
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 859.8017763699588,
+    "y": 934,
+    "active": true,
+    "health": 244
+   }
+  ]
+ },
+ {
+  "tick": 51,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 238.25
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 524.5443581016482,
+    "y": 934,
+    "active": true,
+    "health": 235.4
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 859.5477586460722,
+    "y": 934,
+    "active": true,
+    "health": 243.9
+   }
+  ]
+ },
+ {
+  "tick": 52,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 238
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 524.3132534134447,
+    "y": 934,
+    "active": true,
+    "health": 235.13
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 859.2945529850953,
+    "y": 934,
+    "active": true,
+    "health": 243.8
+   }
+  ]
+ },
+ {
+  "tick": 53,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 237.75
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 524.0826377617389,
+    "y": 934,
+    "active": true,
+    "health": 234.87
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 859.0422848980105,
+    "y": 934,
+    "active": true,
+    "health": 243.7
+   }
+  ]
+ },
+ {
+  "tick": 54,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 237.5
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 523.8526195223516,
+    "y": 934,
+    "active": true,
+    "health": 234.6
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 858.7910785967337,
+    "y": 934,
+    "active": true,
+    "health": 243.6
+   }
+  ]
+ },
+ {
+  "tick": 55,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 237.25
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 523.6233067691245,
+    "y": 934,
+    "active": true,
+    "health": 234.33
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 858.5410569116752,
+    "y": 934,
+    "active": true,
+    "health": 243.5
+   }
+  ]
+ },
+ {
+  "tick": 56,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 237
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 523.3948072270916,
+    "y": 934,
+    "active": true,
+    "health": 234.07
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 858.2923412123172,
+    "y": 934,
+    "active": true,
+    "health": 243.4
+   }
+  ]
+ },
+ {
+  "tick": 57,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 236.75
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 523.1672282251067,
+    "y": 934,
+    "active": true,
+    "health": 233.8
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 858.0450513311451,
+    "y": 934,
+    "active": true,
+    "health": 243.3
+   }
+  ]
+ },
+ {
+  "tick": 58,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 236.5
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 522.9406766480776,
+    "y": 934,
+    "active": true,
+    "health": 233.53
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 857.7993054912239,
+    "y": 934,
+    "active": true,
+    "health": 243.2
+   }
+  ]
+ },
+ {
+  "tick": 59,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 236.25
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 522.7152588889342,
+    "y": 934,
+    "active": true,
+    "health": 233.27
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 857.5552202376509,
+    "y": 934,
+    "active": true,
+    "health": 243.1
+   }
+  ]
+ },
+ {
+  "tick": 60,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 236
+   },
+   {
+    "id": "brute",
+    "frame": 22,
+    "x": 522.4910808004392,
+    "y": 934,
+    "active": true,
+    "health": 233
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 857.3129103730838,
+    "y": 934,
+    "active": true,
+    "health": 243
+   }
+  ]
+ },
+ {
+  "tick": 61,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 235.75
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 522.2682476469348,
+    "y": 934,
+    "active": true,
+    "health": 232.73
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 857.0724888974901,
+    "y": 934,
+    "active": true,
+    "health": 242.9
+   }
+  ]
+ },
+ {
+  "tick": 62,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 235.5
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 522.0468640561037,
+    "y": 934,
+    "active": true,
+    "health": 232.47
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 856.8340669522348,
+    "y": 934,
+    "active": true,
+    "health": 242.8
+   }
+  ]
+ },
+ {
+  "tick": 63,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 235.25
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 521.8270339708178,
+    "y": 934,
+    "active": true,
+    "health": 232.2
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 856.5977537685845,
+    "y": 934,
+    "active": true,
+    "health": 242.7
+   }
+  ]
+ },
+ {
+  "tick": 64,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 235
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 521.6088606011327,
+    "y": 934,
+    "active": true,
+    "health": 231.93
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 856.3636566206708,
+    "y": 934,
+    "active": true,
+    "health": 242.6
+   }
+  ]
+ },
+ {
+  "tick": 65,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 234.75
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 521.3924463764839,
+    "y": 934,
+    "active": true,
+    "health": 231.67
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 856.1318807829309,
+    "y": 934,
+    "active": true,
+    "health": 242.5
+   }
+  ]
+ },
+ {
+  "tick": 66,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 234.5
+   },
+   {
+    "id": "brute",
+    "frame": 23,
+    "x": 521.1778928981315,
+    "y": 934,
+    "active": true,
+    "health": 231.4
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 855.9025294920106,
+    "y": 934,
+    "active": true,
+    "health": 242.4
+   }
+  ]
+ },
+ {
+  "tick": 67,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 234.25
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 520.9653008918988,
+    "y": 934,
+    "active": true,
+    "health": 231.13
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 855.6757039130896,
+    "y": 934,
+    "active": true,
+    "health": 242.3
+   }
+  ]
+ },
+ {
+  "tick": 68,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 234
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 520.7547701612434,
+    "y": 934,
+    "active": true,
+    "health": 230.87
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 855.4515031105665,
+    "y": 934,
+    "active": true,
+    "health": 242.2
+   }
+  ]
+ },
+ {
+  "tick": 69,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 233.75
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 520.5463995406966,
+    "y": 934,
+    "active": true,
+    "health": 230.6
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 855.2300240230137,
+    "y": 934,
+    "active": true,
+    "health": 242.1
+   }
+  ]
+ },
+ {
+  "tick": 70,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 233.5
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 520.3402868497053,
+    "y": 934,
+    "active": true,
+    "health": 230.33
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 855.0113614422982,
+    "y": 934,
+    "active": true,
+    "health": 242
+   }
+  ]
+ },
+ {
+  "tick": 71,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 233.25
+   },
+   {
+    "id": "brute",
+    "frame": 12,
+    "x": 520.1365288469074,
+    "y": 934,
+    "active": true,
+    "health": 230.07
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 854.7956079967381,
+    "y": 934,
+    "active": true,
+    "health": 241.9
+   }
+  ]
+ },
+ {
+  "tick": 72,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 13,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 233
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 519.93522118487,
+    "y": 934,
+    "active": true,
+    "health": 229.8
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 854.5828541381552,
+    "y": 934,
+    "active": true,
+    "health": 241.8
+   }
+  ]
+ },
+ {
+  "tick": 73,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 232.75
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 519.7364583653178,
+    "y": 934,
+    "active": true,
+    "health": 229.53
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 854.3731881326612,
+    "y": 934,
+    "active": true,
+    "health": 241.7
+   }
+  ]
+ },
+ {
+  "tick": 74,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 232.5
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 519.5403336948784,
+    "y": 934,
+    "active": true,
+    "health": 229.27
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 854.1666960550085,
+    "y": 934,
+    "active": true,
+    "health": 241.6
+   }
+  ]
+ },
+ {
+  "tick": 75,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 232.25
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 519.3469392413687,
+    "y": 934,
+    "active": true,
+    "health": 229
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 853.963461786321,
+    "y": 934,
+    "active": true,
+    "health": 241.5
+   }
+  ]
+ },
+ {
+  "tick": 76,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 232
+   },
+   {
+    "id": "brute",
+    "frame": 13,
+    "x": 519.1563657906476,
+    "y": 934,
+    "active": true,
+    "health": 228.73
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 853.7635670150111,
+    "y": 934,
+    "active": true,
+    "health": 241.4
+   }
+  ]
+ },
+ {
+  "tick": 77,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 231.75
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.9687028040573,
+    "y": 934,
+    "active": true,
+    "health": 228.47
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 853.5670912406835,
+    "y": 934,
+    "active": true,
+    "health": 241.3
+   }
+  ]
+ },
+ {
+  "tick": 78,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 14,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 231.5
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.784038376476,
+    "y": 934,
+    "active": true,
+    "health": 228.2
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 853.3741117808171,
+    "y": 934,
+    "active": true,
+    "health": 241.2
+   }
+  ]
+ },
+ {
+  "tick": 79,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 231.25
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.6024591950026,
+    "y": 934,
+    "active": true,
+    "health": 227.93
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 853.1847037800144,
+    "y": 934,
+    "active": true,
+    "health": 241.1
+   }
+  ]
+ },
+ {
+  "tick": 80,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 231
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.4240504982957,
+    "y": 934,
+    "active": true,
+    "health": 227.67
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 852.9989402216032,
+    "y": 934,
+    "active": true,
+    "health": 241
+   }
+  ]
+ },
+ {
+  "tick": 81,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 230.75
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.2488960365874,
+    "y": 934,
+    "active": true,
+    "health": 227.4
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 852.8168919413763,
+    "y": 934,
+    "active": true,
+    "health": 240.9
+   }
+  ]
+ },
+ {
+  "tick": 82,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 230.5
+   },
+   {
+    "id": "brute",
+    "frame": 14,
+    "x": 518.0770780323893,
+    "y": 934,
+    "active": true,
+    "health": 227.13
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 852.6386276432526,
+    "y": 934,
+    "active": true,
+    "health": 240.8
+   }
+  ]
+ },
+ {
+  "tick": 83,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 15,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 230.25
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 517.9086771419131,
+    "y": 934,
+    "active": true,
+    "health": 226.87
+   },
+   {
+    "id": "runner",
+    "frame": 21,
+    "x": 852.464213916648,
+    "y": 934,
+    "active": true,
+    "health": 240.7
+   }
+  ]
+ },
+ {
+  "tick": 84,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 230
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 517.7437724172235,
+    "y": 934,
+    "active": true,
+    "health": 226.6
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 852.2937152553445,
+    "y": 934,
+    "active": true,
+    "health": 240.6
+   }
+  ]
+ },
+ {
+  "tick": 85,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 229.75
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 517.5824412691398,
+    "y": 934,
+    "active": true,
+    "health": 226.33
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 852.1271940776521,
+    "y": 934,
+    "active": true,
+    "health": 240.5
+   }
+  ]
+ },
+ {
+  "tick": 86,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 229.5
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 517.4247594309081,
+    "y": 934,
+    "active": true,
+    "health": 226.07
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 851.9647107476641,
+    "y": 934,
+    "active": true,
+    "health": 240.4
+   }
+  ]
+ },
+ {
+  "tick": 87,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 229.25
+   },
+   {
+    "id": "brute",
+    "frame": 15,
+    "x": 517.270800922657,
+    "y": 934,
+    "active": true,
+    "health": 225.8
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 851.8063235974115,
+    "y": 934,
+    "active": true,
+    "health": 240.3
+   }
+  ]
+ },
+ {
+  "tick": 88,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 16,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 229
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 517.120638016658,
+    "y": 934,
+    "active": true,
+    "health": 225.53
+   },
+   {
+    "id": "runner",
+    "frame": 12,
+    "x": 851.6520889497316,
+    "y": 934,
+    "active": true,
+    "health": 240.2
+   }
+  ]
+ },
+ {
+  "tick": 89,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 228.75
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 516.9743412034036,
+    "y": 934,
+    "active": true,
+    "health": 225.27
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 851.5020611416713,
+    "y": 934,
+    "active": true,
+    "health": 240.1
+   }
+  ]
+ },
+ {
+  "tick": 90,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 228.5
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 516.8319791585222,
+    "y": 934,
+    "active": true,
+    "health": 225
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 851.3562925482595,
+    "y": 934,
+    "active": true,
+    "health": 240
+   }
+  ]
+ },
+ {
+  "tick": 91,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 228.25
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 516.6936187105431,
+    "y": 934,
+    "active": true,
+    "health": 224.73
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 851.2148336064864,
+    "y": 934,
+    "active": true,
+    "health": 239.9
+   }
+  ]
+ },
+ {
+  "tick": 92,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 228
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 516.5593248095283,
+    "y": 934,
+    "active": true,
+    "health": 224.47
+   },
+   {
+    "id": "runner",
+    "frame": 13,
+    "x": 851.0777328393452,
+    "y": 934,
+    "active": true,
+    "health": 239.8
+   }
+  ]
+ },
+ {
+  "tick": 93,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 227.75
+   },
+   {
+    "id": "brute",
+    "frame": 16,
+    "x": 516.4291604965862,
+    "y": 934,
+    "active": true,
+    "health": 224.2
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 850.9450368797935,
+    "y": 934,
+    "active": true,
+    "health": 239.7
+   }
+  ]
+ },
+ {
+  "tick": 94,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 17,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 227.5
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 516.3031868742797,
+    "y": 934,
+    "active": true,
+    "health": 223.93
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 850.8167904945109,
+    "y": 934,
+    "active": true,
+    "health": 239.6
+   }
+  ]
+ },
+ {
+  "tick": 95,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 227.25
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 516.1814630779452,
+    "y": 934,
+    "active": true,
+    "health": 223.67
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 850.6930366073328,
+    "y": 934,
+    "active": true,
+    "health": 239.5
+   }
+  ]
+ },
+ {
+  "tick": 96,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 227
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 516.0640462479338,
+    "y": 934,
+    "active": true,
+    "health": 223.4
+   },
+   {
+    "id": "runner",
+    "frame": 14,
+    "x": 850.573816322258,
+    "y": 934,
+    "active": true,
+    "health": 239.4
+   }
+  ]
+ },
+ {
+  "tick": 97,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 226.75
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 515.9509915027897,
+    "y": 934,
+    "active": true,
+    "health": 223.13
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 850.459168945932,
+    "y": 934,
+    "active": true,
+    "health": 239.3
+   }
+  ]
+ },
+ {
+  "tick": 98,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 226.5
+   },
+   {
+    "id": "brute",
+    "frame": 17,
+    "x": 515.8423519133768,
+    "y": 934,
+    "active": true,
+    "health": 222.87
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 850.3491320095224,
+    "y": 934,
+    "active": true,
+    "health": 239.2
+   }
+  ]
+ },
+ {
+  "tick": 99,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 18,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 226.25
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.738178477966,
+    "y": 934,
+    "active": true,
+    "health": 222.6
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 850.2437412899134,
+    "y": 934,
+    "active": true,
+    "health": 239.1
+   }
+  ]
+ },
+ {
+  "tick": 100,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 226
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.638520098297,
+    "y": 934,
+    "active": true,
+    "health": 222.33
+   },
+   {
+    "id": "runner",
+    "frame": 15,
+    "x": 850.1430308301537,
+    "y": 934,
+    "active": true,
+    "health": 239
+   }
+  ]
+ },
+ {
+  "tick": 101,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 225.75
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.5434235566221,
+    "y": 934,
+    "active": true,
+    "health": 222.07
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 850.0470329591033,
+    "y": 934,
+    "active": true,
+    "health": 238.9
+   }
+  ]
+ },
+ {
+  "tick": 102,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 225.5
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.452933493746,
+    "y": 934,
+    "active": true,
+    "health": 221.8
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 849.955778310233,
+    "y": 934,
+    "active": true,
+    "health": 238.8
+   }
+  ]
+ },
+ {
+  "tick": 103,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 225.25
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.3670923880708,
+    "y": 934,
+    "active": true,
+    "health": 221.53
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 849.8692958395408,
+    "y": 934,
+    "active": true,
+    "health": 238.7
+   }
+  ]
+ },
+ {
+  "tick": 104,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 225
+   },
+   {
+    "id": "brute",
+    "frame": 18,
+    "x": 515.2859405356556,
+    "y": 934,
+    "active": true,
+    "health": 221.27
+   },
+   {
+    "id": "runner",
+    "frame": 16,
+    "x": 849.787612842553,
+    "y": 934,
+    "active": true,
+    "health": 238.6
+   }
+  ]
+ },
+ {
+  "tick": 105,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 19,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 224.75
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 515.209516031301,
+    "y": 934,
+    "active": true,
+    "health": 221
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 849.7107549703908,
+    "y": 934,
+    "active": true,
+    "health": 238.5
+   }
+  ]
+ },
+ {
+  "tick": 106,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 224.5
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 515.1378547506657,
+    "y": 934,
+    "active": true,
+    "health": 220.73
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 849.638746244883,
+    "y": 934,
+    "active": true,
+    "health": 238.4
+   }
+  ]
+ },
+ {
+  "tick": 107,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 224.25
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 515.0709903334271,
+    "y": 934,
+    "active": true,
+    "health": 220.47
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 849.5716090727187,
+    "y": 934,
+    "active": true,
+    "health": 238.3
+   }
+  ]
+ },
+ {
+  "tick": 108,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 224
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 515.0089541674887,
+    "y": 934,
+    "active": true,
+    "health": 220.2
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 849.5093642586315,
+    "y": 934,
+    "active": true,
+    "health": 238.2
+   }
+  ]
+ },
+ {
+  "tick": 109,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 223.75
+   },
+   {
+    "id": "brute",
+    "frame": 19,
+    "x": 514.9517753742467,
+    "y": 934,
+    "active": true,
+    "health": 219.93
+   },
+   {
+    "id": "runner",
+    "frame": 17,
+    "x": 849.452031017617,
+    "y": 934,
+    "active": true,
+    "health": 238.1
+   }
+  ]
+ },
+ {
+  "tick": 110,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 20,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 223.5
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.8994807949194,
+    "y": 934,
+    "active": true,
+    "health": 219.67
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 849.3996269861866,
+    "y": 934,
+    "active": true,
+    "health": 238
+   }
+  ]
+ },
+ {
+  "tick": 111,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 223.25
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.8520949779477,
+    "y": 934,
+    "active": true,
+    "health": 219.4
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 849.3521682326632,
+    "y": 934,
+    "active": true,
+    "health": 237.9
+   }
+  ]
+ },
+ {
+  "tick": 112,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 223
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.8096401674708,
+    "y": 934,
+    "active": true,
+    "health": 219.13
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 849.3096692665274,
+    "y": 934,
+    "active": true,
+    "health": 237.8
+   }
+  ]
+ },
+ {
+  "tick": 113,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 222.75
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.772136292885,
+    "y": 934,
+    "active": true,
+    "health": 218.87
+   },
+   {
+    "id": "runner",
+    "frame": 18,
+    "x": 849.2721430468249,
+    "y": 934,
+    "active": true,
+    "health": 237.7
+   }
+  ]
+ },
+ {
+  "tick": 114,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 222.5
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.7396009594877,
+    "y": 934,
+    "active": true,
+    "health": 218.6
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 849.239600989646,
+    "y": 934,
+    "active": true,
+    "health": 237.6
+   }
+  ]
+ },
+ {
+  "tick": 115,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 222.25
+   },
+   {
+    "id": "brute",
+    "frame": 20,
+    "x": 514.7120494402136,
+    "y": 934,
+    "active": true,
+    "health": 218.33
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 849.2120529746899,
+    "y": 934,
+    "active": true,
+    "health": 237.5
+   }
+  ]
+ },
+ {
+  "tick": 116,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 21,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 222
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 514.6894946684649,
+    "y": 934,
+    "active": true,
+    "health": 218.07
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 849.1895073509243,
+    "y": 934,
+    "active": true,
+    "health": 237.4
+   }
+  ]
+ },
+ {
+  "tick": 117,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 221.75
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 514.6719472320401,
+    "y": 934,
+    "active": true,
+    "health": 217.8
+   },
+   {
+    "id": "runner",
+    "frame": 19,
+    "x": 849.1719709413513,
+    "y": 934,
+    "active": true,
+    "health": 237.3
+   }
+  ]
+ },
+ {
+  "tick": 118,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 221.5
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 514.6594153681638,
+    "y": 934,
+    "active": true,
+    "health": 217.53
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 849.1594490468926,
+    "y": 934,
+    "active": true,
+    "health": 237.2
+   }
+  ]
+ },
+ {
+  "tick": 119,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 221.25
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 514.65190495962,
+    "y": 934,
+    "active": true,
+    "health": 217.27
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 849.1519454493981,
+    "y": 934,
+    "active": true,
+    "health": 237.1
+   }
+  ]
+ },
+ {
+  "tick": 120,
+  "cells": [
+   {
+    "id": "grunt",
+    "frame": 12,
+    "x": 186.57108148240198,
+    "y": 936,
+    "active": true,
+    "health": 221
+   },
+   {
+    "id": "brute",
+    "frame": 21,
+    "x": 514.6494195319905,
+    "y": 934,
+    "active": true,
+    "health": 217
+   },
+   {
+    "id": "runner",
+    "frame": 20,
+    "x": 849.1494624137899,
+    "y": 934,
+    "active": true,
+    "health": 237
+   }
+  ]
+ }
+]

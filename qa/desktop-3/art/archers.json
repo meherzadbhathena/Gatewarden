@@ -1,0 +1,1720 @@
+{
+  "release": 61,
+  "out": [
+    {
+      "frame": 1,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1598.5200406258275
+    },
+    {
+      "frame": 2,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1587.100766229455
+    },
+    {
+      "frame": 3,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1575.8025409977797
+    },
+    {
+      "frame": 4,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1564.6850892316477
+    },
+    {
+      "frame": 5,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1553.8071796332495
+    },
+    {
+      "frame": 6,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1543.2263146449695
+    },
+    {
+      "frame": 7,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1532.9984264818956
+    },
+    {
+      "frame": 8,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1523.1775814648126
+    },
+    {
+      "frame": 9,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1513.8156942166222
+    },
+    {
+      "frame": 10,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1504.962253232998
+    },
+    {
+      "frame": 11,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1496.6640592779522
+    },
+    {
+      "frame": 12,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1488.9649779872016
+    },
+    {
+      "frame": 13,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1481.9057079871066
+    },
+    {
+      "frame": 14,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1475.523565754954
+    },
+    {
+      "frame": 15,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1469.852288357841
+    },
+    {
+      "frame": 16,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1464.9218551129168
+    },
+    {
+      "frame": 17,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1460.7583291117185
+    },
+    {
+      "frame": 18,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1457.3837194463272
+    },
+    {
+      "frame": 19,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1454.8158648656404
+    },
+    {
+      "frame": 20,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.068339476773
+    },
+    {
+      "frame": 21,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1452.1503809900664
+    },
+    {
+      "frame": 22,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.3634457778712
+    },
+    {
+      "frame": 23,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.3080325978492
+    },
+    {
+      "frame": 24,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.2568484551728
+    },
+    {
+      "frame": 25,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.2100212835428
+    },
+    {
+      "frame": 26,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.167668126501
+    },
+    {
+      "frame": 27,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.1298948448832
+    },
+    {
+      "frame": 28,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.096795852221
+    },
+    {
+      "frame": 29,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.0684538787586
+    },
+    {
+      "frame": 30,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1450.0449397646698
+    },
+    {
+      "frame": 31,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 1,
+      "x": 805,
+      "y": 1450.0263122829936
+    },
+    {
+      "frame": 32,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 1,
+      "x": 805,
+      "y": 1450.012617992733
+    },
+    {
+      "frame": 33,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 1,
+      "x": 805,
+      "y": 1450.0038911224822
+    },
+    {
+      "frame": 34,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 1,
+      "x": 805,
+      "y": 1450.0001534848718
+    },
+    {
+      "frame": 35,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 1,
+      "x": 805,
+      "y": 1450.0014144220493
+    },
+    {
+      "frame": 36,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 2,
+      "x": 805,
+      "y": 1450.0076707823284
+    },
+    {
+      "frame": 37,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 2,
+      "x": 805,
+      "y": 1450.0189069280666
+    },
+    {
+      "frame": 38,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 2,
+      "x": 805,
+      "y": 1450.0350947747513
+    },
+    {
+      "frame": 39,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 2,
+      "x": 805,
+      "y": 1450.0561938611963
+    },
+    {
+      "frame": 40,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 2,
+      "x": 805,
+      "y": 1450.0821514506738
+    },
+    {
+      "frame": 41,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 3,
+      "x": 805,
+      "y": 1450.1129026627282
+    },
+    {
+      "frame": 42,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 3,
+      "x": 805,
+      "y": 1450.1483706353445
+    },
+    {
+      "frame": 43,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 3,
+      "x": 805,
+      "y": 1450.1884667170625
+    },
+    {
+      "frame": 44,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 3,
+      "x": 805,
+      "y": 1450.2330906885597
+    },
+    {
+      "frame": 45,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 3,
+      "x": 805,
+      "y": 1450.282131013147
+    },
+    {
+      "frame": 46,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 4,
+      "x": 805,
+      "y": 1450.335465115552
+    },
+    {
+      "frame": 47,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 4,
+      "x": 805,
+      "y": 1450.3929596882956
+    },
+    {
+      "frame": 48,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 4,
+      "x": 805,
+      "y": 1450.454471024888
+    },
+    {
+      "frame": 49,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 4,
+      "x": 805,
+      "y": 1450.5198453790222
+    },
+    {
+      "frame": 50,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 4,
+      "x": 805,
+      "y": 1450.5889193488592
+    },
+    {
+      "frame": 51,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 5,
+      "x": 805,
+      "y": 1450.6615202854475
+    },
+    {
+      "frame": 52,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 5,
+      "x": 805,
+      "y": 1450.7374667242555
+    },
+    {
+      "frame": 53,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 5,
+      "x": 805,
+      "y": 1450.816568838738
+    },
+    {
+      "frame": 54,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 5,
+      "x": 805,
+      "y": 1450.8986289148047
+    },
+    {
+      "frame": 55,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 5,
+      "x": 805,
+      "y": 1450.9834418450014
+    },
+    {
+      "frame": 56,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 6,
+      "x": 805,
+      "y": 1451.0707956411725
+    },
+    {
+      "frame": 57,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 6,
+      "x": 805,
+      "y": 1451.1604719643203
+    },
+    {
+      "frame": 58,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 6,
+      "x": 805,
+      "y": 1451.2522466703394
+    },
+    {
+      "frame": 59,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 6,
+      "x": 805,
+      "y": 1451.3458903702606
+    },
+    {
+      "frame": 60,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 6,
+      "x": 805,
+      "y": 1451.4411690036022
+    },
+    {
+      "frame": 61,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1451.537844423401
+    },
+    {
+      "frame": 62,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1451.6356749914557
+    },
+    {
+      "frame": 63,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1451.734416182295
+    },
+    {
+      "frame": 64,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1451.833821194365
+    },
+    {
+      "frame": 65,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1451.933641566905
+    },
+    {
+      "frame": 66,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 7,
+      "x": 805,
+      "y": 1452.0336278009688
+    },
+    {
+      "frame": 67,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 8,
+      "x": 805,
+      "y": 1452.1335299830432
+    },
+    {
+      "frame": 68,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 8,
+      "x": 805,
+      "y": 1452.233098409701
+    },
+    {
+      "frame": 69,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 8,
+      "x": 805,
+      "y": 1452.3320842117298
+    },
+    {
+      "frame": 70,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 8,
+      "x": 805,
+      "y": 1452.4302399761757
+    },
+    {
+      "frame": 71,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 8,
+      "x": 805,
+      "y": 1452.5273203647455
+    },
+    {
+      "frame": 72,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 9,
+      "x": 805,
+      "y": 1452.6230827270267
+    },
+    {
+      "frame": 73,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 9,
+      "x": 805,
+      "y": 1452.7172877069856
+    },
+    {
+      "frame": 74,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 9,
+      "x": 805,
+      "y": 1452.8096998412332
+    },
+    {
+      "frame": 75,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 9,
+      "x": 805,
+      "y": 1452.9000881475613
+    },
+    {
+      "frame": 76,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 9,
+      "x": 805,
+      "y": 1452.9882267022772
+    },
+    {
+      "frame": 77,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 10,
+      "x": 805,
+      "y": 1453.073895204896
+    },
+    {
+      "frame": 78,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 10,
+      "x": 805,
+      "y": 1453.1568795287765
+    },
+    {
+      "frame": 79,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 10,
+      "x": 805,
+      "y": 1453.236972256326
+    },
+    {
+      "frame": 80,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 10,
+      "x": 805,
+      "y": 1453.3139731974377
+    },
+    {
+      "frame": 81,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 10,
+      "x": 805,
+      "y": 1453.3876898898595
+    },
+    {
+      "frame": 82,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 11,
+      "x": 805,
+      "y": 1453.4579380802518
+    },
+    {
+      "frame": 83,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 11,
+      "x": 805,
+      "y": 1453.5245421847228
+    },
+    {
+      "frame": 84,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 11,
+      "x": 805,
+      "y": 1453.5873357276982
+    },
+    {
+      "frame": 85,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 11,
+      "x": 805,
+      "y": 1453.646161758023
+    },
+    {
+      "frame": 86,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 11,
+      "x": 805,
+      "y": 1453.700873241257
+    },
+    {
+      "frame": 87,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.7513334271857
+    },
+    {
+      "frame": 88,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.7974161916231
+    },
+    {
+      "frame": 89,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.8390063516579
+    },
+    {
+      "frame": 90,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.8759999535496
+    },
+    {
+      "frame": 91,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1453.908304532559
+    },
+    {
+      "frame": 92,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 804.8991025946049,
+      "y": 1453.7708327051541
+    },
+    {
+      "frame": 93,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 804.5964957476974,
+      "y": 1453.3585335378302
+    },
+    {
+      "frame": 94,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 804.0924354948813,
+      "y": 1452.6717558768448
+    },
+    {
+      "frame": 95,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 803.3873483214534,
+      "y": 1451.7110808046643
+    },
+    {
+      "frame": 96,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 802.4818308015552,
+      "y": 1450.4773211483089
+    },
+    {
+      "frame": 97,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 801.3766490934116,
+      "y": 1448.971520791621
+    },
+    {
+      "frame": 98,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 800.0727382910841,
+      "y": 1447.1949537920354
+    },
+    {
+      "frame": 99,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 798.571201633288,
+      "y": 1445.1491233025977
+    },
+    {
+      "frame": 100,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 796.8733095699428,
+      "y": 1442.8357603001493
+    },
+    {
+      "frame": 101,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 794.9804986872441,
+      "y": 1440.2568221207457
+    },
+    {
+      "frame": 102,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 792.8943704921686,
+      "y": 1437.4144908035569
+    },
+    {
+      "frame": 103,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 790.6166900574392,
+      "y": 1434.3111712446428
+    },
+    {
+      "frame": 104,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 788.1493845280971,
+      "y": 1430.9494891621723
+    },
+    {
+      "frame": 105,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 785.4945414909454,
+      "y": 1427.3322888748025
+    },
+    {
+      "frame": 106,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 782.654407208241,
+      "y": 1423.462630895102
+    },
+    {
+      "frame": 107,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 779.6313847171339,
+      "y": 1419.343789340051
+    },
+    {
+      "frame": 108,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 776.4280317964565,
+      "y": 1414.9792491608123
+    },
+    {
+      "frame": 109,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 773.0470588025886,
+      "y": 1410.3727031941141
+    },
+    {
+      "frame": 110,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 769.4913263762244,
+      "y": 1405.5280490377415
+    },
+    {
+      "frame": 111,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 765.7638430219853,
+      "y": 1400.4493857527793
+    },
+    {
+      "frame": 112,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 761.8677625629246,
+      "y": 1395.1410103953986
+    },
+    {
+      "frame": 113,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 757.8063814720779,
+      "y": 1389.6074143811163
+    },
+    {
+      "frame": 114,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 753.5831360833188,
+      "y": 1383.8532796846102
+    },
+    {
+      "frame": 115,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 749.2015996838762,
+      "y": 1377.883474878301
+    },
+    {
+      "frame": 116,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 744.6654794909775,
+      "y": 1371.7030510130544
+    },
+    {
+      "frame": 117,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 739.9786135151721,
+      "y": 1365.317237344486
+    },
+    {
+      "frame": 118,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 735.1449673129915,
+      "y": 1358.7314369084916
+    },
+    {
+      "frame": 119,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 730.1686306316928,
+      "y": 1351.951221949737
+    },
+    {
+      "frame": 120,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 725.0538139489241,
+      "y": 1344.982329206984
+    },
+    {
+      "frame": 121,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 719.8048449102396,
+      "y": 1337.830655059237
+    },
+    {
+      "frame": 122,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 714.42616466748,
+      "y": 1330.5022505368163
+    },
+    {
+      "frame": 123,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 708.9223241211145,
+      "y": 1323.0033162015836
+    },
+    {
+      "frame": 124,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 703.2979800697244,
+      "y": 1315.3401969006472
+    },
+    {
+      "frame": 125,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 697.5578912698873,
+      "y": 1307.5193763979878
+    },
+    {
+      "frame": 126,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 691.7069144097926,
+      "y": 1299.5474718885469
+    },
+    {
+      "frame": 127,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 685.75,
+      "y": 1291.4312283994193
+    },
+    {
+      "frame": 128,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 679.6921881848123,
+      "y": 1283.177513082887
+    },
+    {
+      "frame": 129,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 673.5386044778103,
+      "y": 1274.7933094061218
+    },
+    {
+      "frame": 130,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 667.2944554251569,
+      "y": 1266.2857112424772
+    },
+    {
+      "frame": 131,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 660.965024200339,
+      "y": 1257.66191686936
+    },
+    {
+      "frame": 132,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 654.5556661340754,
+      "y": 1248.9292228777722
+    },
+    {
+      "frame": 133,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 648.071804183172,
+      "y": 1240.0950179986637
+    },
+    {
+      "frame": 134,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 641.5189243421601,
+      "y": 1231.166776851331
+    },
+    {
+      "frame": 135,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 634.9025710015951,
+      "y": 1222.1520536191406
+    },
+    {
+      "frame": 136,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 628.2283422569514,
+      "y": 1213.0584756579374
+    },
+    {
+      "frame": 137,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 621.5018851720722,
+      "y": 1203.8937370425392
+    },
+    {
+      "frame": 138,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 614.7288910011912,
+      "y": 1194.6655920567823
+    },
+    {
+      "frame": 139,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 607.9150903735631,
+      "y": 1185.3818486326213
+    },
+    {
+      "frame": 140,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 601.0662484447786,
+      "y": 1176.050361743842
+    },
+    {
+      "frame": 141,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 594.1881600188676,
+      "y": 1166.6790267599658
+    },
+    {
+      "frame": 142,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 587.2866446453168,
+      "y": 1157.275772765983
+    },
+    {
+      "frame": 143,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 580.3675416951487,
+      "y": 1147.8485558535515
+    },
+    {
+      "frame": 144,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 573.4367054202323,
+      "y": 1138.4053523893508
+    },
+    {
+      "frame": 145,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 566.5000000000002,
+      "y": 1128.9541522662798
+    },
+    {
+      "frame": 146,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 559.5632945797682,
+      "y": 1119.502952143209
+    },
+    {
+      "frame": 147,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 552.6324583048519,
+      "y": 1110.0597486790084
+    },
+    {
+      "frame": 148,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 545.7133553546839,
+      "y": 1100.632531766577
+    },
+    {
+      "frame": 149,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 538.811839981133,
+      "y": 1091.2292777725938
+    },
+    {
+      "frame": 150,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 531.933751555222,
+      "y": 1081.857942788718
+    },
+    {
+      "frame": 151,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 525.0849096264376,
+      "y": 1072.5264558999384
+    },
+    {
+      "frame": 152,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 518.2711089988093,
+      "y": 1063.2427124757776
+    },
+    {
+      "frame": 153,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 511.4981148279284,
+      "y": 1054.0145674900205
+    },
+    {
+      "frame": 154,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 504.77165774304916,
+      "y": 1044.8498288746223
+    },
+    {
+      "frame": 155,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 498.09742899840535,
+      "y": 1035.756250913419
+    },
+    {
+      "frame": 156,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 491.4810756578405,
+      "y": 1026.7415276812287
+    },
+    {
+      "frame": 157,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 484.9281958168283,
+      "y": 1017.8132865338957
+    },
+    {
+      "frame": 158,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 478.44433386592505,
+      "y": 1008.9790816547874
+    },
+    {
+      "frame": 159,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 472.03497579966137,
+      "y": 1000.2463876631994
+    },
+    {
+      "frame": 160,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 465.70554457484343,
+      "y": 991.6225932900822
+    },
+    {
+      "frame": 161,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 459.46139552218995,
+      "y": 983.1149951264374
+    },
+    {
+      "frame": 162,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 453.3078118151879,
+      "y": 974.7307914496724
+    },
+    {
+      "frame": 163,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 447.2500000000001,
+      "y": 966.4770761331399
+    },
+    {
+      "frame": 164,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 5,
+      "x": 441.2930855902075,
+      "y": 958.3608326440124
+    },
+    {
+      "frame": 165,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 435.44210873011286,
+      "y": 950.3889281345713
+    },
+    {
+      "frame": 166,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 429.7020199302756,
+      "y": 942.5681076319117
+    },
+    {
+      "frame": 167,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 6,
+      "x": 424.07767587888554,
+      "y": 934.9049883309754
+    },
+    {
+      "frame": 168,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 418.57383533252,
+      "y": 927.4060539957427
+    },
+    {
+      "frame": 169,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 413.19515508976036,
+      "y": 920.077649473322
+    },
+    {
+      "frame": 170,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 7,
+      "x": 407.94618605107576,
+      "y": 912.9259753255748
+    },
+    {
+      "frame": 171,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 402.8313693683069,
+      "y": 905.9570825828218
+    },
+    {
+      "frame": 172,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 397.85503268700825,
+      "y": 899.1768676240672
+    },
+    {
+      "frame": 173,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 393.0213864848277,
+      "y": 892.5910671880725
+    },
+    {
+      "frame": 174,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 0,
+      "x": 388.3345205090223,
+      "y": 886.2052535195044
+    },
+    {
+      "frame": 175,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 383.79840031612355,
+      "y": 880.0248296542576
+    },
+    {
+      "frame": 176,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 379.41686391668105,
+      "y": 874.0550248479486
+    },
+    {
+      "frame": 177,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 375.19361852792184,
+      "y": 868.3008901514424
+    },
+    {
+      "frame": 178,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 1,
+      "x": 371.1322374370752,
+      "y": 862.76729413716
+    },
+    {
+      "frame": 179,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 367.23615697801444,
+      "y": 857.4589187797792
+    },
+    {
+      "frame": 180,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 363.5086736237754,
+      "y": 852.3802554948173
+    },
+    {
+      "frame": 181,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 359.9529411974111,
+      "y": 847.5356013384445
+    },
+    {
+      "frame": 182,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 2,
+      "x": 356.5719682035433,
+      "y": 842.9290553717464
+    },
+    {
+      "frame": 183,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 353.36861528286596,
+      "y": 838.5645151925078
+    },
+    {
+      "frame": 184,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 350.34559279175875,
+      "y": 834.4456736374568
+    },
+    {
+      "frame": 185,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 347.5054585090544,
+      "y": 830.5760156577562
+    },
+    {
+      "frame": 186,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 344.85061547190264,
+      "y": 826.9588153703866
+    },
+    {
+      "frame": 187,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 342.38330994256063,
+      "y": 823.5971332879159
+    },
+    {
+      "frame": 188,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 340.1056295078312,
+      "y": 820.4938137290019
+    },
+    {
+      "frame": 189,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 3,
+      "x": 338.0195013127557,
+      "y": 817.651482411813
+    },
+    {
+      "frame": 190,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 336.126690430057,
+      "y": 815.0725442324095
+    },
+    {
+      "frame": 191,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 334.4287983667119,
+      "y": 812.759181229961
+    },
+    {
+      "frame": 192,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 332.92726170891586,
+      "y": 810.7133507405234
+    },
+    {
+      "frame": 193,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 331.62335090658826,
+      "y": 808.9367837409377
+    },
+    {
+      "frame": 194,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 330.51816919844464,
+      "y": 807.43098338425
+    },
+    {
+      "frame": 195,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 329.61265167854646,
+      "y": 806.1972237278947
+    },
+    {
+      "frame": 196,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328.9075645051186,
+      "y": 805.236548655714
+    },
+    {
+      "frame": 197,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328.4035042523025,
+      "y": 804.5497709947288
+    },
+    {
+      "frame": 198,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328.10089740539513,
+      "y": 804.1374718274047
+    },
+    {
+      "frame": 199,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328,
+      "y": 804
+    },
+    {
+      "frame": 200,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328,
+      "y": 803.0573333333333
+    },
+    {
+      "frame": 201,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328,
+      "y": 802.1146666666666
+    },
+    {
+      "frame": 202,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328,
+      "y": 801.1719999999999
+    },
+    {
+      "frame": 203,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 4,
+      "x": 328,
+      "y": 800.2293333333332
+    },
+    {
+      "frame": 204,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 328.66689437228854,
+      "y": 801.1405748210119
+    },
+    {
+      "frame": 205,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 330.6638479453068,
+      "y": 803.8692032520152
+    },
+    {
+      "frame": 206,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 333.9796929446351,
+      "y": 808.3999590293222
+    },
+    {
+      "frame": 207,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 338.59588582000544,
+      "y": 814.7075043287815
+    },
+    {
+      "frame": 208,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 13,
+      "x": 344.4866109483573,
+      "y": 822.7565647985004
+    },
+    {
+      "frame": 209,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 351.618925005273,
+      "y": 832.5021268273307
+    },
+    {
+      "frame": 210,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 359.9529411974114,
+      "y": 843.8896892792402
+    },
+    {
+      "frame": 211,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 369.44205232563525,
+      "y": 856.8555682857738
+    },
+    {
+      "frame": 212,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 15,
+      "x": 380.0331914313749,
+      "y": 871.3272533920785
+    },
+    {
+      "frame": 213,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 15,
+      "x": 391.6671285685864,
+      "y": 887.2238130647796
+    },
+    {
+      "frame": 214,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 404.2788020416357,
+      "y": 904.4563472939445
+    },
+    {
+      "frame": 215,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 417.79768225669204,
+      "y": 922.9284847579992
+    },
+    {
+      "frame": 216,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 432.1481661518261,
+      "y": 942.5369217712504
+    },
+    {
+      "frame": 217,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 9,
+      "x": 447.2499999999999,
+      "y": 963.1719999999998
+    },
+    {
+      "frame": 218,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 9,
+      "x": 463.0187282204623,
+      "y": 984.718319716428
+    },
+    {
+      "frame": 219,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 10,
+      "x": 479.36616568861473,
+      "y": 1007.0553851606824
+    },
+    {
+      "frame": 220,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 10,
+      "x": 496.20089090299933,
+      "y": 1030.0582784020442
+    },
+    {
+      "frame": 221,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 10,
+      "x": 513.428757251419,
+      "y": 1053.5983579306685
+    },
+    {
+      "frame": 222,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 11,
+      "x": 530.9534195169824,
+      "y": 1077.5439780730885
+    },
+    {
+      "frame": 223,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 11,
+      "x": 548.6768726796379,
+      "y": 1101.7612252082235
+    },
+    {
+      "frame": 224,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 12,
+      "x": 566.5000000000001,
+      "y": 1126.1146666666668
+    },
+    {
+      "frame": 225,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 12,
+      "x": 584.3231273203623,
+      "y": 1150.46810812511
+    },
+    {
+      "frame": 226,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 12,
+      "x": 602.0465804830178,
+      "y": 1174.6853552602447
+    },
+    {
+      "frame": 227,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 13,
+      "x": 619.5712427485812,
+      "y": 1198.630975402665
+    },
+    {
+      "frame": 228,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 13,
+      "x": 636.7991090970008,
+      "y": 1222.1710549312893
+    },
+    {
+      "frame": 229,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 653.6338343113854,
+      "y": 1245.1739481726509
+    },
+    {
+      "frame": 230,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 669.9812717795378,
+      "y": 1267.5110136169053
+    },
+    {
+      "frame": 231,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 14,
+      "x": 685.7500000000001,
+      "y": 1289.0573333333334
+    },
+    {
+      "frame": 232,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 15,
+      "x": 700.851833848174,
+      "y": 1309.6924115620832
+    },
+    {
+      "frame": 233,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 15,
+      "x": 715.2023177433082,
+      "y": 1329.3008485753342
+    },
+    {
+      "frame": 234,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 728.7211979583644,
+      "y": 1347.7729860393888
+    },
+    {
+      "frame": 235,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 741.3328714314137,
+      "y": 1365.0055202685537
+    },
+    {
+      "frame": 236,
+      "key": "anim:sprites/ally_run_t3.webp",
+      "index": 8,
+      "x": 752.9668085686251,
+      "y": 1380.9020799412547
+    },
+    {
+      "frame": 237,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 763.5579476743649,
+      "y": 1395.3737650475596
+    },
+    {
+      "frame": 238,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 773.0470588025887,
+      "y": 1408.3396440540932
+    },
+    {
+      "frame": 239,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 781.381074994727,
+      "y": 1419.7272065060024
+    },
+    {
+      "frame": 240,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 788.5133890516427,
+      "y": 1429.4727685348325
+    },
+    {
+      "frame": 241,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 41,
+      "x": 794.4041141799945,
+      "y": 1437.5218290045518
+    },
+    {
+      "frame": 242,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 40,
+      "x": 799.0203070553649,
+      "y": 1443.8293743040108
+    },
+    {
+      "frame": 243,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 40,
+      "x": 802.3361520546931,
+      "y": 1448.360130081318
+    },
+    {
+      "frame": 244,
+      "key": "anim:sprites/ally_defense_t3.webp",
+      "index": 40,
+      "x": 804.3331056277115,
+      "y": 1451.0887585123212
+    },
+    {
+      "frame": 245,
+      "key": "anim:sprites/ally_shoot_up_t3.png",
+      "index": 0,
+      "x": 805,
+      "y": 1452.8842443371532
+    }
+  ]
+}

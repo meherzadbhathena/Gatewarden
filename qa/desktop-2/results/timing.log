@@ -1,0 +1,34 @@
+Cupid T1 archer cells 0 ticks 392 shots 5 hits 5 wall damage 30.824 projectile height 120 bow height 214
+Cupid T2 archer cells 0 ticks 392 shots 5 hits 5 wall damage 30.824 projectile height 120 bow height 214
+Cupid T3 archer cells 0 ticks 392 shots 5 hits 5 wall damage 30.824 projectile height 120 bow height 214
+Temptress T1 outbound cells 0 ticks 108 distance 832.652 return cells 0 ticks 42 distance 833.37
+Temptress T2 outbound cells 0 ticks 108 distance 832.652 return cells 0 ticks 42 distance 833.37
+Temptress T3 outbound cells 0 ticks 108 distance 832.652 return cells 0 ticks 42 distance 833.37
+vampire 1 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+vampire 12 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+vampire 16 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+vampire 17 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+vampire 20 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+vampire 33 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+vampire natural cooldown phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+pirate 1 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+pirate 12 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+pirate 16 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+pirate 17 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+pirate 20 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+pirate 33 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+pirate natural cooldown phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+empress 1 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+empress 12 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+empress 16 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+empress 17 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+empress 20 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+empress 33 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+empress natural cooldown phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+succubus 1 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+succubus 12 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+succubus 16 ms phase = true lock = 0.7 phase frames = 0/10 first release at tick 1
+succubus 17 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+succubus 20 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+succubus 33 ms phase = true lock = 0.7 phase frames = 10/10 first release at tick 44
+succubus natural cooldown phase = true lock = 0.7 phase frames = 0/10 first release at tick 1

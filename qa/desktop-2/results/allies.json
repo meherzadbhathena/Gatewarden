@@ -1,0 +1,539 @@
+{
+  "hashes": {
+    "systems.js": "2817f1aa858ce21505971c1225bf0f49e1cec008a7090667a6e12f2db455f25b",
+    "phaser-platform.js": "d684dc52769d5b46eee98db8bf5e8c7b7faf4aa85dbd5dfc7e1adfb8a039d98c",
+    "game.js": "64d65815a10ae2a1e949c7154aed4fbd751585ccd1e64572eaa20c322b52ce49",
+    "qa/audit-core.cjs": "1df58360c8839a68c7012234062acbb3876474c114b760d3ff7bfb1552ac3907",
+    "qa/audit-scenes.cjs": "52769f0f4e09617c696b1c2e87d1b6ed97236e6434362c449613665b4b93c1cf"
+  },
+  "allies": [
+    {
+      "stage": 9,
+      "tier": 1,
+      "enemy": "cupid",
+      "ally": "sprites/ally_shoot_up_t1.png",
+      "ticks": 392,
+      "frames": [
+        0
+      ],
+      "shots": [
+        {
+          "tick": 35,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 107,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 179,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 251,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 323,
+          "frame": 0,
+          "aboveFeet": 120
+        }
+      ],
+      "hits": [
+        {
+          "tick": 49,
+          "damage": 6.165
+        },
+        {
+          "tick": 121,
+          "damage": 6.165
+        },
+        {
+          "tick": 193,
+          "damage": 6.165
+        },
+        {
+          "tick": 265,
+          "damage": 6.165
+        },
+        {
+          "tick": 337,
+          "damage": 6.165
+        }
+      ],
+      "wallDamage": 30.824,
+      "ordinaryRelease": 7,
+      "normalBowHeight": 214
+    },
+    {
+      "stage": 9,
+      "tier": 2,
+      "enemy": "cupid",
+      "ally": "sprites/ally_shoot_up_t2.png",
+      "ticks": 392,
+      "frames": [
+        0
+      ],
+      "shots": [
+        {
+          "tick": 35,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 107,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 179,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 251,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 323,
+          "frame": 0,
+          "aboveFeet": 120
+        }
+      ],
+      "hits": [
+        {
+          "tick": 49,
+          "damage": 6.165
+        },
+        {
+          "tick": 121,
+          "damage": 6.165
+        },
+        {
+          "tick": 193,
+          "damage": 6.165
+        },
+        {
+          "tick": 265,
+          "damage": 6.165
+        },
+        {
+          "tick": 337,
+          "damage": 6.165
+        }
+      ],
+      "wallDamage": 30.824,
+      "ordinaryRelease": 7,
+      "normalBowHeight": 214
+    },
+    {
+      "stage": 9,
+      "tier": 3,
+      "enemy": "cupid",
+      "ally": "sprites/ally_shoot_up_t3.png",
+      "ticks": 392,
+      "frames": [
+        0
+      ],
+      "shots": [
+        {
+          "tick": 35,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 107,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 179,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 251,
+          "frame": 0,
+          "aboveFeet": 120
+        },
+        {
+          "tick": 323,
+          "frame": 0,
+          "aboveFeet": 120
+        }
+      ],
+      "hits": [
+        {
+          "tick": 49,
+          "damage": 6.165
+        },
+        {
+          "tick": 121,
+          "damage": 6.165
+        },
+        {
+          "tick": 193,
+          "damage": 6.165
+        },
+        {
+          "tick": 265,
+          "damage": 6.165
+        },
+        {
+          "tick": 337,
+          "damage": 6.165
+        }
+      ],
+      "wallDamage": 30.824,
+      "ordinaryRelease": 7,
+      "normalBowHeight": 214
+    },
+    {
+      "stage": 9,
+      "tier": 1,
+      "enemy": "temptress",
+      "ally": "sprites/ally_shoot_up_t1.png",
+      "outbound": {
+        "ticks": 108,
+        "frames": [
+          0
+        ],
+        "distance": 832.652,
+        "poses": [
+          [
+            1,
+            275.121,
+            1449.898,
+            0
+          ],
+          [
+            12,
+            292.218,
+            1431.752,
+            0
+          ],
+          [
+            24,
+            341.794,
+            1379.135,
+            0
+          ],
+          [
+            36,
+            417.75,
+            1298.52,
+            0
+          ],
+          [
+            48,
+            510.923,
+            1199.631,
+            0
+          ],
+          [
+            60,
+            610.077,
+            1094.395,
+            0
+          ],
+          [
+            72,
+            703.25,
+            995.507,
+            0
+          ],
+          [
+            84,
+            779.206,
+            914.892,
+            0
+          ],
+          [
+            96,
+            828.782,
+            862.274,
+            0
+          ],
+          [
+            108,
+            846,
+            844,
+            0
+          ]
+        ]
+      },
+      "back": {
+        "ticks": 42,
+        "frames": [
+          0
+        ],
+        "distance": 833.37,
+        "poses": [
+          [
+            1,
+            845.202,
+            844.85,
+            0
+          ],
+          [
+            12,
+            738.506,
+            958.459,
+            0
+          ],
+          [
+            24,
+            496.97,
+            1215.646,
+            0
+          ],
+          [
+            36,
+            303.273,
+            1421.895,
+            0
+          ],
+          [
+            42,
+            275,
+            1451.013,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "stage": 9,
+      "tier": 2,
+      "enemy": "temptress",
+      "ally": "sprites/ally_shoot_up_t2.png",
+      "outbound": {
+        "ticks": 108,
+        "frames": [
+          0
+        ],
+        "distance": 832.652,
+        "poses": [
+          [
+            1,
+            275.121,
+            1449.898,
+            0
+          ],
+          [
+            12,
+            292.218,
+            1431.752,
+            0
+          ],
+          [
+            24,
+            341.794,
+            1379.135,
+            0
+          ],
+          [
+            36,
+            417.75,
+            1298.52,
+            0
+          ],
+          [
+            48,
+            510.923,
+            1199.631,
+            0
+          ],
+          [
+            60,
+            610.077,
+            1094.395,
+            0
+          ],
+          [
+            72,
+            703.25,
+            995.507,
+            0
+          ],
+          [
+            84,
+            779.206,
+            914.892,
+            0
+          ],
+          [
+            96,
+            828.782,
+            862.274,
+            0
+          ],
+          [
+            108,
+            846,
+            844,
+            0
+          ]
+        ]
+      },
+      "back": {
+        "ticks": 42,
+        "frames": [
+          0
+        ],
+        "distance": 833.37,
+        "poses": [
+          [
+            1,
+            845.202,
+            844.85,
+            0
+          ],
+          [
+            12,
+            738.506,
+            958.459,
+            0
+          ],
+          [
+            24,
+            496.97,
+            1215.646,
+            0
+          ],
+          [
+            36,
+            303.273,
+            1421.895,
+            0
+          ],
+          [
+            42,
+            275,
+            1451.013,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "stage": 9,
+      "tier": 3,
+      "enemy": "temptress",
+      "ally": "sprites/ally_shoot_up_t3.png",
+      "outbound": {
+        "ticks": 108,
+        "frames": [
+          0
+        ],
+        "distance": 832.652,
+        "poses": [
+          [
+            1,
+            275.121,
+            1449.898,
+            0
+          ],
+          [
+            12,
+            292.218,
+            1431.752,
+            0
+          ],
+          [
+            24,
+            341.794,
+            1379.135,
+            0
+          ],
+          [
+            36,
+            417.75,
+            1298.52,
+            0
+          ],
+          [
+            48,
+            510.923,
+            1199.631,
+            0
+          ],
+          [
+            60,
+            610.077,
+            1094.395,
+            0
+          ],
+          [
+            72,
+            703.25,
+            995.507,
+            0
+          ],
+          [
+            84,
+            779.206,
+            914.892,
+            0
+          ],
+          [
+            96,
+            828.782,
+            862.274,
+            0
+          ],
+          [
+            108,
+            846,
+            844,
+            0
+          ]
+        ]
+      },
+      "back": {
+        "ticks": 42,
+        "frames": [
+          0
+        ],
+        "distance": 833.37,
+        "poses": [
+          [
+            1,
+            845.202,
+            844.85,
+            0
+          ],
+          [
+            12,
+            738.506,
+            958.459,
+            0
+          ],
+          [
+            24,
+            496.97,
+            1215.646,
+            0
+          ],
+          [
+            36,
+            303.273,
+            1421.895,
+            0
+          ],
+          [
+            42,
+            275,
+            1451.013,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}
