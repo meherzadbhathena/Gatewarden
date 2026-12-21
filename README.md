@@ -2,7 +2,7 @@
 
 [Download the prototype](https://github.com/meherzadbhathena/Gatewarden/archive/refs/heads/prototype/royal-companions.zip), extract the entire ZIP and open **Gatewarden.html**. The Desktop 4.1 release linked below predates companions.
 
-**Take a defeated queen into battle**
+**Take a defeated queen into battle** · [Preview the companion picker](docs/royal-companions.png)
 
 1. Clear **Crow Hill (stage 5)** to recruit the Warlord Queen. The other five rivals join when you clear their boss stages. If your current save already has the victory stars, those queens are ready to deploy.
 2. Open **Royal Court → Companions**. Select an unlocked queen and choose **Deploy**. Choose **No companion** to fight solo again.

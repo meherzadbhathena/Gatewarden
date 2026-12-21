@@ -2333,7 +2333,7 @@ class MenuScene extends Phaser.Scene {
     const p=this.thronePanel=this.add.container(0,0).setName('court:companions');
     c.add(p);
     p.companionId=initial||royalCompanionEquipped(Save.data)||COURT_RIVALS.find(r=>courtWon(Save.data,r.id))?.id||COURT_RIVALS[0].id;
-    p.add(this.add.rectangle(0,0,W,H,0x05090d,.96).setOrigin(0).setInteractive());
+    p.add(this.add.rectangle(0,0,W,H,0x0b141d,1).setOrigin(0).setInteractive());
     const bg=this.add.graphics();p.add(bg);
     bg.fillStyle(0x14212b,.99).fillRoundedRect(36,y(459),1008,h(700),28);
     bg.lineStyle(3,0xb79762,.85).strokeRoundedRect(36,y(459),1008,h(700),28);
@@ -2440,12 +2440,12 @@ class MenuScene extends Phaser.Scene {
         this.keyboardControls?.entries?.get(slot.b)?.button.setAttribute('aria-pressed',String(selected));
       }
       title.fit(d.name+'  ·  '+d.role);
-      const description=won?'Rank '+rank+'   ·   '+(rank===3?'Maximum rank':shards+' / '+(rank===1?10:30)+' shards')+'   ·   +'+(rank-1)*10+'% basic attack':
+      const description=won?'Rank '+rank+'   ·   '+(rank===3?'Maximum rank':shards+' / '+(rank===1?10:30)+' shards')+(rank===1?'   ·   Next +10% basic attack':'   ·   +'+(rank-1)*10+'% basic attack'):
         'Defeat her in Stage '+(index+1)+' · '+STAGES[index].name;
       progress.fit(description);
       track.clear().fillStyle(0x08141d).fillRoundedRect(73,y(623),934,10,5);
       if(won&&shards)track.fillStyle(0xe6c37e).fillRoundedRect(73,y(623),934*Math.min(1,shards/(rank===1?10:30)),10,5);
-      skills[2].heading.fit('Ultimate · '+d.ult+'  ·  Tap at 100%');
+      skills[2].heading.fit('Ultimate · '+d.ult+'  ·  Tap portrait at 100%');
       skills.forEach(({heading,body},i)=>{
         heading.setColor(d.color);
         body.fit([d.basic,d.passive,d.description][i]);
