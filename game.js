@@ -337,6 +337,7 @@ function ke(e){let t=e.tier,n=e.skin,r=e.hem?e.hem[t-1]:[128,116,106][t-1],i=e.b
     for(const k of ['stars','armory','stats','mastery']) s[k]=plain(s[k])?{...s[k]}:{};
     s.stars=Object.fromEntries(Object.entries(s.stars).filter(([k])=>/^\d+$/.test(k)&&Number(k)<ee.length).map(([k,v])=>[k,count(v,3)]));
     s.unlocked=campaignOpenCount(s);
+    s.companions=royalCompanionRecords(s);
     s.trials=Object.fromEntries(Object.entries(plain(s.trials)?s.trials:{}).filter(([k])=>s.stars[k]>0&&/^\d+$/.test(k)).map(([k,v])=>[k,count(v,3)]));
     s.armory=Object.fromEntries(te.filter(u=>s.armory[u.id]!==undefined).map(u=>[u.id,count(s.armory[u.id],u.max)]));
     for(const k of Object.keys(d.stats))s.stats[k]=count(s.stats[k]);
@@ -413,7 +414,8 @@ function ke(e){let t=e.tier,n=e.skin,r=e.hem?e.hem[t-1]:[128,116,106][t-1],i=e.b
     if('_gwRevision' in value&&(!whole(value._gwRevision)||value._gwRevision>=Number.MAX_SAFE_INTEGER))return false;
     if('_gwSchema' in value){
       if(value._gwSchema!==2||!whole(value._gwSavedAt)||!whole(value._gwRevision))return false;
-      if(Object.keys(Ln()).some(k=>!Object.hasOwn(value,k)))return false;
+      // Desktop 4.1 already wrote schema 2 without a companions field.
+      if(Object.keys(Ln()).some(k=>k!=='companions'&&!Object.hasOwn(value,k)))return false;
       if(!value.equipment?.owned||!plain(value.equipment.equipped))return false;
     }
     if(value._gwRevision!=null&&(!whole(value.gold)||!whole(value.unlocked)||!plain(value.stars)||!plain(value.equipment)))return false;
@@ -434,6 +436,14 @@ function ke(e){let t=e.tier,n=e.skin,r=e.hem?e.hem[t-1]:[128,116,106][t-1],i=e.b
     for(const list of [value.stars,value.trials])if(list&&Object.entries(list).some(([k,n])=>!/^\d+$/.test(k)||+k>=ee.length||!whole(n)||n>3))return false;
     for(const field of ['mastery','stats'])if(value[field]&&!Object.values(value[field]).every(whole))return false;
     if(value.armory&&!Object.entries(value.armory).every(([id,n])=>validRank(id,n)))return false;
+    if('companions' in value){
+      const c=value.companions;
+      if(!plain(c)||!plain(c.shards))return false;
+      if(c.deployed!==null&&!royalCompanionEquipped(value))return false;
+      for(const [id,n] of Object.entries(c.shards)){
+        if(!courtRival(id)||!courtWon(value,id)||!whole(n)||n>30)return false;
+      }
+    }
     const eq=value.equipment;
     if(eq){
       if('owned' in eq&&!strings(eq.owned))return false;
@@ -466,6 +476,7 @@ function ke(e){let t=e.tier,n=e.skin,r=e.hem?e.hem[t-1]:[128,116,106][t-1],i=e.b
     if('throne' in value&&(!Number.isSafeInteger(value.throne)||value.throne<0||value.throne>THRONES.length))delete safe.throne;
     if(value.throneLook!=null&&!THRONE_LOOKS.some(([id])=>id===value.throneLook))delete safe.throneLook;
     if(plain(value.equipment))safe.equipment=Fr.knownEquipment(value);
+    if('companions' in value)safe.companions=royalCompanionRecords(value);
     if(plain(value.legacy)&&'claims' in value.legacy){
       const claims={};
       for(const [id,flags] of Object.entries(plain(value.legacy.claims)?value.legacy.claims:{})){
@@ -907,7 +918,7 @@ function campaignOpenCount(save){
   while(open<ee.length&&Number(save?.stars?.[open-1])>0)open++;
   return open;
 }
-var In=`gatewarden_save_v1`,Ln=()=>({gold:0,stars:{},unlocked:1,armory:{},bestWave:0,sound:!0,music:null,vibrate:!0,seenTutorial:!1,ruler:null,outfit:`base`,owned:[`base`],seenFoes:[],mastery:{queen:0,king:0,archer:0,guard:0},equipment:{owned:[],equipped:{}},powers:["barrage","healing"],stats:{kills:0,battles:0}}),Rn=Ln(),Z=createCampaignSave(),Q=createGatewardenAudio(()=>Z.data,name=>GW_AUDIO[name]||`audio/${name}.wav`),qn=0;function Jn(e=`light`){if(!Z.data.vibrate)return;let t=performance.now();if(t-qn<80)return;qn=t;let n=e===`heavy`?me.Heavy:e===`medium`?me.Medium:me.Light;try{m.isNativePlatform()?ge.impact({style:n}).catch(()=>{}):navigator.vibrate&&navigator.vibrate(e===`heavy`?40:e===`medium`?20:8)}catch{}}function Yn(scene,key,width,height,view,art){
+var In=`gatewarden_save_v1`,Ln=()=>({gold:0,stars:{},unlocked:1,armory:{},bestWave:0,sound:!0,music:null,vibrate:!0,seenTutorial:!1,ruler:null,outfit:`base`,owned:[`base`],seenFoes:[],mastery:{queen:0,king:0,archer:0,guard:0},equipment:{owned:[],equipped:{}},companions:{deployed:null,shards:{}},powers:["barrage","healing"],stats:{kills:0,battles:0}}),Rn=Ln(),Z=createCampaignSave(),Q=createGatewardenAudio(()=>Z.data,name=>GW_AUDIO[name]||`audio/${name}.wav`),qn=0;function Jn(e=`light`){if(!Z.data.vibrate)return;let t=performance.now();if(t-qn<80)return;qn=t;let n=e===`heavy`?me.Heavy:e===`medium`?me.Medium:me.Light;try{m.isNativePlatform()?ge.impact({style:n}).catch(()=>{}):navigator.vibrate&&navigator.vibrate(e===`heavy`?40:e===`medium`?20:8)}catch{}}function Yn(scene,key,width,height,view,art){
   return new Promise((resolve,reject)=>{
     const image=new Image();
     image.onload=()=>{
@@ -1336,10 +1347,79 @@ const COURT_RIVALS=[
   {id:'usurper',taunt:'That throne was mine before it was yours. I have come to take it back.',name:'The Usurper',lines:['That throne was mine. It will be mine again.','You wear that crown like a borrowed cloak.','Chains suit a queen. Remember that when it is your turn.','Every court has traitors, Majesty. Count yours.']},
   {id:'succubus',taunt:'Come out and play, Majesty. I promise to be gentle… at first.',name:'The Succubus',lines:['Mmm… gold chains. You do know how to treat a lady.','Tighten them all you like. I don\'t mind.','Sleep well, Majesty. I will visit your dreams.','You can keep me. You will not keep me quiet.']}
 ];
+// The campaign uses the six Royal Court identities and the same kits as the
+// separate playtest. Ownership comes from campaign stars only.
+const ROYAL_COMPANIONS = [
+  {
+    id: 'boss', name: 'Warlord Queen', short: 'Warlord', role: 'Vanguard',
+    color: '#ffc069', unlock: 5,
+    basic: 'Sweeps her axe through up to three foes in front of the wall.',
+    passive: 'Guards deal 15% more damage while she fights.',
+    ult: 'War Cry', description: 'Raises three banners and calls a guard to each for 12 seconds.'
+  },
+  {
+    id: 'vampire', name: 'Vampire Countess', short: 'Countess', role: 'Healer',
+    color: '#ff7997', unlock: 8,
+    basic: 'Flies between targets and fires bolts of blood magic.',
+    passive: 'Every tenth kill restores 6 health to the ruler.',
+    ult: 'Feeding Frenzy', description: 'Six bats strike the enemy ranks and restore 12 health to the ruler.'
+  },
+  {
+    id: 'pirate', name: 'Pirate Queen', short: 'Pirate', role: 'Artillery',
+    color: '#ffdb78', unlock: 10,
+    basic: 'Shells packed lanes from the parapet, hitting up to three foes.',
+    passive: 'Every sixth kill earns an extra gold coin.',
+    ult: 'Broadside', description: 'Fires three heavy shells and gathers all loose coins without leaving the wall.'
+  },
+  {
+    id: 'empress', name: 'Ice Empress', short: 'Empress', role: 'Frost mage',
+    color: '#89eaff', unlock: 12,
+    basic: 'Fires ice lances that slow her target for 2 seconds.',
+    passive: 'Her lances deal 25% extra damage to chilled or frozen foes.',
+    ult: 'Frost Nova', description: 'Strikes the field with ice. Freezes troops for 4 seconds and slows bosses.'
+  },
+  {
+    id: 'usurper', name: 'The Usurper', short: 'Usurper', role: 'Duelist',
+    color: '#bca1ff', unlock: 13,
+    basic: 'Charges the strongest foe on the field and duels at close range.',
+    passive: 'Her blade deals 25% extra damage to bosses.',
+    ult: 'Coup d’État', description: 'Turns three strong troops against their allies for 6 seconds and strikes the boss.'
+  },
+  {
+    id: 'succubus', name: 'The Succubus', short: 'Succubus', role: 'Enchantress',
+    color: '#ff8bdc', unlock: 17,
+    basic: 'Hovers above the largest group and fires heartseeking bolts.',
+    passive: 'Her presence slows nearby troops within the pink aura.',
+    ult: 'Irresistible Call', description: 'Hits a cluster and charms up to five troops for 4 seconds. Bosses resist charm.'
+  }
+];
+function royalCompanionDef(id) { return ROYAL_COMPANIONS.find(d=>d.id===id)||null; }
 const courtRival=id=>COURT_RIVALS.find(r=>r.id===id)||null;
 // "The Pirate Queen", but "The Usurper" (not "The The Usurper").
 const courtTitle=r=>/^The /.test(r.name)?r.name:'The '+r.name;
 const courtWon=(save,id)=>{const i=ee.findIndex(st=>st.boss===id);return i>=0&&Number(save?.stars?.[i])>0;};
+// Victory stars already record who joined the Court, including on older profiles.
+// A missing selection always means no companion until the player deploys one.
+function royalCompanionEquipped(account){
+  const id=account?.companions?.deployed;
+  return courtRival(id)&&courtWon(account,id)?id:null;
+}
+function royalCompanionShards(account,id){
+  const n=account?.companions?.shards?.[id];
+  return courtRival(id)&&courtWon(account,id)&&Number.isSafeInteger(n)?Math.min(30,Math.max(0,n)):0;
+}
+function royalCompanionRank(account,id){
+  const n=royalCompanionShards(account,id);
+  return n>=30?3:n>=10?2:1;
+}
+function royalCompanionRecords(account){
+  const shards={};
+  for(const {id} of COURT_RIVALS){
+    const n=royalCompanionShards(account,id);
+    if(n)shards[id]=n;
+  }
+  return {deployed:royalCompanionEquipped(account),shards};
+}
 // Base tribute per captured rival, before throne upgrades.
 const COURT_TRIBUTE=.05;
 const COURT_EXCLUSIONS=PLAYTEST_UNLOCK?'Excludes Crown Trials and the Lab':'Excludes Crown Trials';
@@ -1626,7 +1706,7 @@ class MenuScene extends Phaser.Scene {
     Save.refresh();
     Sfx.setScene('menu');
     this.input.enabled=true;
-    this.hero=null;this.court=null;this.courtBadge=null;
+    this.hero=null;this.court=null;this.thronePanel=null;this.courtBadge=null;
     this.L=layout(this);
     const {H,top,bottom}=this.L;
     this.M=dashboardLayout(H,top,bottom);
@@ -1655,7 +1735,7 @@ class MenuScene extends Phaser.Scene {
       ['Mastery','Defender ranks','mastery',()=>window.__gwLegacyUI.showMastery(this)],
       ['Codex','Discover your foes','codex',()=>window.__gwLegacyUI.showVillainCodex(this)],
       ['Royal Powers','Equip two abilities','powers',()=>window.__gwLegacyUI.showAbilities(this)],
-      ['Royal Court','Your captive rivals','court',()=>this.showCourt()],
+      ['Royal Court','Deploy a companion','court',()=>this.showCourt()],
       ...(PLAYTEST_UNLOCK?[['Developer Lab','Test characters & skills','lab',()=>this.go('Game',{mode:'sandbox'})]]:[])
     ];
     tiles.forEach((t,i)=>{
@@ -1922,8 +2002,10 @@ class MenuScene extends Phaser.Scene {
       this.refreshWallet();
       const panel=this.thronePanel;
       if(shown!==courtStamp()){
-        this.closeCourt();this.showCourt({throne:!!panel});return;
+        this.closeCourt();this.showCourt({throne:!!panel&&!panel.companionId,companion:panel?.companionId});return;
       }
+      c.showDeployment?.();
+      if(panel?.companionId){panel.syncCompanions();return;}
       if(!panel||panel.gold===Save.data.gold)return;
       const focus=[...(this.keyboardControls?.entries||[])].find(([,e])=>e.button===document.activeElement)?.[0]?.name;
       this.closeThronePanel();this.showThronePanel();
@@ -2076,12 +2158,17 @@ class MenuScene extends Phaser.Scene {
       });
       const throne=this.menuCard(190,buttonY,326,buttonsH,'Royal Throne','',null,()=>this.showThronePanel(),{small:true});
       throne.setDepth(0);c.add(throne);
-      const companions=this.menuCard(540,buttonY,338,buttonsH,'Companions','',null,()=>{
-        if(this.court!==c||this.thronePanel)return;
-        // Pass only defeated rivals to the offline playtest. Its progress stays separate.
-        const won=rivals.filter(r=>r.won).map(r=>r.id).join(',');
-        window.location.assign('Companions.html?from=court#'+won);
-      },{small:true,primary:true});
+      c.showDeployment=()=>{
+        const active=royalCompanionEquipped(Save.data);
+        for(const r of rivals){
+          const deployed=active===r.id;
+          r.subText.setText(deployed?'Deployed · Rank '+royalCompanionRank(Save.data,r.id):r.stage)
+            .setColor(deployed?'#96e4ce':'#c4cbc5').setScale(1);
+          if(r.subText.width>330)r.subText.setScale(330/r.subText.width);
+        }
+      };
+      c.showDeployment();
+      const companions=this.menuCard(540,buttonY,338,buttonsH,'Companions','',null,()=>this.showCompanions(),{small:true,primary:true});
       companions.setDepth(0);c.add(companions);
       const close=this.menuCard(890,buttonY,326,buttonsH,'Back','',null,()=>this.closeCourt(),{small:true});
       close.setDepth(0);c.add(close);
@@ -2123,13 +2210,14 @@ class MenuScene extends Phaser.Scene {
       };
       if(arrivals.length){
         c.showAll=showAll;
-        if(reduced||opts.throne)showAll();
+        if(reduced||opts.throne||opts.companion)showAll();
         else{
           skip=this.menuCard(908,dais-throneH/2,244,buttonsH,'Show all','',null,showAll,{small:true,primary:true});
           c.add(skip);timer=this.time.delayedCall(350,next);
         }
       }
-      if(opts.throne)this.showThronePanel();
+      if(opts.companion)this.showCompanions(opts.companion);
+      else if(opts.throne)this.showThronePanel();
     };
     const need=[['room','throne-room'],['qt-'+(isKing?'k-':'')+qv,qtFile],...(look?[['qr-'+look,'reward-'+look]]:[]),['throne-1','throne-1'],['throne-2','throne-2'],['throne-3','throne-3'],...rivals.map(r=>[r.id,r.id]),...rivals.filter(r=>!r.won).map(r=>['rl-'+r.id,'locked/'+r.id])].filter(([k])=>!this.textures.exists('gw-court:'+k));
     // Idle sheets: 3 x 2 cells of 318 x 478; the gold binding: 4 x 2 cells of 256.
@@ -2232,6 +2320,146 @@ class MenuScene extends Phaser.Scene {
     // Stop every tween on the court's objects (several repeat forever) before they go.
     const kill=o=>{this.tweens.killTweensOf(o);o.list?.forEach(kill);};if(this.court)kill(this.court);
     this.court?.destroy();this.court=null;this.thronePanel=null;this.courtArriving=false;this.courtBadge?.setVisible(courtUnseen(Save.data)>0);}
+  // Both Court dialogs use the same modal slot. The existing controller limits
+  // touches, Tab and Escape to the mounted panel and restores focus on close.
+  showCompanions(initial){
+    const c=this.court;
+    if(!c||this.thronePanel)return;
+    Save.refresh();
+    c.showAll?.();
+    c.refreshAccount?.();
+    if(this.court!==c)return;
+    const {H}=this.L,{y,h}=this.M;
+    const p=this.thronePanel=this.add.container(0,0).setName('court:companions');
+    c.add(p);
+    p.companionId=initial||royalCompanionEquipped(Save.data)||COURT_RIVALS.find(r=>courtWon(Save.data,r.id))?.id||COURT_RIVALS[0].id;
+    p.add(this.add.rectangle(0,0,W,H,0x05090d,.96).setOrigin(0).setInteractive());
+    const bg=this.add.graphics();p.add(bg);
+    bg.fillStyle(0x14212b,.99).fillRoundedRect(36,y(459),1008,h(700),28);
+    bg.lineStyle(3,0xb79762,.85).strokeRoundedRect(36,y(459),1008,h(700),28);
+    const text=(x,cy,value,size,color,w,opts={})=>{
+      const t=this.menuText(x,y(cy),value,size,color,{...opts,depth:0});p.add(t);
+      t.fit=value=>{
+        t.setText(value).setScale(1);
+        t.setScale(Math.min(1,w/Math.max(1,t.width),opts.limit?h(opts.limit)/Math.max(1,t.height):1));
+        return t;
+      };
+      return t.fit(value);
+    };
+    const card=(x,cy,w,height,label,fn,primary=false)=>{
+      const b=this.menuCard(x,y(cy),w,h(height),label,'',null,fn,{small:true,primary});
+      b.setDepth(0);p.add(b);return b;
+    };
+    text(540,64,'Royal Companions',59,'#ecd39a',950,{bold:true,serif:true,limit:73});
+    const status=text(540,131,'',36,'#98e1cf',994,{bold:true,limit:48});
+    const slots=COURT_RIVALS.map(({id},i)=>{
+      const d=royalCompanionDef(id),idx=STAGES.findIndex(st=>st.boss===id);
+      const x=204+336*(i%3),cy=237+144*Math.floor(i/3);
+      const b=this.menuCard(x,y(cy),316,h(126),d.short,' ',null,()=>{
+        if(p.saving||this.thronePanel!==p)return;
+        p.companionId=id;p.syncCompanions();
+      },{small:true});
+      b.setDepth(0).setName('court:companion:'+id);
+      p.add(b);
+      const frame=this.add.graphics();b.add(frame);
+      const face='gw-court:face-'+id;
+      const won=courtWon(Save.data,id);
+      const icon=won?face:'gw-court:rl-'+id;
+      let left=0,room=280;
+      if(this.textures.exists(icon)){
+        const size=Math.min(94,h(96));
+        const im=this.add.image(-97,0,icon,won?3:0);
+        if(won)im.setDisplaySize(size,size);
+        else im.setScale(Math.min(size/im.width,size/im.height)).setAlpha(.82);
+        b.add(im);left=54;room=182;
+      }
+      const sub=b.list.filter(o=>o.type==='Text').at(-1);
+      for(const line of [b.label,sub])line.setPosition(left,line.y).setScale(Math.min(1,room/Math.max(1,line.width)));
+      return {id,b,idx,sub,frame,room};
+    });
+    const title=text(73,520,'',48,'#ffe5b8',934,{ox:0,bold:true,serif:true,limit:61});
+    const progress=text(73,582,'',36,'#e5d6b6',934,{ox:0,limit:52});
+    const track=this.add.graphics();p.add(track);
+    const skills=['Attack','Passive','Ultimate'].map((name,i)=>{
+      const top=675+i*160;
+      const heading=text(73,top,name,36,'#e6c37e',930,{ox:0,bold:true});
+      const body=text(73,top+70,'',36,'#dfebed',930,{ox:0,wrap:925,limit:93});
+      return {heading,body};
+    });
+    const income=text(540,1204,'Earn 5 shards per campaign win or every 5 Endless waves.',36,'#e0d6c4',994);
+    const modes=text(540,1258,'One companion per battle. Crown Trials exclude companions.',36,'#c1d1d7',994);
+    const change=async next=>{
+      if(p.saving||this.thronePanel!==p)return;
+      const previous=royalCompanionEquipped(Save.data);
+      if(previous===next||next&&!courtWon(Save.data,next))return;
+      p.saving=true;
+      status.fit('Saving deployment…');
+      let ok=false;
+      try{
+        ok=await Save.transact(account=>{
+          // A stale button must never overwrite another tab's newer choice.
+          if(royalCompanionEquipped(account)!==previous||next&&!courtWon(account,next))return false;
+          account.companions??={deployed:null,shards:{}};
+          account.companions.deployed=next;
+          return true;
+        });
+      }finally{p.saving=false;}
+      if(this.thronePanel!==p)return;
+      Save.refresh();
+      c.refreshAccount?.();
+      if(this.thronePanel!==p)return;
+      if(!ok){
+        status.fit('Could not save. Check the current selection and try again.');
+        if(this.keyboardControls?.live)this.keyboardControls.live.textContent=status.text;
+      }
+    };
+    const deploy=card(323,1365,574,122,'Deploy',()=>change(p.companionId),true);
+    const clear=card(828,1365,432,122,'No companion',()=>change(null));
+    const hint=text(323,1365,'',36,'#e9d29e',552,{bold:true});
+    const empty=text(828,1365,'No companion',36,'#9faeb4',426);
+    card(323,1506,574,116,'Practice',()=>{
+      if(this.thronePanel!==p||p.saving)return;
+      const won=COURT_RIVALS.filter(r=>courtWon(Save.data,r.id)).map(r=>r.id);
+      window.location.assign('Companions.html?from=court#'+won.join(','));
+    });
+    card(828,1506,432,116,'Close',()=>this.closeThronePanel());
+    text(540,1618,'Practice opens the playtest with its own separate save.',35,'#b6c5ca',990);
+    p.syncCompanions=()=>{
+      const a=Save.data,id=p.companionId,d=royalCompanionDef(id),active=royalCompanionEquipped(a);
+      const won=courtWon(a,id),rank=royalCompanionRank(a,id),shards=royalCompanionShards(a,id);
+      const index=slots.find(b=>b.id===id).idx;
+      status.fit(active?'Deployed · '+royalCompanionDef(active).name:'No companion deployed');
+      for(const slot of slots){
+        const selected=slot.id===id,unlocked=courtWon(a,slot.id),equipped=slot.id===active;
+        const caption=equipped?'Deployed':unlocked?'Rank '+royalCompanionRank(a,slot.id):'Stage '+(slot.idx+1);
+        slot.b.setCaption(caption);
+        if(slot.sub.width>slot.room)slot.sub.setScale(slot.room/slot.sub.width);
+        slot.sub.setColor(equipped?'#98e1cf':'#bbccd2');
+        slot.frame.clear();
+        if(selected)slot.frame.lineStyle(5,0xffd386).strokeRoundedRect(-157,-h(63),314,h(126),20);
+        this.keyboardControls?.entries?.get(slot.b)?.button.setAttribute('aria-pressed',String(selected));
+      }
+      title.fit(d.name+'  ·  '+d.role);
+      const description=won?'Rank '+rank+'   ·   '+(rank===3?'Maximum rank':shards+' / '+(rank===1?10:30)+' shards')+'   ·   +'+(rank-1)*10+'% basic attack':
+        'Defeat her in Stage '+(index+1)+' · '+STAGES[index].name;
+      progress.fit(description);
+      track.clear().fillStyle(0x08141d).fillRoundedRect(73,y(623),934,10,5);
+      if(won&&shards)track.fillStyle(0xe6c37e).fillRoundedRect(73,y(623),934*Math.min(1,shards/(rank===1?10:30)),10,5);
+      skills[2].heading.fit('Ultimate · '+d.ult+'  ·  Tap at 100%');
+      skills.forEach(({heading,body},i)=>{
+        heading.setColor(d.color);
+        body.fit([d.basic,d.passive,d.description][i]);
+      });
+      const canDeploy=won&&active!==id;
+      deploy.setVisible(canDeploy);
+      hint.setVisible(!canDeploy).fit(won?'Already deployed':'Locked · Stage '+(index+1));
+      clear.setVisible(!!active);empty.setVisible(!active);
+      this.keyboardControls?.sync?.(true);
+      if(this.keyboardControls?.live)this.keyboardControls.live.textContent=[status.text,title.text,description,
+        ...skills.map(s=>s.heading.text+'. '+s.body.text),income.text,modes.text,'Practice uses a separate save.'].join(' ');
+    };
+    p.syncCompanions();
+  }
   // Royal Throne panel: buy the three thrones in turn (each raises tribute per captive); the
   // Imperial Throne also unlocks the Emerald and Moonstone looks for the Queen.
   showThronePanel(){
@@ -3001,7 +3229,7 @@ function openingLaneX(index, rnd = Math.random) {
 // Living battlefield art and procedural secondary movement. All art is generated locally.
 const BARRAGE = Object.freeze({ start: 35, perSecond: 2.5, perKill: 8, halfWidth: 235, pulses: 3, interval: .22, damage: .95 });
 const chargeBarrage = (charge, delta) => Math.min(100, Math.max(0, charge + delta));
-const barrageTargets = (enemies, x, wallTop) => enemies.filter(e => !e.dead && e.y >= 25 && e.y <= wallTop + 28 && Math.abs(e.x - x) <= BARRAGE.halfWidth + e.def.r * .35);
+const barrageTargets = (enemies, x, wallTop) => enemies.filter(e => !e.dead && !e.royalTurn && e.y >= 25 && e.y <= wallTop + 28 && Math.abs(e.x - x) <= BARRAGE.halfWidth + e.def.r * .35);
 
 // Both the trial rehearsal and the fight sample the ruler's position before
 // advancing the wing animation on the same 60 Hz tick.
@@ -4957,7 +5185,7 @@ class DeveloperLab {
 
 // Run-local combat statistics, optional campaign objectives and backward-compatible records.
 
-const LEGACY_SOURCES = {ruler:'Ruler',archer:'Archers',guard:'Royal Guards',catapult:'Catapult',barrage:'Royal Barrage',magic:'Magic / evolutions',tower:'Archer towers',trap:'Spike traps',oil:'Boiling oil',other:'Other'};
+const LEGACY_SOURCES = {ruler:'Ruler',companion:'Royal Companion',archer:'Archers',guard:'Royal Guards',catapult:'Catapult',barrage:'Royal Barrage',magic:'Magic / evolutions',tower:'Archer towers',trap:'Spike traps',oil:'Boiling oil',other:'Other'};
 const safeCount = n => Number.isFinite(Number(n)) ? Math.max(0,Math.floor(Number(n))) : 0;
 // Preserve the order of observed outfits. Use the debut outfit only as
 // a display preview for old unlocks that lack an outfit record.
@@ -5490,6 +5718,15 @@ function showLegacyResult(scene,result){const p=legacyPanel(scene,result.win?'Vi
    p.main.append(art);}
  const summary=document.createElement('section');summary.className='result-summary'+(result.win?'':' loss');p.main.append(summary);
  if(result.win){const stars=document.createElement('div');stars.className='stars';stars.textContent='★'.repeat(result.stars||0)+'☆'.repeat(3-(result.stars||0));summary.append(stars);}
+ if(result.companion){
+   const {recruited,id,earned,total,rank,promoted}=result.companion;
+   if(recruited)legacyText(summary,royalCompanionDef(recruited).name+' joined your court. Deploy her in Royal Court → Companions.').className='earned';
+   if(id){
+     const text=royalCompanionDef(id).name+' · '+(earned?'+'+earned+' shards · ':'')+(promoted?'Promoted to rank ':'Rank ')+rank+
+       (rank===3?' · Maximum rank':' · '+total+'/'+(rank===1?10:30)+' shards');
+     const line=legacyText(summary,text);if(promoted)line.className='earned';
+   }
+ }
  if(result.record){
    const r=result.record;
    legacyText(summary,(r.improved?'New best · ':'Cleared in ')+bestClock(r.elapsed)+(r.elapsed>r.best?' · Best '+bestClock(r.best):''),true);
@@ -5531,6 +5768,7 @@ function showLegacyResult(scene,result){const p=legacyPanel(scene,result.win?'Vi
    const a=scene.entryLoadout;
    const gear=Object.entries(a.gear).flatMap(([role,slots])=>Object.values(slots||{}).filter(Boolean).map(id=>role+' '+(EQUIPMENT_BY_ID[id]?.name||id)));
    legacyHeading(p.main,'Starting loadout');
+   if(a.companion)legacyText(p.main,royalCompanionDef(a.companion.id).name+' · Rank '+a.companion.rank+' · '+scene.companion.uses+' ultimate uses',true);
    legacyText(p.main,[a.mode+' · Wave '+a.startWave,a.ruler+' · '+a.outfit,
      'Armory '+(te.filter(u=>a.armory[u.id]).map(u=>u.name+' '+a.armory[u.id]).join(', ')||'base'),
      'Equipment '+(gear.join(', ')||'none'),'Powers '+a.powers.map(id=>POWER_BY_ID[id]?.name||id).join(', ')].join(' | '),true);
@@ -5968,6 +6206,7 @@ class GameScene extends Phaser.Scene {
 
   init(data) {
     Save.refresh();
+    this.companion=null;this.companionChoice=null;this.companionEffects=null;
     this.battleId=Save.uniqueId();this.battleCampaignId=Save.data._gwCampaignId;
     this.pendingSettlement=null;this.stageStartFailed=false;
     // Never let a graphics setting, FX roll or menu reroll alter combat outcomes.
@@ -5983,6 +6222,13 @@ class GameScene extends Phaser.Scene {
     const requested = Math.floor(Number(data?.startWave)||1);
     this.startAtWave = PLAYTEST_UNLOCK && this.mode==='campaign' ? Math.max(1,Math.min(STAGES[this.stageIndex].waves,requested)) : 1;
     this.practiceRun = this.sandbox || PLAYTEST_UNLOCK && this.mode==='campaign' && (this.startAtWave>1 || this.stageIndex >= campaignOpenCount(Save.data));
+    // Snapshot once. A change of Court selection in another tab must not
+    // replace the assets, rank or reward recipient during a battle.
+    const id=royalCompanionEquipped(Save.data);
+    if(id&&!this.crownTrial&&!this.practiceRun&&!this.sandbox&&
+       (this.mode==='campaign'||this.mode==='endless')){
+      this.companionChoice={id,rank:royalCompanionRank(Save.data,id)};
+    }
   }
 
   preload() {
@@ -6016,7 +6262,8 @@ class GameScene extends Phaser.Scene {
     // Campaign opens with the portrait. Entrance strips are needed only for
     // the current Endless boss, and are released at the next break.
 
-    if(!queueBattleFiles(this,types))return;
+    const queuedBattle=queueBattleFiles(this,types);
+    if(!this.queueCompanionArt(treeTier)&&!queuedBattle)return;
     let label,screen=null;
     try{const info=this.sandbox?null:battleLoadingArt(this.mode,this.stageIndex);if(info)screen=showBattleLoading(this,info);}catch{screen=null;}
     if(!screen)try{label=this.add.text(this.scale.width/2,this.scale.height/2,'Preparing battlefield…',{fontFamily:'system-ui',fontSize:'40px',color:'#f4e1ad'}).setOrigin(.5);}catch{}
@@ -6039,6 +6286,130 @@ class GameScene extends Phaser.Scene {
     catch(error){
       this.stageStartFailed=true;this.over=true;this.input.enabled=false;
       GW_ERROR(error,true);
+    }
+  }
+
+
+  queueCompanionArt(tier){
+    this.companionSheets=[];this.companionLook=null;
+    const id=this.companionIdForRun();
+    if(!id)return 0;
+    const base=ENEMIES[id].tex+'_';
+    const available=key=>this.textures.exists(key)||this.gwFileMap.has(key);
+    // At companion scale the compact sheet already fills the painted actor.
+    // Only tier 1 has compact 24fps pages. Shared boss pages always win.
+    let look=base+tier;
+    if(!GW_MEDIA.full&&Cr[look].url.endsWith('_anim24.webp')&&!available(animTex(Cr[look])))look=base+1;
+    this.companionLook=look;
+    const a=Cr[look];
+    let queued=0;
+    // Share the existing encounter textures, including compact frame sizing,
+    // retry and release on shutdown. Do not add a rival to the enemy pool.
+    for(const f of [{key:animTex(a),url:a.url,w:a.fw,h:a.fh},
+        {key:runnerExtraTex(a,'defeat'),url:a.defeatUrl,w:a.defeatFw,h:a.defeatFh}]){
+      if(!f.url)continue;
+      this.companionSheets.push(f.key);
+      if(available(f.key))continue;
+      battleTextures.get(this.textures)?.add(f.key);
+      if(GW_MEDIA.full||GW_MEDIA.compact)queueCombatImage(this,f);
+      else{
+        const spec=compactSpec(f,true);
+        this.gwFileMap.set(f.key,f); // Retry with the original on a missing compact page.
+        this.gwCompactPending.set(f.key,{f,spec});
+        this.load.spritesheet(f.key,spec.url,{frameWidth:spec.w,frameHeight:spec.h});
+      }
+      queued++;
+    }
+    const face='gw-court:face-'+id;
+    if(!this.textures.exists(face)){
+      this.load.spritesheet(face,artSrc(`screens/codex/${id}.webp`),{frameWidth:320,frameHeight:320});
+      queued++;
+    }
+    return queued;
+  }
+
+  initCompanionArt(){
+    this.companionArt=null;
+    const q=this.companion;
+    if(!q)return;
+    const look=this.companionLook||ENEMIES[q.id].tex+'_'+this.tier;
+    const anim=animFor(this,look);
+    const body=this.add.image(q.x,q.y,anim?animTex(anim):look,anim?.walk[0]??'__BASE')
+      .setDepth(39.2).setName('companion:'+q.id);
+    this.companionArt={look,body,marks:this.add.graphics().setDepth(39.1),guards:[],stride:0};
+    this.renderCompanion(0);
+  }
+
+  // The companion has an independent pose and recovery clock, even when the
+  // opposing boss uses the same sheet. All positions are native arena units.
+  renderCompanion(dt){
+    const v=this.companionArt,q=this.companion;
+    if(!v||!q)return;
+    const {body:s,marks:g}=v,a=animFor(this,v.look);
+    const frame=(frames,p)=>frames[clamp(Math.floor(p*frames.length),0,frames.length-1)];
+    const airborne=q.id==='vampire'||q.id==='succubus';
+    const fallen=q.down>0,age=fallen?20-q.down:0;
+    const alpha=fallen?clamp((1.4-age)/.32,0,1):1;
+    const hurt=!fallen&&q.hurtT>0;
+    const lift=airborne&&!fallen?22+(this.reducedEffects?0:7*Math.sin(this.t*3.8)):0;
+    g.clear();
+    s.setVisible(alpha>0);
+    if(alpha>0){
+      if(a){
+        const clips=a.bossClips;
+        let key=animTex(a),f=a.walk[0],oy=a.oy;
+        if(fallen){
+          if(a.warlord){
+            const fall=runnerExtraTex(a,'defeat');
+            if(age>=.24&&fall&&this.textures.exists(fall)){
+              key=fall;oy=a.fallGround/a.defeatFh;f=clamp(Math.floor((age-.24)*15),0,11);
+            }else f=frame(a.hit,age/.42);
+          }else f=frame(a.defeat,age/.85);
+        }else if(hurt){
+          f=frame(a.hit||clips.hit.frames,1-q.hurtT/.35);
+        }else if(q.ultT>0){
+          const cast=a.warlord?a.rage:q.id==='usurper'?clips.a.frames:
+            q.id==='empress'?clips.b.frames:clips.c.frames;
+          f=frame(cast,1-q.ultT);
+        }else if(q.attackT>0){
+          const strike=a.warlord?a.sweep:q.id==='usurper'?clips.d.frames:
+            q.id==='succubus'?clips.a.frames:clips.b.frames;
+          f=frame(strike,1-q.attackT/.6);
+        }else if(q.moving){
+          v.stride=(v.stride+dt*1.15)%1;
+          f=frame(a.walk,v.stride);
+        }
+        if(s.texture.key!==key)s.setTexture(key,f);
+        else if(Number(s.frame.name)!==f)s.setFrame(f);
+        s.setOrigin(a.ox,oy);
+      }else s.setOrigin(.5,.935);
+      s.setScale(.53).setFlipX(q.face<0).setAlpha(alpha).setPosition(q.x,q.y-lift);
+      if(hurt&&!this.reducedEffects)s.setTint(0xffc4b6);else s.clearTint();
+      // Mint ground seal and gold crown distinguish allies from hostile twins.
+      const x=q.x,y=q.y;
+      g.fillStyle(0x071b22,.55*alpha).fillEllipse(x,y,146,36);
+      g.lineStyle(4,0x80f0cf,alpha).strokeEllipse(x,y,146,36);
+      if(!fallen){
+        g.fillStyle(0xffd584,1).fillTriangle(x-12,y+21,x+12,y+21,x,y+3)
+          .fillTriangle(x-12,y+21,x-17,y+7,x,y+21)
+          .fillTriangle(x+12,y+21,x+17,y+7,x,y+21);
+      }
+    }
+    // War Cry's guards share a small pool and never occupy a permanent post.
+    const guards=q.guards||[],sheet=animFor(this,'royal_guard');
+    for(let i=0;i<Math.max(guards.length,v.guards.length);i++){
+      const guard=guards[i];
+      if(!guard){v.guards[i].setVisible(false);continue;}
+      const key=sheet?animTex(sheet):'royal_guard_icon';
+      const f=!sheet?'__BASE':guard.attackT>0?frame(sheet.attack,1-guard.attackT/.6):
+        frame(sheet.idle,(this.t*1.25+i/3)%1);
+      const p=v.guards[i]??=this.add.image(guard.x,guard.y,key,f).setDepth(39);
+      if(p.texture.key!==key)p.setTexture(key,f);
+      else if(p.frame.name!==f)p.setFrame(f);
+      p.setPosition(guard.x,guard.y).setVisible(true).setFlipX(guard.x>W/2);
+      if(sheet)p.setOrigin(sheet.ox,sheet.oy).setScale(.68);
+      else p.setOrigin(.5,.9).setDisplaySize(94,115);
+      g.lineStyle(3,0x80f0cf,.95).strokeEllipse(guard.x,guard.y,90,22);
     }
   }
 
@@ -6113,7 +6484,7 @@ class GameScene extends Phaser.Scene {
     this.fieldStage = this.sandbox ? this.labConfig.battlefield : this.endless ? 4 : this.stageIndex;
     this.fieldArt = livingField(this, W, L.H, L.wallTop, this.fieldStage);
     this.wallArt = livingWall(this, W, this.wallTop);
-    this.wallConditionText=null;this.powerButtons=[];this.commandButtons=null;
+    this.wallConditionText=null;this.powerButtons=[];this.commandButtons=null;this.companionHud=null;
     this.makeAtmosphere();
 
     // run state
@@ -6256,6 +6627,7 @@ class GameScene extends Phaser.Scene {
     CATAPULT_POS.y = this.wallTop + 205;
 
     this.makeFx();
+    this.startRoyalCompanion();
     this.makeHud();
     this.setupInput();
 
@@ -6576,7 +6948,7 @@ class GameScene extends Phaser.Scene {
     this.castleSiege.sync(shown,this.t||0,this.reducedEffects);
     // Expose the gate on defeat, or when deliberately inspecting a damage state in the lab.
     const reveal=actual===4||this.sandbox&&this.labCastleDamagePreview!=null;
-    if(this.siegeReveal!==reveal){this.siegeReveal=reveal;for(const b of this.powerButtons||[])b.c.setVisible(!reveal);for(const b of Object.values(this.commandButtons||{}))b.setVisible(!reveal);}
+    if(this.siegeReveal!==reveal){this.siegeReveal=reveal;this.companionHud?.c.setVisible(!reveal);for(const b of this.powerButtons||[])b.c.setVisible(!reveal);for(const b of Object.values(this.commandButtons||{}))b.setVisible(!reveal);}
 
     const condition=CASTLE_CONDITIONS[actual];
     if(this.wallConditionText && this.wallConditionText.text!==`CASTLE · ${condition.name.toUpperCase()}`){
@@ -7377,11 +7749,17 @@ class GameScene extends Phaser.Scene {
       equipped.className=all?'':'primary';catalog.className=all?'primary':'';
       group.replaceChildren();
       legacyText(group,'Descriptions show the first rank. Active ranks appear beside each name.',true);
+      if(this.companion){
+        const d=royalCompanionDef(this.companion.id);
+        legacyHeading(group,d.name+' · Rank '+this.companion.rank);
+        legacyText(group,d.basic+' '+d.passive);
+        legacyText(group,d.ult+' · '+d.description+' Tap her charged portrait or press 3. A fallen companion returns after 20 seconds of combat.',true);
+      }
       if(this.queuedRank)legacyText(group,this.queuedRankText()+' · Next ordinary level. Cancel in Pause.');
       if(this.crownTrial){
         legacyHeading(group,'Disabled for this Trial');
         const ranks=te.filter(card=>Save.level(card.id)).map(card=>card.name+' '+Save.level(card.id));
-        legacyText(group,'Saved Armory ranks · '+(ranks.join(', ')||'None')+'. Equipment and mastery bonuses are off.',true);
+        legacyText(group,'Saved Armory ranks · '+(ranks.join(', ')||'None')+'. Equipment, mastery bonuses and companions are off.',true);
         legacyHeading(group,'Trial loadout');
         legacyText(group,this.entryLoadout.powers.map(id=>POWER_BY_ID[id].name).join(' and ')+' · Base Armory');
       }
@@ -7502,23 +7880,88 @@ class GameScene extends Phaser.Scene {
     }
   }
 
-  // Two independent combat buttons. Retain the original Barrage charge and cast path.
+  // Only a deployed queen uses the space between the two ruler powers.
+  // The same checks govern a thumb press, the keyboard mirror and shortcut 3.
+  companionInputReady(){
+    const q=this.companion,c=this.companionHud?.c;
+    return !!(q&&c&&q.hp>0&&!q.down&&q.charge>=100&&this.waveActive&&
+      !this.over&&!this.paused&&!this.modal&&!this.tutorial&&!this.siegeReveal&&
+      !this.commandAim&&!this.powerState?.aiming&&gwActiveControl(this,c));
+  }
+
+  activateCompanionHud(){
+    if(!this.companionInputReady()||!this.castCompanion())return false;
+    this.updateCompanionHud(true);
+    return true;
+  }
+
+  makeCompanionHud(y){
+    const q=this.companion,d=royalCompanionDef(q.id);
+    const c=this.add.container(W/2,y).setDepth(74).setName('battle:companion');
+    const base=this.add.graphics().fillStyle(ROYAL_UI.bg,.97).fillRoundedRect(-102,-58,204,116,18);
+    const key='gw-court:face-'+q.id;
+    const portrait=this.textures.exists(key)?
+      this.add.image(-48,-8,key,3).setDisplaySize(82,82):
+      royalText(this,-48,-8,d.short,30,ROYAL_UI.cream,{bold:true,maxWidth:84});
+    const g=this.add.graphics(),status=royalText(this,48,-8,'',33,ROYAL_UI.cream,{bold:true});
+    c.add([base,portrait,g,status]);
+    c.setSize(204,116).setInteractive({useHandCursor:true}).setVisible(!this.siegeReveal);
+    const b=this.companionHud={c,portrait,g,status,color:parseInt(d.color.slice(1),16),key:'',label:d.ult,ready:false};
+    bindGameButton(this,c,()=>b.label,()=>this.activateCompanionHud(),()=>this.companionInputReady(),false);
+    this.keyboardControls?.entries.get(c)?.button.setAttribute('aria-keyshortcuts','3');
+  }
+
+  updateCompanionHud(force=false){
+    const b=this.companionHud,q=this.companion;
+    if(!b||!q)return;
+    const ready=this.companionInputReady(),down=Math.ceil(q.down||0);
+    const charge=clamp(Math.floor(q.charge),0,100);
+    const hp=down?0:Math.ceil(q.hp),key=[ready,charge,hp,q.maxHp,down].join(':');
+    if(!force&&key===b.key)return;
+    b.key=key;
+    const d=royalCompanionDef(q.id),g=b.g;
+    const status=down?down+'s':ready?'GO':charge===100?'—':charge+'%';
+    const detail=down?'Returns in '+down+' seconds':ready?'Ready · 3':charge+'% charged';
+    b.label=d.name+' · Rank '+q.rank+' · '+hp+' of '+q.maxHp+' health · '+d.ult+' · '+detail;
+    if(ready&&!b.ready&&this.keyboardControls?.live)this.keyboardControls.live.textContent=d.ult+' ready. Press 3.';
+    b.ready=ready;
+    b.portrait.setAlpha(down ? .35 : 1);
+    b.status.setText(status).setColor(ready?'#14232d':down?'#ffbeae':'#fff2dd').setScale(1);
+    if(b.status.width>68)b.status.setScale(68/b.status.width);
+    g.clear();
+    g.lineStyle(ready?5:2,ready?b.color:0x798498,1).strokeRoundedRect(-102,-58,204,116,18);
+    g.fillStyle(ready?b.color:0x09151f).fillCircle(48,-8,40);
+    g.lineStyle(6,0x435160,1).strokeCircle(48,-8,40);
+    if(!down&&charge){
+      g.lineStyle(6,b.color,1).beginPath();
+      g.arc(48,-8,40,-Math.PI/2,-Math.PI/2+charge*Math.PI/50);
+      g.strokePath();
+    }
+    const fraction=clamp(hp/q.maxHp,0,1);
+    g.fillStyle(0x09151f).fillRoundedRect(-89,39,178,10,5);
+    if(fraction)g.fillStyle(fraction<=.3?0xff8873:0x81dec0).fillRoundedRect(-89,39,178*fraction,10,Math.min(5,89*fraction));
+  }
+
+  // Keep the original insets and button heights. A 204px portrait fits with 16px gutters.
   makeBarrageButton() {
     for(const b of this.powerButtons||[])b.c.destroy(true);
     this.powerButtons=[];this.barrageBtn=null;this.barrageBtnG=null;
-    const y=this.H-this.L.bottom-235;
+    this.companionHud?.c.destroy(true);
+    this.companionHud=null;
+    const y=this.H-this.L.bottom-235,width=this.companion?384:488,half=width/2;
     this.powerState.equipped.forEach((id,i)=>{
-      const d=POWER_BY_ID[id],c=this.add.container(282+i*516,y).setDepth(74).setName('battle:'+id);
+      if(i===1&&this.companion)this.makeCompanionHud(y);
+      const d=POWER_BY_ID[id],c=this.add.container(i?W-38-half:38+half,y).setDepth(74).setName('battle:'+id);
       // The power's painting fills the button (a band across the ruler's face and the power's symbol,
       // with rounded corners); the name sits in a dark strip along the bottom and the status in a pill
       // at the top right, clear of the face.
-      const pic=this.powerButtonArt(id),art=pic?this.add.image(0,0,pic):null;
-      const g=this.add.graphics(),label=royalText(this,0,pic?23:-23,d.name.toUpperCase(),35,'#f6e8bd',{bold:true,serif:true,maxWidth:445});
-      const status=royalText(this,pic?218:0,pic?-28:19,'',35,ROYAL_UI.muted,{bold:true,maxWidth:445});
+      const pic=this.powerButtonArt(id,width),art=pic?this.add.image(0,0,pic):null;
+      const g=this.add.graphics(),label=royalText(this,0,pic?23:-23,d.name.toUpperCase(),35,'#f6e8bd',{bold:true,serif:true,maxWidth:width-43});
+      const status=royalText(this,pic?half-26:0,pic?-28:19,'',35,ROYAL_UI.muted,{bold:true,maxWidth:width-43});
       if(pic)status.setOrigin(1,.5);
       const strip=pic?this.add.graphics():null;
-      if(strip){strip.fillStyle(0x07111a,.85).fillRoundedRect(-244,0,488,58,{tl:0,tr:0,bl:18,br:18});}
-      c.add([art,strip,g,label,status].filter(Boolean));c.setSize(488,116).setInteractive({useHandCursor:true});
+      if(strip){strip.fillStyle(0x07111a,.85).fillRoundedRect(-half,0,width,58,{tl:0,tr:0,bl:18,br:18});}
+      c.add([art,strip,g,label,status].filter(Boolean));c.setSize(width,116).setInteractive({useHandCursor:true});
       gwPress(this,c,()=>this.castPower(id),()=>!this.modal&&!this.over&&!this.paused);
       addKeyboardControl(this,c,()=>d.name+' · '+status.text,()=>this.castPower(id),(()=>this.waveActive&&!this.paused&&!this.over&&(id==='barrage'?this.barrageCharge>=100&&!this.barrage:powerReady(this.powerState,id))));
       this.powerButtons.push({id,c,g,label,status,art,key:''});c.setVisible(!this.siegeReveal);
@@ -7527,23 +7970,25 @@ class GameScene extends Phaser.Scene {
     this.updateBarrageButton(true);
   }
 
-  // Button-sized copy of the ruler's painting for a power: a 488x116 band across the picture,
+  // Button-sized copy of the ruler's painting for a power: a 116px-high band across the picture,
   // with rounded corners. Returns the texture key, or null if the painting isn't loaded.
-  powerButtonArt(id) {
-    const src='gw-power:'+rulerArtId(Rn.ruler)+'_'+id,key='gw-power-button:'+rulerArtId(Rn.ruler)+'_'+id;
+  powerButtonArt(id,width=488) {
+    const src='gw-power:'+rulerArtId(Rn.ruler)+'_'+id,key='gw-power-button:'+rulerArtId(Rn.ruler)+'_'+id+(width===488?'':'-compact');
     if(this.textures.exists(key))return key;
     if(!this.textures.exists(src))return null;
-    const img=this.textures.get(src).getSourceImage(),tex=this.textures.createCanvas(key,488,116);
+    const img=this.textures.get(src).getSourceImage(),tex=this.textures.createCanvas(key,width,116);
     if(!tex)return null;
-    const ctx=tex.getContext(),bandH=img.width*116/488,top=Math.max(0,Math.min(img.height-bandH,img.height*.33-bandH/2));
-    ctx.save();ctx.beginPath();ctx.roundRect?ctx.roundRect(0,0,488,116,18):ctx.rect(0,0,488,116);ctx.clip();
-    ctx.fillStyle='#14232d';ctx.fillRect(0,0,488,116);
-    ctx.drawImage(img,0,top,img.width,bandH,0,0,488,116);ctx.restore();tex.refresh();
+    const ctx=tex.getContext(),bandH=img.width*116/width,top=Math.max(0,Math.min(img.height-bandH,img.height*.33-bandH/2));
+    ctx.save();ctx.beginPath();ctx.roundRect?ctx.roundRect(0,0,width,116,18):ctx.rect(0,0,width,116);ctx.clip();
+    ctx.fillStyle='#14232d';ctx.fillRect(0,0,width,116);
+    ctx.drawImage(img,0,top,img.width,bandH,0,0,width,116);ctx.restore();tex.refresh();
     return key;
   }
 
   updateBarrageButton(force=false) {
+    this.updateCompanionHud(force);
     for(const b of this.powerButtons||[]){
+      const width=b.c?.width??488,half=width/2;
       const d=POWER_BY_ID[b.id],isBarrage=b.id==='barrage',p=this.powerState;
       const cd=p.cooldowns[b.id]||0,active=p.effects[b.id]||0;
       const n=isBarrage?Math.max(0,Math.min(100,Math.floor(this.barrageCharge))):Math.max(0,Math.min(100,Math.floor(100*(1-cd/d.cooldown))));
@@ -7554,24 +7999,24 @@ class GameScene extends Phaser.Scene {
       const g=b.g,lit=ready||aiming||active>0;g.clear();
       if(b.art){
         // A real overlay works identically on Canvas and WebGL.
-        if(!lit)g.fillStyle(0x07121e,.59).fillRoundedRect(-244,-58,488,116,18);
+        if(!lit)g.fillStyle(0x07121e,.59).fillRoundedRect(-half,-58,width,116,18);
         b.status.setText(status).setColor(ready?'#14232d':'#fff8e8').setScale(1);
-        const space=ready?378:414;
+        const space=width-(ready?110:74);
         if(b.status.width>space)b.status.setScale(space/b.status.width);
-        const pw=b.status.width*b.status.scaleX+(ready?72:33),left=234-pw;
+        const pw=b.status.width*b.status.scaleX+(ready?72:33),left=half-10-pw;
         g.fillStyle(ready?0xffe099:0x07111a,.96).fillRoundedRect(left,-51,pw,46,21);
         if(ready)g.lineStyle(7,0x10432c,1).lineBetween(left+15,-28,left+25,-17).lineBetween(left+25,-17,left+43,-38);
-        g.fillStyle(0x09151f).fillRoundedRect(-219,43,438,9,4);
-        if(n>0)g.fillStyle(d.color,1).fillRoundedRect(-219,43,438*n/100,9,Math.min(4,219*n/100));
-        g.lineStyle(ready||aiming?5:2,ready||aiming?d.color:0x72818a,ready||aiming?1:.8).strokeRoundedRect(-244,-58,488,116,18);
+        g.fillStyle(0x09151f).fillRoundedRect(25-half,43,(width-50),9,4);
+        if(n>0)g.fillStyle(d.color,1).fillRoundedRect(25-half,43,(width-50)*n/100,9,Math.min(4,(half-25)*n/100));
+        g.lineStyle(ready||aiming?5:2,ready||aiming?d.color:0x72818a,ready||aiming?1:.8).strokeRoundedRect(-half,-58,width,116,18);
         continue;
       }
-      g.fillStyle(ready?0x51452c:ROYAL_UI.bg,.96).fillRoundedRect(-244,-58,488,116,18);
-      g.lineStyle(ready||aiming?4:2,ready||aiming?d.color:0x72818a,ready||aiming?1:.7).strokeRoundedRect(-244,-58,488,116,18);
-      g.fillStyle(0x09151f).fillRoundedRect(-224,41,448,7,3.5);
-      if(n>0)g.fillStyle(d.color,1).fillRoundedRect(-224,41,448*n/100,7,Math.min(3.5,224*n/100));
+      g.fillStyle(ready?0x51452c:ROYAL_UI.bg,.96).fillRoundedRect(-half,-58,width,116,18);
+      g.lineStyle(ready||aiming?4:2,ready||aiming?d.color:0x72818a,ready||aiming?1:.7).strokeRoundedRect(-half,-58,width,116,18);
+      g.fillStyle(0x09151f).fillRoundedRect(20-half,41,(width-40),7,3.5);
+      if(n>0)g.fillStyle(d.color,1).fillRoundedRect(20-half,41,(width-40)*n/100,7,Math.min(3.5,(half-20)*n/100));
       b.status.setText(status).setColor(lit?'#fff0c9':ROYAL_UI.muted).setScale(1);
-      if(b.status.width>440)b.status.setScale(440/b.status.width);
+      if(b.status.width>width-48)b.status.setScale((width-48)/b.status.width);
     }
   }
 
@@ -7604,7 +8049,7 @@ class GameScene extends Phaser.Scene {
   // Use the projected playfield edge for deliberate targeting. Spawning
   // enemies can already have a positive world y while hidden by a HUD strip.
   visibleTarget(e){
-    if(!e||e.dead||e.s?.visible===false||!this.enemies.includes(e))return false;
+    if(!e||e.dead||e.royalTurn||e.s?.visible===false||!this.enemies.includes(e))return false;
     const edge=this.enemies.some(a=>!a.dead&&a.def.boss)?260:159;
     const y=this.fieldY(e.y);
     if(y<=this.L.top+edge)return false;
@@ -7614,7 +8059,7 @@ class GameScene extends Phaser.Scene {
       Math.abs(y-b.y)<=b.height*Math.abs(b.scaleY??1)/2;
     if(covers(this.marketBtn)||covers(this.upgradeBtn))return false;
     if(y>=this.H-this.L.bottom-420){
-      if(Object.values(this.commandButtons||{}).some(covers)||this.powerButtons?.some(b=>covers(b.c)))return false;
+      if(Object.values(this.commandButtons||{}).some(covers)||this.powerButtons?.some(b=>covers(b.c))||covers(this.companionHud?.c))return false;
     }
     return true;
   }
@@ -7728,7 +8173,7 @@ class GameScene extends Phaser.Scene {
   // A HUD button can briefly cover a moving target. Recheck visibility
   // when acquiring a lock, but keep a confirmed order while the foe is live.
   focusRetained(e){
-    return !!e&&!e.dead&&e.s?.visible!==false&&this.enemies.includes(e)&&!this.onBattlement(e);
+    return !!e&&!e.dead&&!e.royalTurn&&e.s?.visible!==false&&this.enemies.includes(e)&&!this.onBattlement(e);
   }
 
   archerDanger(a){
@@ -7940,7 +8385,7 @@ class GameScene extends Phaser.Scene {
       return {btn,name,get,caption,key};
     });
     const hints=document.createElement('dl');
-    for(const [label,key] of [['Move','A / D'],['Choose target','↑ / ↓'],['Confirm','F'],['Powers','1 / 2'],['Select gold','G'],['Recall','R'],['Pause','Esc']]){
+    for(const [label,key] of [['Move','A / D'],['Choose target','↑ / ↓'],['Confirm','F'],['Powers',this.companion?'1 / 2 / 3':'1 / 2'],['Select gold','G'],['Recall','R'],['Pause','Esc']]){
       const dt=document.createElement('dt'),dd=document.createElement('dd');
       dt.textContent=label;dd.textContent=key;hints.append(dt,dd);
     }
@@ -7995,6 +8440,7 @@ class GameScene extends Phaser.Scene {
     for(const [slot,code] of ['ONE','TWO'].entries()){
       bind(code,()=>this.castPower(this.powerState.equipped[slot]));
     }
+    bind('THREE',()=>this.activateCompanionHud());
     bind('R',()=>this.recallRuler());
     bind('G',()=>{
       if(this.paused||this.over||this.modal||this.tutorial||!this.fieldCoins.length)return;
@@ -8337,6 +8783,7 @@ class GameScene extends Phaser.Scene {
         this.updatePhysician(dt);
         this.clearDefenderHitLean();
         this.updateHero(dt);
+        if(this.companion)this.stepRoyalCompanion(dt);
         this.updateRoyalGuards(dt);
         this.updateAllies(dt);
         this.updateCatapult(dt);
@@ -8380,6 +8827,7 @@ class GameScene extends Phaser.Scene {
       this.drawSirenArt();
       this.drawWarlordArt();
       this.drawPowerArt();
+      if(this.companion){this.renderCompanion(dt);this.drawCompanionEffects();}
     }
     if(!this.paused||this.over)this.updateDefenderFalls(dt);
     if(wasRunning||this.over)this.drawConditionArt();
@@ -8606,7 +9054,7 @@ class GameScene extends Phaser.Scene {
     if(this.markPending&&this.spawnClock>=3.1){
       this.markPending=false;
       let lead=null;
-      for(const e of this.enemies)if(!e.dead&&!e.airborne&&(!lead||e.y>lead.y))lead=e;
+      for(const e of this.enemies)if(!e.dead&&!e.royalTurn&&!e.airborne&&(!lead||e.y>lead.y))lead=e;
       const lane=lead?.x??this.spawnList.find(o=>Number.isFinite(o.x))?.x??(this.wave%2?360:720);
       const duration=this.stageIndex<5?6:this.stageIndex<10?5:4.25;
       this.siegeMark={x:clamp(lane,218,W-218),age:0,duration,left:duration,hold:.4,radius:96};
@@ -8850,7 +9298,7 @@ class GameScene extends Phaser.Scene {
     }
     let best = null, by = -Infinity, lockedScore = -Infinity;
     for (const e of this.enemies) {
-      if (e.dead || e.airborne || this.onBattlement(e) || !this.hasEnteredField(e)) continue;
+      if (e.dead || e.royalTurn || e.airborne || this.onBattlement(e) || !this.hasEnteredField(e)) continue;
       const dy = this.heroBaseY - (e.y - e.def.hitY);
       if (dy <= 0 || !bodyOverlapsLane(e, lane)) continue;
       // what's right in front of you first; Sirens and Seductresses get extra priority
@@ -8867,10 +9315,12 @@ class GameScene extends Phaser.Scene {
 
   movementSlow(e) {
     const chill = e.slowT > 0 ? e.slowMul : 1;
+    const q=this.companion;
+    const aura=q?.id==='succubus'&&!q.down&&!e.def.boss&&!this.onBattlement(e)&&Math.hypot(e.x-q.x,e.y-q.y)<=220;
     const storm = this.powerActive('frostStorm') && !this.onBattlement(e) && e.state !== 'climb';
     const winter = this.cardLv?.lgWinter ? (e.def.boss ? .85 : .7) : 1;
     const caught = e.trapT > 0 ? (e.def.boss ? .5 : .08) : 1;   // held by a spike trap
-    return Math.min(chill, storm ? .5 : 1, winter, caught);
+    return Math.min(chill, storm ? .5 : 1, winter, caught, aura ? .5 : 1);
   }
 
   aimAt(sx, sy, e, lane) {
@@ -9013,7 +9463,7 @@ class GameScene extends Phaser.Scene {
       const left=Math.min(px,a.x),right=Math.max(px,a.x),top=Math.min(py,a.y),bottom=Math.max(py,a.y);
       let hits=null;
       for (const e of this.enemies) {
-        if (e.dead || e.airborne || !this.hasEnteredField(e) || a.hit.has(e) || (a.lane && !bodyOverlapsLane(e, a.lane))) continue;
+        if (e.dead || e.royalTurn || e.airborne || !this.hasEnteredField(e) || a.hit.has(e) || (a.lane && !bodyOverlapsLane(e, a.lane))) continue;
         if(a.manualTarget ? e!==a.manualTarget || !this.onBattlement(e) : this.onBattlement(e)) continue;
         const cy=e.y-e.def.hitY,r=e.def.r+8;
         if(e.x+r<left||e.x-r>right||cy+r<top||cy-r>bottom){if(this.perf)this.perf.collisionRejected++;continue;}
@@ -9105,6 +9555,7 @@ class GameScene extends Phaser.Scene {
         if(e.dead)continue;
       }
       if (e.burnT<=0)e.burnSource=null;
+      if(e.companionFrozen>0)e.companionFrozen=Math.max(0,e.companionFrozen-dt);
       if (e.slowT > 0) e.slowT -= dt;
       if (e.frozenHitT > 0) e.frozenHitT = Math.max(0,e.frozenHitT-dt);
       if (e.freezeRecovery > 0) e.freezeRecovery = Math.max(0,e.freezeRecovery-dt);
@@ -9113,11 +9564,22 @@ class GameScene extends Phaser.Scene {
       if (e.flash > 0) e.flash -= dt;
       if (e.flashCd > 0) e.flashCd -= dt;
 
+      if(e.royalTurn){
+        this.updateTurnedEnemy(e,dt);
+        if(e.royalTurn)continue;
+      }
       const phaseReady=e.def.boss&&!counterPaused(e)&&(!e.challenge||e.challenge.started||e.challenge.done);
       if(phaseReady)this.beginBossPhase(e);
       if(e.challenge&&!e.challenge.done)this.updateBossChallenge(e,dt);
       if(this.over)return;
-      if(e.evoStagger>0){e.evoStagger=Math.max(0,e.evoStagger-dt);this.animateEnemy(e,0,e.bossLockT>0?0:dt);continue;}
+      if(e.evoStagger>0){
+        e.evoStagger=Math.max(0,e.evoStagger-dt);
+        this.animateEnemy(e,0,e.bossLockT>0?0:dt);
+        if(e.companionFrozen>0){
+          if(e.rig)e.rig.tint(0x9fd8ff,false);else e.s.setTint(0x9fd8ff);
+        }
+        continue;
+      }
       if(e.bossLockT>0){
         // Sample cell zero immediately. Freeze the remaining cooldown at
         // zero if the attack came due on this tick, then release it once.
@@ -9135,7 +9597,7 @@ class GameScene extends Phaser.Scene {
         // Shield shattering and critical staggers briefly interrupt locomotion / wall attacks.
       } else if (e.state === 'walk') {
         // A protected caster stays behind its living shield bearer, rather than outrunning it.
-        const leader=e.escort && this.enemies.find(o=>!o.dead && o.type==='brute' && o.formation===e.formation && o.state==='walk' && o.y>=e.y-10);
+        const leader=e.escort && this.enemies.find(o=>!o.dead && !o.royalTurn && o.type==='brute' && o.formation===e.formation && o.state==='walk' && o.y>=e.y-10);
         const step=e.speed*slow*dt;
         e.y += leader ? Math.min(step,Math.max(0,leader.y-e.y-88)) : step;
         this.barricadeBlock(e, dt * slow);
@@ -9555,7 +10017,7 @@ class GameScene extends Phaser.Scene {
   // Siren: only an active song slows bows. All phase clocks advance on simulation time.
   initSiren(e) { e.siren={phase:'walk',elapsed:0,hitT:0,pulseIndex:-1}; }
 
-  sirenSinging(e) { return !e.dead && e.state==='shoot' && e.siren?.phase==='sing'; }
+  sirenSinging(e) { return !e.dead && !e.royalTurn && !(e.companionFrozen>0) && e.state==='shoot' && e.siren?.phase==='sing'; }
 
   refreshSongSlow() {
     const n=(this.enemies||[]).filter(e=>this.sirenSinging(e)).length;
@@ -10710,6 +11172,9 @@ class GameScene extends Phaser.Scene {
           const pos=this.defenderAim(actor), distance=Math.abs(pos.x-x);
           if(distance<=52 && distance<nearest && Math.abs(pos.y-landing)<=90) { target=actor; nearest=distance; }
         }
+        if(!target&&this.companion&&!this.companion.down&&Math.abs(this.companion.x-x)<=52&&Math.abs(this.companion.y-landing)<180){
+          this.hurtCompanion(Math.min(16,e.dmg));return;
+        }
         if(target&&!this.tryGuardIntercept(target))this.hurtDefender(target,Math.min(16,e.dmg),{sourceX:x,kind:'arrow'});
         else this.fxBurst(this.fxPuff,2,x,landing);
       }
@@ -10790,6 +11255,7 @@ class GameScene extends Phaser.Scene {
   // Return actual HP and shield damage so feedback can distinguish misses.
   damage(e, amount, o = {}) {
     if (e.dead || this.over) return 0;
+    if (e.royalTurn&&!o.burn) return 0;
     if (e.airborne && !o.burn) return 0;          // the Succubus is out of reach mid-swoop
     let d = amount, shieldDamage=0;
     if (!o.burn && !o.blast) d = d - e.armor;
@@ -10873,6 +11339,7 @@ class GameScene extends Phaser.Scene {
       if(this.legacy)this.legacy.summonsDefeated=(this.legacy.summonsDefeated||0)+1;
     }else{
       this.kills++;
+      if(this.companion)this.companionKill();
       if(this.legacy)legacyFoe(this.legacy,e.type,'kills');
       this.barrageCharge=chargeBarrage(this.barrageCharge??0,BARRAGE.perKill*(1+(this.equipmentBuffs?.ruler.charge??0)));
     }
@@ -11134,7 +11601,7 @@ class GameScene extends Phaser.Scene {
     if (o.hitT <= 1e-8) {
       let hit = 0,contact=null,strongest=0;
       for (const e of this.enemies) {
-        if (e.dead || e.airborne || !e.def.dps || this.onBattlement(e) || e.state === 'climb') continue;
+        if (e.dead || e.royalTurn || e.airborne || !e.def.dps || this.onBattlement(e) || e.state === 'climb') continue;
         if (Math.abs(e.x - h.x) <= 85 && Math.abs(e.y - h.y) <= 70) {
           const amount=Math.min(14,e.dmg*.5);hit+=amount;
           if(amount>strongest){strongest=amount;contact=e.type;}
@@ -11234,7 +11701,7 @@ class GameScene extends Phaser.Scene {
   // Evolutions use the same field hit coordinates as ordinary projectiles. Secondary
   // bursts never target wall infiltrators and cannot recursively trigger themselves.
   evolutionTargets(x,y,r) {
-    return this.enemies.filter(e=>!e.dead&&!e.airborne&&!this.onBattlement(e)&&this.hasEnteredField(e)&&Math.hypot(e.x-x,e.y-e.def.hitY-y)<=r+e.def.r*.5);
+    return this.enemies.filter(e=>!e.dead&&!e.royalTurn&&!e.airborne&&!this.onBattlement(e)&&this.hasEnteredField(e)&&Math.hypot(e.x-x,e.y-e.def.hitY-y)<=r+e.def.r*.5);
   }
 
   glacialBurst(origin,damage) {
@@ -11247,7 +11714,7 @@ class GameScene extends Phaser.Scene {
 
   // Overlapping burns keep the stronger rate and source until the later expiry.
   applyBurn(e,dps,seconds,source) {
-    if(e.dead||e.airborne)return;
+    if(e.dead||e.royalTurn||e.airborne)return;
     if(!(e.burnT>0)||dps>=(e.burnDps||0)){e.burnDps=dps;e.burnSource=source;e.burnSourcePower=dps;}
     e.burnT=Math.max(e.burnT||0,seconds);
   }
@@ -11348,6 +11815,336 @@ class GameScene extends Phaser.Scene {
     g.s.setFrame(f).setFlipX(g.face<0).setPosition(g.x,g.baseY);
   }
 
+  // One Court deployment per battle. Companions and summoned guards occupy
+  // neither army slots nor objective posts. All their timers use the fixed step.
+  companionIdForRun(){return this.companionChoice?.id||null;}
+
+  startRoyalCompanion(){
+    const id=this.companionIdForRun();
+    if(id){
+      const rank=this.companionChoice.rank;
+      const [x,offset]={
+        boss:[W/2,-120],vampire:[260,-240],pirate:[114,42],
+        empress:[W-122,-158],usurper:[W/2,-205],succubus:[W-260,-243]
+      }[id];
+      const y=this.wallTop+offset;
+      this.entryLoadout.companion={id,rank};
+      this.companion={
+        id,rank,x,y,homeX:x,homeY:y,hp:100,maxHp:100,charge:50,uses:0,
+        attackT:0,ultT:0,hurtT:0,cd:.45,contact:0,down:0,face:x>W/2?-1:1,
+        moving:false,target:null,kills:0,guards:[],shots:[],color:parseInt(royalCompanionDef(id).color.slice(1),16)
+      };
+      this.companionEffects=this.add.graphics().setDepth(46);
+    }
+    this.initCompanionArt();
+  }
+
+  companionFoe(e){
+    return !!e&&!e.dead&&!e.airborne&&!e.royalTurn&&this.hasEnteredField(e)&&
+      !this.onBattlement(e)&&e.state!=='climb';
+  }
+
+  // Limit scaling during very long runs. A promotion affects the basic
+  // attack only. Ultimate damage, healing and charge rates stay fixed.
+  companionPower(){
+    const depth=this.endless?Math.min(18,Math.max(0,this.wave-1)*.65):this.stageIndex;
+    return 1+depth*.105;
+  }
+
+  companionHeal(amount){
+    const restored=Math.min(amount,this.heroMaxHp-this.heroHp);
+    if(restored<=0||this.heroHp<=0)return;
+    this.heroHp+=restored;
+    this.healGlow(this.hero);
+    this.addImpact(this.hero.x,this.hero.y-75,0x89d8ac,85);
+  }
+
+  companionKill(){
+    const q=this.companion;
+    if(q.down||!this.waveActive)return;
+    q.kills++;
+    q.charge=Math.min(100,q.charge+1);
+    if(q.id==='vampire'&&q.kills%10===0)this.companionHeal(6);
+    if(q.id==='pirate'&&q.kills%6===0)this.addGold(1);
+  }
+
+  hurtCompanion(amount){
+    const q=this.companion;
+    if(!q||q.down||this.paused||this.over||amount<=0)return;
+    const lost=Math.min(q.hp,Math.max(1,Math.round(amount)));
+    q.hp-=lost;q.hurtT=.35;
+    this.dmgNumber(q.x,q.y-208,-lost,false,true);
+    this.addImpact(q.x,q.y-80,0xff8873,47);
+    if(q.hp>0)return;
+    q.down=20;q.target=null;q.moving=false;q.attackT=q.ultT=q.hurtT=0;
+    this.toast(royalCompanionDef(q.id).short+' returns in 20s','#ffd1ab',W/2,this.wallTop-190,34);
+  }
+
+  companionCluster(foes,r){
+    let best=null,size=0;
+    for(const e of foes){
+      let n=0;
+      for(const f of foes)if((e.x-f.x)**2+(e.y-f.y)**2<=r*r)n++;
+      if(n>size){size=n;best=e;}
+    }
+    return best;
+  }
+
+  companionStrike(e,power,melee=false){
+    if(!this.companionFoe(e))return;
+    const q=this.companion;
+    this.damage(e,power,{source:'companion',sourceX:q.x,melee,weapon:melee?'sword':undefined});
+    this.addImpact(e.x,e.y-e.def.hitY,q.color,melee?74:36);
+  }
+
+  // Flights are visualised in native arena coordinates. Resolve against the
+  // original target only, and discard a shot if it dies or becomes untargetable.
+  companionShot(actor,target,amount,kind='bolt',delay=0){
+    if(!this.companionFoe(target))return;
+    const x=actor.x,y=actor.y-105;
+    const flight=clamp(Math.hypot(target.x-x,target.y-target.def.hitY-y)/1540,.075,.55);
+    this.companion.shots.push({x,y,target,amount,kind,duration:flight,t:-delay});
+  }
+
+  stepCompanionShots(q,dt){
+    for(let i=q.shots.length-1;i>=0;i--){
+      const p=q.shots[i],e=p.target;
+      p.t+=dt;
+      if(!this.companionFoe(e)){q.shots.splice(i,1);continue;}
+      if(p.t<p.duration)continue;
+      q.shots.splice(i,1);
+      if(p.kind==='ice'){
+        e.slowMul=Math.min(.5,e.slowT>0?e.slowMul:1);
+        e.slowT=Math.max(2,e.slowT||0);
+      }
+      if(p.kind==='shell'){
+        let splash=0;
+        for(const f of this.enemies){
+          if(f===e||!this.companionFoe(f)||Math.hypot(f.x-e.x,f.y-e.y)>180)continue;
+          this.companionStrike(f,p.amount/3);
+          if(++splash===2)break;
+        }
+        this.addImpact(e.x,e.y-e.def.hitY,q.color,160);
+      }
+      this.companionStrike(e,p.amount);
+    }
+  }
+
+  // A turned soldier stays in the formation and grants no bounty until
+  // actually defeated. Hold position between spawns until the charm wears off.
+  updateTurnedEnemy(e,dt){
+    e.royalTurn=Math.max(0,e.royalTurn-dt);
+    const foe=this.enemies.find(f=>this.companionFoe(f)&&f!==e);
+    if(!e.royalTurn)return;
+    e.turnShot-=dt;
+    if(foe&&e.turnShot<=0){
+      this.companionShot(e,foe,11*this.companionPower(),'turn');
+      e.turnShot=1.05;e.lunge=1;
+    }
+    e.stepDistance=0;
+    this.animateEnemy(e,0,dt);
+    if(e.rig)e.rig.tint(0xff9ff1,false);else e.s.setTint(0xff9ff1);
+  }
+
+  stepRoyalCompanion(dt){
+    const q=this.companion;
+    if(!this.waveActive){
+      q.shots.length=0;
+      q.target=null;q.moving=false;q.attackT=q.ultT=q.hurtT=0;
+      return;
+    }
+    this.stepCompanionShots(q,dt);
+    const power=this.companionPower();
+    for(let i=q.guards.length-1;i>=0;i--){
+      const g=q.guards[i];
+      g.life-=dt;g.cd-=dt;g.attackT=Math.max(0,g.attackT-dt);
+      if(g.life<=0){q.guards.splice(i,1);continue;}
+      if(g.cd>0)continue;
+      // War Cry should contribute against archers and on early stages
+      // where the ruler can clear the whole wave before it reaches the wall.
+      const e=this.enemies.find(e=>this.companionFoe(e)&&Math.abs(e.x-g.x)<205);
+      if(e){
+        g.cd=1.1;g.attackT=.6;
+        this.companionShot(g,e,12*power*(q.down?1:1.15),'spear',.18);
+      }
+    }
+    if(q.down>0){
+      q.down=Math.max(0,q.down-dt);
+      if(q.down>1e-7)return;
+      q.down=0;q.hp=q.maxHp;q.x=q.homeX;q.y=q.homeY;q.cd=.5;
+      this.addImpact(q.x,q.y-80,0x81dec0,99);
+    }
+    q.charge=Math.min(100,q.charge+dt*2.35);
+    q.attackT=Math.max(0,q.attackT-dt);q.hurtT=Math.max(0,q.hurtT-dt);
+    q.ultT=Math.max(0,q.ultT-dt);q.cd-=dt;q.contact-=dt;
+    const front=q.id==='boss',duel=q.id==='usurper',melee=front||duel;
+    // Reacquire at five hertz instead of searching every lane every tick.
+    q.seek=(q.seek||0)-dt;
+    if(q.seek<=0||q.target&&!this.companionFoe(q.target)){
+      const foes=this.enemies.filter(e=>this.companionFoe(e)&&(!front||e.y>=this.wallTop-980));
+      if(foes.includes(this.focusTarget))q.target=this.focusTarget;
+      else if(q.id==='pirate'||q.id==='succubus')q.target=this.companionCluster(foes,q.id==='pirate'?180:220);
+      else{
+        const key=duel?'maxHp':'y';
+        q.target=foes.reduce((best,e)=>!best||e[key]>best[key]?e:best,null);
+      }
+      q.seek=.2;
+    }
+    const e=q.target;
+    let x=q.homeX,y=q.homeY;
+    if(e&&melee){
+      x=e.x+(e.x>W/2?-103:103);
+      y=clamp(e.y+45,front?this.wallTop-895:265,this.wallTop-12);
+    }else if(e&&q.id==='vampire'){
+      x=e.x+(e.x>W/2?-140:140);
+      y=clamp(e.y+86,265,this.wallTop-110);
+    }else if(e&&q.id==='succubus'){
+      x=e.x+(e.x>W/2?-88:88);y=clamp(e.y-35,265,this.wallTop-90);
+    }
+    const dx=clamp(x,92,W-92)-q.x,dy=y-q.y;
+    const step=Math.min(1,dt*(duel?650:front?590:545)/Math.max(.01,Math.hypot(dx,dy)));
+    q.moving=Math.abs(dx)+Math.abs(dy)>3;
+    q.x+=dx*step;q.y+=dy*step;
+    const facing=e?e.x-q.x:dx;
+    if(Math.abs(facing)>8)q.face=Math.sign(facing);
+    if(q.contact<=0){
+      let hit=0;
+      for(const f of this.enemies){
+        if(!f.def.dps||!this.companionFoe(f)||f.evoStagger>0||f.bossLockT>0)continue;
+        if(Math.abs(f.x-q.x)<134&&Math.abs(f.y-q.y)<100)hit+=Math.min(15,f.dmg*.47);
+      }
+      if(hit>0){this.hurtCompanion(Math.min(24,hit));q.contact=.85;}
+    }
+    if(q.down||!e||q.cd>0||q.ultT>0)return;
+    if(melee&&Math.hypot(e.x-q.x,e.y-q.y)>167)return;
+    q.attackT=.6;
+    const basic=power*(1+.10*(q.rank-1));
+    switch(q.id){
+      case 'boss': {
+        q.cd=1.14;
+        let extra=0;
+        for(const f of this.enemies){
+          if(f===e||!this.companionFoe(f)||Math.hypot(f.x-e.x,f.y-e.y)>165)continue;
+          this.companionStrike(f,8*basic,true);
+          if(++extra===2)break;
+        }
+        this.companionStrike(e,17*basic,true);break;
+      }
+      case 'usurper':
+        q.cd=1.25;this.companionStrike(e,(e.def.boss?25:20)*basic,true);break;
+      case 'empress':
+        q.cd=1.2;this.companionShot(q,e,(e.slowT>0||e.companionFrozen>0?20:16)*basic,'ice',.17);break;
+      case 'vampire':
+        q.cd=1.05;this.companionShot(q,e,16*basic,'blood',.17);break;
+      case 'pirate':
+        q.cd=2.3;this.companionShot(q,e,30*basic,'shell',.2);break;
+      case 'succubus':
+        q.cd=1.1;this.companionShot(q,e,16*basic,'heart',.17);break;
+    }
+  }
+
+  // Keep the linked bat attackable until the Countess counter is resolved.
+  companionCanTurn(e){
+    return !e.def.boss&&(e.type!=='bat'||!this.enemies.some(b=>
+      !b.dead&&!b.challenge?.done&&b.challenge?.link===e));
+  }
+
+  castCompanion(){
+    const q=this.companion;
+    if(!q||q.down||q.hp<=0||q.charge<100||!this.waveActive||this.over||this.paused||
+       this.modal||this.tutorial||this.commandAim||this.powerState?.aiming||this.appSuspended||document.hidden)return false;
+    const foes=this.enemies.filter(e=>this.companionFoe(e)).sort((a,b)=>b.y-a.y);
+    const focus=foes.indexOf(this.focusTarget);
+    if(focus>0)foes.unshift(foes.splice(focus,1)[0]);
+    if(!foes.length){this.toast('Wait for a target','#ffdf9c');return false;}
+    const power=this.companionPower();
+    q.charge=0;q.ultT=1;q.uses++;
+    switch(q.id){
+      case 'boss':
+        q.guards=[185,540,895].map(x=>({x,y:this.wallTop-58,attackT:0,life:12,cd:0}));
+        break;
+      case 'vampire':
+        for(let i=0;i<6;i++){
+          this.companionShot({x:q.x+(i-2.5)*32,y:q.y-26*(i%2)},foes[i%foes.length],27*power,'bat',i*.055);
+        }
+        this.companionHeal(12);break;
+      case 'pirate':
+        for(let i=0;i<3;i++)this.companionShot(q,foes[i%foes.length],60*power,'shell',i*.15);
+        this.sweepFieldCoins();
+        if(this.heroOut)this.recallRuler();
+        break;
+      case 'empress':
+        for(const e of foes){
+          e.slowMul=Math.min(.5,e.slowT>0?e.slowMul:1);e.slowT=Math.max(e.slowT,4);
+          if(!e.def.boss){
+            e.evoStagger=Math.max(4,e.evoStagger||0);e.companionFrozen=4;
+          }
+          this.companionStrike(e,(e.def.boss?60:18)*power);
+        }
+        break;
+      case 'usurper': {
+        const troops=foes.filter(e=>this.companionCanTurn(e)).sort((a,b)=>b.hp-a.hp);
+        for(const e of troops.slice(0,3)){e.royalTurn=6;e.turnShot=.22;}
+        for(const e of foes)if(e.def.boss)this.companionStrike(e,85*power);
+        break;
+      }
+      case 'succubus': {
+        const centre=focus>=0?foes[0]:this.companionCluster(foes,295);
+        let count=0;
+        for(const e of foes){
+          if(Math.hypot(e.x-centre.x,e.y-centre.y)>295)continue;
+          this.companionStrike(e,(e.def.boss?78:20)*power);
+          if(!e.dead&&count<5&&this.companionCanTurn(e)){e.royalTurn=4;e.turnShot=.22;count++;}
+        }
+        break;
+      }
+    }
+    this.refreshSongSlow();
+    this.toast(royalCompanionDef(q.id).ult,royalCompanionDef(q.id).color,W/2,this.wallTop-230,42);
+    this.addImpact(q.x,q.y-85,q.color,155);
+    Sfx.play(q.id==='empress'?'frost':'levelup');buzz('medium');
+    return true;
+  }
+
+  drawCompanionEffects(){
+    const g=this.companionEffects,q=this.companion;
+    if(!g||!q)return;
+    g.clear();
+    if(q.id==='succubus'&&!q.down){
+      g.fillStyle(q.color,.07).fillCircle(q.x,q.y,220);
+      g.lineStyle(3,q.color,.52).strokeCircle(q.x,q.y,220);
+    }
+    for(const guard of q.guards){
+      const x=guard.x-45,y=guard.y;
+      g.lineStyle(4,0xffda81,.9).lineBetween(x,y,x,y-205);
+      g.fillStyle(0x196856,.95).fillTriangle(x,y-205,x+78,y-178,x,y-155);
+      g.lineStyle(3,0xffd685,.95).lineBetween(x,y-205,x+78,y-178).lineBetween(x+78,y-178,x,y-155);
+    }
+    for(const e of this.enemies){
+      if(e.dead||!e.royalTurn&&!(e.companionFrozen>0))continue;
+      const color=e.royalTurn?0xff94dc:0x93ebff;
+      g.lineStyle(4,color,.92).strokeEllipse(e.x,e.y,120,28);
+      g.fillStyle(color,.95).fillTriangle(e.x-15,e.y-196,e.x+15,e.y-196,e.x,e.y-167);
+    }
+    for(const p of q.shots){
+      if(p.t<0)continue;
+      const f=p.t/p.duration,x=p.x+(p.target.x-p.x)*f;
+      const y=p.y+(p.target.y-p.target.def.hitY-p.y)*f-(p.kind==='shell'?330*f*(1-f):0);
+      const color=p.kind==='turn'?0xff9dec:q.color;
+      if(!this.reducedEffects){
+        const a=Math.atan2(p.target.y-p.target.def.hitY-p.y,p.target.x-p.x);
+        g.lineStyle(7,color,.66).lineBetween(x,y,x-Math.cos(a)*44,y-Math.sin(a)*44);
+      }
+      if(p.kind==='bat'){
+        const lift=this.reducedEffects?19:10+14*Math.cos(p.t*29);
+        g.fillStyle(0x682743).fillTriangle(x,y+10,x-26,y-lift,x+26,y-lift);
+      }
+      g.fillStyle(p.kind==='shell'?0x302439:color,1).fillCircle(x,y,13);
+      g.lineStyle(3,0xfff3db,.85).strokeCircle(x,y,13);
+    }
+  }
+
+
   updateRoyalGuards(dt) {
     if(this.paused||this.over)return;
     for(const g of this.royalGuards||[]) {
@@ -11369,7 +12166,8 @@ class GameScene extends Phaser.Scene {
             g.hit=true;const e=g.target,dx=e?e.x-g.x:0;
             if(e&&!e.dead&&this.onBattlement(e)&&Math.abs(dx)<=146&&dx*g.face>=0){
               Sfx.play('sword');
-              this.damage(e,9+(this.sandbox?0:2*(this.tier-1))+3*this.upgradeLevel('swordMastery')+(this.masteryBuffs?.guard.sword ?? 0)+(this.equipmentBuffs?.guard.sword??0),{melee:true,weapon:'sword',sourceX:g.x});
+              const guardBonus=this.companion?.id==='boss'&&!this.companion.down?1.15:1;
+              this.damage(e,guardBonus*(9+(this.sandbox?0:2*(this.tier-1))+3*this.upgradeLevel('swordMastery')+(this.masteryBuffs?.guard.sword ?? 0)+(this.equipmentBuffs?.guard.sword??0)),{melee:true,weapon:'sword',sourceX:g.x});
               this.fxBurst(this.fxSpark,5,e.x,e.y-e.def.hitY);
               this.addImpact?.(e.x,e.y-e.def.hitY,0xf9dca0,42);
             }
@@ -11741,7 +12539,7 @@ class GameScene extends Phaser.Scene {
   // Enchantress: glowing shields on nearby villainesses
   castShields(e) {
     const sh = e.def.shield;
-    const near = this.enemies.filter(o => !o.dead && o !== e && o.shieldHp <= 0 && o.type !== 'bat' &&
+    const near = this.enemies.filter(o => !o.dead && !o.royalTurn && o !== e && o.shieldHp <= 0 && o.type !== 'bat' &&
       Phaser.Math.Distance.Between(o.x, o.y, e.x, e.y) < sh.radius * this.fieldScale)
       .sort((a, b) => b.y - a.y).slice(0, sh.max);
     e.lunge = 0.5;
@@ -12515,9 +13313,9 @@ class GameScene extends Phaser.Scene {
     // find the densest cluster
     let best = null, bestN = 0;
     for (const e of this.enemies) {
-      if (e.dead || this.onBattlement(e) || e.y < 80) continue;
+      if (e.dead || e.royalTurn || this.onBattlement(e) || e.y < 80) continue;
       let n = 0;
-      for (const o of this.enemies) if (!o.dead && !this.onBattlement(o) && Math.abs(o.x - e.x) < 170 && Math.abs(o.y - e.y) < 170) n++;
+      for (const o of this.enemies) if (!o.dead && !o.royalTurn && !this.onBattlement(o) && Math.abs(o.x - e.x) < 170 && Math.abs(o.y - e.y) < 170) n++;
       if (n > bestN || (n === bestN && best && e.y > best.y)) { bestN = n; best = e; }
     }
     if(this.cardLv.siege){
@@ -13661,7 +14459,7 @@ class GameScene extends Phaser.Scene {
     t.glow = this.add.image(t.x,t.y-128/(this.fieldZoom||1),key).setDepth(t.s.depth-.0001).setScale(1.28).setAlpha(.76);
   }
   towerTargetAvailable(e) {
-    return !this.over&&!e.dead&&!e.airborne&&!this.onBattlement(e)&&e.y>=60;
+    return !this.over&&!e.dead&&!e.royalTurn&&!e.airborne&&!this.onBattlement(e)&&e.y>=60;
   }
   updateTowers(dt) {
     if (!this.towers?.length || (this.sandbox && !this.labConfig.fire)) return;
@@ -13768,7 +14566,7 @@ class GameScene extends Phaser.Scene {
         }
         continue;
       }
-      const hit = this.enemies.filter(e => !e.dead && !e.airborne && !this.onBattlement(e) && e.state !== 'climb' &&
+      const hit = this.enemies.filter(e => !e.dead && !e.royalTurn && !e.airborne && !this.onBattlement(e) && e.state !== 'climb' &&
         Math.abs(e.x - t.x) < 74 && Math.abs(e.y - t.y) < 48).slice(0, 3);
       if (!hit.length) continue;
       t.cd=cooldown;
@@ -13833,7 +14631,7 @@ class GameScene extends Phaser.Scene {
   }
   // ---- Boiling oil: bought in the Market, poured at once along the whole wall.
   oilTargets() {
-    return (this.enemies || []).filter(e => !e.dead && !e.airborne &&
+    return (this.enemies || []).filter(e => !e.dead && !e.royalTurn && !e.airborne &&
       (this.onBattlement(e) || e.state === 'climb' || e.state === 'attack' || e.y > this.wallTop - 260));
   }
   pourOil() {
@@ -14263,7 +15061,7 @@ class GameScene extends Phaser.Scene {
     }else btn(35,'Upgrade guide',()=>this.showUpgradeGuide(),'guide');
     btn(this.endless?-95:35,this.endless?'Return to menu':'Return to campaign',()=>this.quit(true),'quit');
     if(keys){
-      const shortcuts=['A/D move    ·    1/2 powers    ·    ↑/↓ aim','G gold    ·    F select    ·    R recall','Q focus    ·    W post    ·    E assist','U upgrades    ·    M market    ·    Esc pause'];
+      const shortcuts=[this.companion?'A/D move  ·  1/2 powers  ·  3 companion  ·  ↑/↓ aim':'A/D move    ·    1/2 powers    ·    ↑/↓ aim','G gold    ·    F select    ·    R recall','Q focus    ·    W post    ·    E assist','U upgrades    ·    M market    ·    Esc pause'];
       shortcuts.forEach((line,i)=>root.add(royalText(this,W/2,cy+149+i*54,line,40,ROYAL_UI.muted,{maxWidth:882})));
     }
     root.add(royalText(this,W/2,cy+389-shift,'AUDIO & FEEDBACK',38,ROYAL_UI.label,{bold:true}));
@@ -14284,6 +15082,32 @@ class GameScene extends Phaser.Scene {
     this.setBattlePaused(false);
   }
 
+  // Use the battle's participant even if another tab changed deployment.
+  // The campaign transaction and its recentBattles receipt own this award.
+  companionReceipt(account,outcome,firstClear){
+    if(this.crownTrial||this.practiceRun||this.sandbox||this.startAtWave!==1)return null;
+    let recruited=null,awards=0;
+    if(this.mode==='campaign'&&outcome==='victory'){
+      awards=1;
+      if(firstClear)recruited=STAGES[this.stageIndex]?.boss||null;
+    }else if(this.mode==='endless'&&(outcome==='defeat'||outcome==='leave')){
+      // A break after wave five qualifies. Losing during wave five does not.
+      const cleared=this.wave-(this.waveActive?1:0);
+      awards=Math.floor(cleared/5);
+    }
+    if(!(awards>0))return null;
+    const id=this.companion?.id;
+    if(!courtRival(id)||!courtWon(account,id)){
+      return recruited?{recruited,id:null,earned:0,total:0,rank:1,promoted:false}:null;
+    }
+    const prior=royalCompanionShards(account,id),before=royalCompanionRank(account,id);
+    const total=Math.min(30,prior+5*awards);
+    account.companions??={deployed:null,shards:{}};
+    account.companions.shards[id]=total;
+    const rank=royalCompanionRank(account,id);
+    return {recruited,id,earned:total-prior,total,rank,promoted:rank>before};
+  }
+
   // Reward functions mark their input as settled. Give each attempt a fresh
   // battle view so a write failure cannot consume a claim or a mastery award.
   battleReceipt(account,outcome){
@@ -14298,6 +15122,7 @@ class GameScene extends Phaser.Scene {
       legacy.mastery=settleMastery(account,fight,win);
       if(win)legacy.loot=settleEquipmentLoot(account,fight,true);
     }
+    const companion=this.companionReceipt(account,outcome,firstClear);
     const newBest=!this.practiceRun&&this.endless&&this.wave>account.bestWave&&completed;
     if(!this.practiceRun&&!this.sandbox){
       if(win){
@@ -14326,7 +15151,7 @@ class GameScene extends Phaser.Scene {
       account.gold+=prize;
       record={best,elapsed,earned,score,goal,prize,newCrest:!old.crest&&earned,improved:!!old.time&&elapsed<old.time};
     }
-    return {win,stars,bonus,firstClear,legacy,newBest,record};
+    return {win,stars,bonus,firstClear,legacy,newBest,record,companion};
   }
 
   settleBattle(outcome,done){
@@ -14451,6 +15276,9 @@ class GameScene extends Phaser.Scene {
     }
     const used = new Set(), walk = list => { for (const o of list) { if (o.texture) used.add(o.texture.key); if (o.list) walk(o.list); } };
     walk(this.children.list);
+    // The companion keeps her deployment outfit across Endless tier changes.
+    // Either of her two sheets may be off-screen during recovery.
+    for(const key of this.companionSheets||[])used.add(key);
     dropTierArt(this, keep, used);
     if(this.heroLookKey)heroes.add(this.heroLookKey);
     releaseOldRulerFiles(this,heroes,used);

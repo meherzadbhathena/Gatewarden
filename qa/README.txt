@@ -4,7 +4,19 @@ From this folder on a writable copy with Node 24 run
 
     node run.cjs
 
-This runs 64 test groups, including three Desktop 4.1 groups. The six finish-*.cjs groups cover the eight
+This runs 68 test groups. The four companion groups cover saves, combat,
+animation sheets and battle controls. The Court picker is in desktop-court.
+For 36 pairs of campaign and Endless simulations on completed profiles, run
+
+    node companion-runs.cjs
+
+Use --quick for a 20-run subset or --csv for the individual results. Both
+rulers play each stage with the same seed as their respective solo control.
+The equipped queen rotates between stages. Endless runs bank after wave 5.
+A simulated defeat is a balance observation. The checks require that each
+run settles and awards the correct shards, including zero for a lost stage.
+
+The suite also includes the three Desktop 4.1 groups. The six finish-*.cjs groups cover the eight
 items in the art polish pass. The optional symbol raster check uses
 @napi-rs/canvas when available.
 It creates game.txt temporarily and writes waves.json. The missing texture

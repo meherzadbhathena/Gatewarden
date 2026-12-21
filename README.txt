@@ -1,4 +1,4 @@
-GATEWARDEN  /  Royal Crest  /  Desktop 4.1  /  20 December 2026
+GATEWARDEN  /  Royal Companions prototype  /  Phase 2
 
 START HERE
 
@@ -10,6 +10,21 @@ Continuing a campaign? Back up the current game folder. Close all copies of
 the game. Use the same browser profile and original file path, or the same
 server address and port. An extracted folder at a different address can
 open a separate save. The game folder does not contain your browser save.
+
+ROYAL COMPANIONS
+
+Clear stage 5 to recruit the Warlord Queen. Each defeated campaign boss joins
+your Court. Earlier victories count. In Royal Court > Companions, select one
+queen and choose Deploy. Choose No companion to fight alone.
+
+She fights alongside either ruler in campaign stages and Endless Siege.
+Tap her middle portrait when it says GO. A fallen companion returns after
+20 seconds of combat. She earns 5 shards for each campaign victory or each
+five waves cleared in Endless Siege. At 10 and 30 shards her basic attack
+deals 10% and 20% more damage. Crown Trials remain solo.
+
+Practice opens the original playtest with separate progress. Its simulated
+Court Pass has no effect on your campaign. No payments are processed.
 
 DESKTOP CONTROLS
 
@@ -25,6 +40,7 @@ The ruler fires automatically. Click a Rogue on the battlements to target her.
   U      Spend an available upgrade point.
   M      Open the Market when available.
   1 / 2  Use the equipped powers. Mark also needs a target.
+  3      Use your deployed companion’s ultimate when ready.
   G      Cycle coin piles. F confirms the trip. R recalls the ruler.
   Esc    Back or pause. Resume manually after the window loses focus.
   Tab    Move through available controls. Use Enter to activate a control.

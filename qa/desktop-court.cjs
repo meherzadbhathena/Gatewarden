@@ -13,7 +13,7 @@ const {T,ctx}=loadKit(),ids=['boss','vampire','pirate','empress','usurper','succ
 const stages=ids.map(id=>T.stages.findIndex(st=>st.boss===id));
 assert(stages.every(i=>i>=0));
 const firstLine='Give me back my blade and face me properly.';
-function open({reduced=false,missing=[],won=6,seen=[],throne=0,ruler='queen',look='outfit',panel=false}={}){
+function open({height=1920,top=0,bottom=0,reduced=false,missing=[],won=6,seen=[],throne=0,ruler='queen',look='outfit',panel=false}={}){
   const s=new T.Menu(),queue=[],objects=[],writes=[],sounds=[];
   let now=0,loaded;
   Object.assign(T.Save.data,{ruler,unlocked:17,reducedEffects:reduced,throne,throneLook:look,outfit:'base',
@@ -51,7 +51,8 @@ function open({reduced=false,missing=[],won=6,seen=[],throne=0,ruler='queen',loo
     obj.labelForKeyboard=typeof label==='function'?label:()=>label;
     obj.activate=()=>{assert(enabled());choose();};
   };
-  Object.assign(s,{L:{H:1920,top:0,bottom:0},M:{h:x=>x,y:x=>x},input:{enabled:true},courtLights:noop,
+  const unit=(height-top-bottom)/1680;
+  Object.assign(s,{L:{H:height,top,bottom},M:{h:x=>x*unit,y:x=>top+x*unit},input:{enabled:true},courtLights:noop,
     keyboardControls:{live:{}},textures:{exists:k=>!missing.includes(k),get:()=>({getSourceImage:()=>({height:955,width:636})})},
     load:{image:noop,spritesheet:noop,once:(_,fn)=>{loaded=fn;},start:()=>loaded()},
     add:new Proxy({},{get:(_,kind)=>add(kind)}),time:{delayedCall:delay},tweens:{
@@ -131,6 +132,13 @@ for(const won of [0,2,6]){
   const before=JSON.stringify(T.Save.data),writes=f.writes.length;
   if(won===2)f.control('Companions').activate();
   else f.press('Companions');
+  assert.equal(visits.length,0);
+  assert.equal(f.s.thronePanel.companionId,'boss');
+  if(won===0){
+    assert(!f.control('Deploy'));
+    assert(f.live().some(o=>o.text?.includes('Defeat her in Stage 5')));
+  }else assert(f.control('Deploy'));
+  f.press('Practice');
   assert.deepEqual(visits,['Companions.html?from=court#'+ids.slice(0,won).join(',')]);
   assert.equal(JSON.stringify(T.Save.data),before);
   assert.equal(f.writes.length,writes);
@@ -152,3 +160,70 @@ for(const missing of [['gw-court:ri-boss'],['gw-court:face-boss'],['gw-court:ri-
   const f=open({missing,reduced:true});f.press('Warlord Queen');assert.equal(f.dialogue(),firstLine);
 }
 console.log('W44, W45, W47 passed. Checked full and Reduced reveals, skip, replay, throne access, tribute and missing Court layers.');
+
+// Every deployed action stays inside the portrait safe area. The Court
+// underneath must not compete with any of those tap targets.
+for(const [height,top,bottom] of [[1760,230,120],[1920,0,0],[2400,163,94]]){
+  const f=open({height,top,bottom,won:6});
+  f.press('Companions');
+  assert.equal(f.s.courtArriving,false);
+  const panel=f.s.thronePanel;
+  const buttons=panel.list.filter(item=>item.labelForKeyboard&&item.visible);
+  assert.equal(buttons.length,9);
+  for(const [i,b] of buttons.entries()){
+    assert(b.x-b.width/2>=0&&b.x+b.width/2<=1080);
+    assert(b.y-b.height/2>=top&&b.y+b.height/2<=height-bottom);
+    for(const c of buttons.slice(0,i)){
+      assert(Math.abs(b.x-c.x)>=(b.width+c.width)/2 || Math.abs(b.y-c.y)>=(b.height+c.height)/2);
+    }
+  }
+  f.press('Close');assert(!f.s.thronePanel&&f.s.court);
+  f.press('Back');assert(!f.s.court);
+}
+
+// Real pointer and keyboard bindings, simulated transactions. Verify that
+// missing artwork does not block deployment or leave old tabs authoritative.
+(async()=>{
+  const f=open({won:2,reduced:true,missing:['gw-court:face-vampire']});
+  const original=T.Save.transact;
+  const wait=()=>new Promise(resolve=>setImmediate(resolve));
+  let transactions=0;
+  T.Save.transact=async change=>{transactions++;return change(T.Save.data);};
+  try{
+    T.Save.data.companions={deployed:null,shards:{vampire:10}};
+    f.press('Companions');
+    const pick=id=>f.live().find(o=>o.name==='court:companion:'+id).activate();
+    f.press('Back');
+    assert(f.s.court&&f.s.thronePanel);
+    pick('pirate');
+    assert(!f.control('Deploy'));
+    assert(f.live().some(o=>o.text?.includes('Defeat her in Stage 10')));
+    pick('vampire');
+    assert.match(f.s.keyboardControls.live.textContent,/Rank 2 .*10 \/ 30 shards/);
+    f.press('Deploy');f.press('Deploy');await wait();
+    assert.equal(transactions,1);
+    assert.equal(T.Save.data.companions.deployed,'vampire');
+    assert.match(f.s.keyboardControls.live.textContent,/Deployed .*Vampire Countess/);
+    assert(!f.control('Deploy'));
+    f.control('No companion').activate();await wait();
+    assert.equal(T.Save.data.companions.deployed,null);
+    assert.equal(T.Save.data.companions.shards.vampire,10);
+    // Another tab wins between our last repaint and the transaction.
+    T.Save.transact=async change=>{
+      T.Save.data.companions.deployed='boss';
+      return change(T.Save.data);
+    };
+    f.press('Deploy');await wait();
+    assert.equal(T.Save.data.companions.deployed,'boss');
+    assert.match(f.s.keyboardControls.live.textContent,/Could not save/);
+    f.s.court.refreshAccount();
+    assert.match(f.s.keyboardControls.live.textContent,/Deployed .*Warlord Queen/);
+    T.Save.data.stars[stages[2]]=1;
+    f.s.court.refreshAccount();
+    assert.equal(f.s.thronePanel.companionId,'vampire');
+    pick('pirate');assert(f.control('Deploy'));
+    f.s.onBack();assert(!f.s.thronePanel&&f.s.court);
+    f.press('Royal Throne');assert(f.s.thronePanel);
+    console.log('Companions picker passed locked, deployed, undeployed, rank and stale-save checks.');
+  }finally{T.Save.transact=original;}
+})().catch(e=>{console.error(e);process.exitCode=1;});

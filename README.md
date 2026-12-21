@@ -1,17 +1,28 @@
-## Royal Companions playtest
+## Royal Companions • Phase 2
 
-[Download this branch](https://github.com/meherzadbhathena/Gatewarden/archive/refs/heads/prototype/royal-companions.zip), extract the whole folder and open **Companions.html** in a browser. You can also open **Gatewarden.html → Royal Court → Companions** to bring your defeated rivals into the playtest. The Desktop 4.1 download below is the original release.
+[Download the prototype](https://github.com/meherzadbhathena/Gatewarden/archive/refs/heads/prototype/royal-companions.zip), extract the entire ZIP and open **Gatewarden.html**. The Desktop 4.1 release linked below predates companions.
 
-Start with the Warlord Queen after Crow Hill. Select a recruited queen and choose **Deploy**, or select a rival and choose **Challenge**. Victory recruits that rival. **Practice** lets you try all six queens at rank 1 against the same Crow Hill encounter without saving rewards.
+**Take a defeated queen into battle**
 
-- Drag to move the King and aim his automatic bow. Tap an enemy to focus fire.
-- Hold the gate through three waves. Use the middle portrait at full charge to trigger your companion’s ultimate. The other two powers fire a barrage or shield the wall.
-- Keyboard controls use A/D or the arrow keys, 1/2/3 for the three powers and Esc to pause.
-- A victory grants 5 shards to the deployed queen. The simulated Court Pass doubles this to 10. Each 250 gold also yields 5 shards. At 10 and 30 shards she gains 10% and 20% total basic attack damage, respectively. The pass has no checkout, subscription or charges.
+1. Clear **Crow Hill (stage 5)** to recruit the Warlord Queen. The other five rivals join when you clear their boss stages. If your current save already has the victory stars, those queens are ready to deploy.
+2. Open **Royal Court → Companions**. Select an unlocked queen and choose **Deploy**. Choose **No companion** to fight solo again.
+3. Start a campaign stage or **Endless Siege** as either ruler. Look for the ally with a mint ring and a gold crown. She fights automatically. Tap the middle portrait when it says **GO** or press **3** to use her ultimate. The other two buttons and keys **1** and **2** still control your ruler’s powers.
+4. The bar under the portrait tracks her health. If she falls, she returns at full health after 20 seconds of active combat.
 
-This is a separate battle mode with one active companion, a fixed King and short encounters. It stores its own recruits, shards and pass setting in browser storage. The main campaign, Crown Trials and Endless Siege receive no changes to combat or saves. If a browser blocks local storage, progress lasts for the session. Use **How to play → Reset playtest** to start again.
+| Queen | Unlock stage | Best use |
+| --- | --- | --- |
+| Warlord Queen | 5 | Sweep the front line and summon three temporary guards. |
+| Vampire Countess | 8 | Heal your ruler and send six bats into the enemy ranks. |
+| Pirate Queen | 10 | Shell a crowded lane and collect loose gold from the wall. |
+| Ice Empress | 12 | Freeze troops and slow bosses. |
+| The Usurper | 13 | Duel the strongest foe and turn up to three troops against their allies. |
+| The Succubus | 17 | Slow nearby troops and charm a cluster of up to five. |
 
-Run `node qa/companions.cjs --ranks` for the battle simulations and `node qa/companions-ui.cjs` for simulated input and save checks. The Court entry is covered by `node qa/desktop-court.cjs`.
+**Progression.** The deployed queen earns 5 shards per campaign victory, including replays. In Endless Siege she earns 5 per five full waves cleared, credited when you leave or fall. At 10 and 30 shards she reaches ranks 2 and 3, gaining 10% and 20% total basic attack damage. Crown Trials and practice runs exclude deployed companions and shard rewards.
+
+**Saves.** Your deployment and ranks use the campaign save. Keep the same browser profile and game address to continue an existing save. Opening a new folder can give you a fresh campaign. **Practice** opens the original three-wave playtest in **Companions.html**. Its rewards and simulated Court Pass stay separate. There are no real purchases.
+
+**Testing.** Run `node qa/run.cjs` on a writable copy. Use `node qa/companion-runs.cjs` to compare both rulers with and without companions across the campaign and the first five Endless waves. Add `--quick` for a shorter run or `--csv` for individual results.
 
 ---
 
